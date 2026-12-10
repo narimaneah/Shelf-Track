@@ -564,7 +564,7 @@
  {
   "id": "km:https://www.webtoons.com/en/fantasy/the-spark-in-your-eyes/list?title_no=3210",
   "title": "The Spark in Your Eyes",
-  "site": "Webtoon",
+  "site": "Comix",
   "muId": 39882263655,
   "mbId": 147
  },
@@ -759,49 +759,51 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/how-a-mage-welcomes-death",
   "title": "The Way the Mage Faces Death",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 1141896734,
   "mbId": 51587
  },
  {
   "id": "km:https://www.tappytoon.com/en/book/cry-for-me-crown-prince",
   "title": "Please Cry, Crown Prince",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 70280383080,
   "mbId": 49777
  },
  {
   "id": "km:https://www.tappytoon.com/en/book/touch-my-little-brother-and-youre-dead",
   "title": "If You Lay a Hand on My Brother, You're All Dead",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 56293965831,
   "mbId": 8997
  },
  {
   "id": "km:https://www.tappytoon.com/en/book/bring-the-love",
   "title": "Bring the Love",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 72326952454,
   "mbId": 37657
  },
  {
   "id": "km:https://www.tappytoon.com/en/book/concubine-contract",
   "title": "Contract Concubine",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 5846977206,
   "mbId": 35767
  },
  {
   "id": "km:https://www.tappytoon.com/en/book/villainess-lives-again",
   "title": "The Villainess Lives Again",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 39624499527,
   "mbId": 644
  },
  {
   "id": "km:https://www.tappytoon.com/en/book/ennead",
   "title": "Ennead",
-  "site": "Tappytoon"
+  "site": "Comix",
+  "muId": 42630308520,
+  "mbId": 6107
  },
  {
   "id": "km:https://mangadex.org/title/6f1f3a84-f2e3-4512-93bf-009fd12cfce6",
@@ -903,15 +905,6 @@
   "mbId": 1986
  },
  {
-  "id": "km:https://mangadex.org/title/c3e67dee-5a10-4918-b7ab-75873cd8bd71",
-  "title": "V.B. Rose",
-  "site": "MangaDex",
-  "url": "https://mangadex.org/title/c3e67dee-5a10-4918-b7ab-75873cd8bd71",
-  "mdId": "c3e67dee-5a10-4918-b7ab-75873cd8bd71",
-  "muId": 37708511410,
-  "mbId": 11832
- },
- {
   "id": "km:https://mangadex.org/title/79329ebe-235d-44e0-ae42-d233f6d5f954",
   "title": "Tora-Ou no Hanayome-san",
   "site": "MangaDex",
@@ -949,7 +942,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/until-the-tragic-male-lead-walks-again",
   "title": "A Flowery Path for the Devastated Male Lead",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 33151667532,
   "mbId": 75817
  },
@@ -965,7 +958,7 @@
  {
   "id": "km:https://www.webtoons.com/en/romance/in-between/list?title_no=6753",
   "title": "In Between",
-  "site": "Webtoon",
+  "site": "Comix",
   "muId": 55952595911,
   "mbId": 78195
  },
@@ -979,7 +972,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/all-for-my-dearest-juliet",
   "title": "For the Beautiful Juliet",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 25851613500,
   "mbId": 6523
  },
@@ -1035,14 +1028,14 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/steamy-desert",
   "title": "Steamy Desert",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 49902494753,
   "mbId": 186460
  },
  {
   "id": "km:https://www.tappytoon.com/en/book/anything-but-marriage-mr-villain",
   "title": "Mastermind, I'll Do Anything For You But Marriage!",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 37370610655,
   "mbId": 87709
  },
@@ -1067,7 +1060,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/hair-raising-desires",
   "title": "Hair-Raising Desires",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 22247225510,
   "mbId": 89931
  },
@@ -1108,8 +1101,8 @@
  {
   "id": "km:https://www.omoi.com/series/interplanetary-intercourse",
   "title": "Interplanetary Intercourse",
-  "site": "Omoi",
-  "url": "https://www.omoi.com/series/interplanetary-intercourse",
+  "site": "Comix",
+  "url": "https://comix.li/title/gm553-interplanetary-intercourse",
   "muId": 27710175450,
   "mbId": 67576
  },
@@ -1277,7 +1270,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/carnephelias-curse-is-never-ending",
   "title": "Carnephelia’s Curse is Never Ending",
-  "site": "Tappytoon"
+  "site": "Comix"
  },
  {
   "id": "km:https://mangadex.org/title/fcf89732-e954-4483-99fe-b362f3280372",
@@ -1309,7 +1302,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/heaven-was-my-hell",
   "title": "Heaven Was My Hell",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 41771243162,
   "mbId": 190138
  },
@@ -1418,7 +1411,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/how-i-remarried-that-monster-m",
   "title": "How I Remarried That Monster",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 78173691524,
   "mbId": 370132
  },
@@ -2068,7 +2061,7 @@
  {
   "id": "km:https://www.webtoons.com/en/romance/sheathe-your-sword-in-the-bedroom/list?title_no=9876",
   "title": "Sheathe Your Sword in the Bedroom",
-  "site": "Webtoon",
+  "site": "Comix",
   "muId": 76338135176,
   "mbId": 190224
  },
@@ -2114,14 +2107,14 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/to-my-husbands-new-wife",
   "title": "To My Husband's New Wife",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 54172221389,
   "mbId": 587983
  },
  {
   "id": "km:https://www.tappytoon.com/en/book/no-love-zone",
   "title": "No Love Zone",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 35535925753,
   "mbId": 35502
  },
@@ -2263,7 +2256,7 @@
  {
   "id": "km:https://www.webtoons.com/en/romance/marriage-under-wraps/list?title_no=10338",
   "title": "Marriage Under Wraps",
-  "site": "Webtoon",
+  "site": "Comix",
   "muId": 40873545863,
   "mbId": 584605
  },
@@ -2312,7 +2305,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/love-kitsch-crunch",
   "title": "Love Kitsch Crunch",
-  "site": "Tappytoon",
+  "site": "Comix",
   "muId": 38513335150,
   "mbId": 91616
  },
@@ -2411,7 +2404,8 @@
   "id": "km:https://violetmanga.com/comics/mothers-contract-marriage/",
   "title": "My Mother had a Contractual Marriage",
   "site": "Violet Scans",
-  "url": "https://violetmanga.com/comics/mothers-contract-marriage/"
+  "url": "https://violetmanga.com/comics/mothers-contract-marriage/",
+  "muId": 51444063039
  },
  {
   "id": "km:https://violetmanga.com/comics/our-guilds-idol/",
@@ -2646,13 +2640,6 @@
   "url": "https://mangaplus.shueisha.co.jp/titles/100874",
   "muId": 73767894124,
   "mbId": 612161
- },
- {
-  "id": "km:https://mangadex.org/title/1665a35c-8284-4fc8-8a28-0edd12e28c92",
-  "title": "Saikuru",
-  "site": "MangaDex",
-  "url": "https://mangadex.org/title/1665a35c-8284-4fc8-8a28-0edd12e28c92",
-  "mdId": "1665a35c-8284-4fc8-8a28-0edd12e28c92"
  },
  {
   "id": "km:https://mangadex.org/title/113d8f0c-4687-4e1f-a0b6-54665cde5929",
