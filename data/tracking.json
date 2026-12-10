@@ -1,5 +1,11 @@
 [
  {
+  "id": "link:ezzyr8",
+  "title": "Rengoku Jima",
+  "site": "Comix",
+  "url": "https://comix.li/title/j2jdm-rengoku-jima"
+ },
+ {
   "id": "link:38qc37",
   "title": "High Notes Special Lesson",
   "site": "Comix",
@@ -231,13 +237,6 @@
   "url": "https://comix.li/title/dxy83-exorcism-of-ex-boyfriend-is-prohibited",
   "muId": 46436163291,
   "mbId": 565597
- },
- {
-  "id": "lst:fakealphacommotion",
-  "title": "Fake alpha commotion",
-  "site": "",
-  "muId": 23964929110,
-  "mbId": 587075
  },
  {
   "id": "lst:farmboyrivalry",
@@ -2399,13 +2398,6 @@
   "mdId": "49ba1a0e-de08-4369-a273-cc095f0b6ec1",
   "muId": 26912544514,
   "mbId": 599126
- },
- {
-  "id": "km:https://violetmanga.com/comics/mothers-contract-marriage/",
-  "title": "My Mother had a Contractual Marriage",
-  "site": "Violet Scans",
-  "url": "https://violetmanga.com/comics/mothers-contract-marriage/",
-  "muId": 51444063039
  },
  {
   "id": "km:https://violetmanga.com/comics/our-guilds-idol/",
