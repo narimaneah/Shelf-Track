@@ -1350,7 +1350,9 @@
   "id": "al214466",
   "title": "Disorder and Desire",
   "site": "Comix",
-  "url": "https://comix.li/title/7l32m-disorder-and-desire"
+  "url": "https://comix.li/title/7l32m-disorder-and-desire",
+  "muId": 4239773203,
+  "mbId": 597465
  },
  {
   "id": "km:https://tapas.io/series/my-failing-divorce/info",
@@ -1498,7 +1500,9 @@
   "id": "al159469",
   "title": "Honey Trouble",
   "site": "Comix",
-  "url": "https://comix.li/title/ydzn6-honey-trouble"
+  "url": "https://comix.li/title/ydzn6-honey-trouble",
+  "muId": 45377566036,
+  "mbId": 90269
  },
  {
   "id": "km:https://mangadex.org/title/79a1b98d-6bdb-41f5-b2a1-d266f193b6d9",
@@ -1561,7 +1565,9 @@
   "id": "al192049",
   "title": "Incomplete Combustion",
   "site": "Comix",
-  "url": "https://comix.li/title/lld8e-incomplete-combustion"
+  "url": "https://comix.li/title/lld8e-incomplete-combustion",
+  "muId": 43795613515,
+  "mbId": 190090
  },
  {
   "id": "km:https://tapas.io/series/i-wish-i-could-have-two-beds/info",
@@ -2122,15 +2128,6 @@
   "mdId": "3c488225-ad7f-48ee-9bfd-81bcd11113e1",
   "muId": 22924964336,
   "mbId": 3065
- },
- {
-  "id": "km:https://mangadex.org/title/c91f15c5-1beb-458b-b6f6-1b395b25a326",
-  "title": "Dice",
-  "site": "MangaDex",
-  "url": "https://mangadex.org/title/c91f15c5-1beb-458b-b6f6-1b395b25a326",
-  "mdId": "c91f15c5-1beb-458b-b6f6-1b395b25a326",
-  "muId": 60085561294,
-  "mbId": 1
  },
  {
   "id": "km:https://violetmanga.com/comics/101st-confession/",
