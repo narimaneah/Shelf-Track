@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#7B45C8">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nari's Shelf">
-<meta name="claude:search" content="A reading tracker for novels, manga, manhwa, manhua and light novels, like Goodreads or Kenmei. People search titles, keep a shelf with chapter progress and reading status, and import a Kenmei CSV export. An Add page searches titles, takes pasted lists or uploaded spreadsheets and Kenmei exports. A dashboard lists new chapters, next books in a series and titles to pick back up, sorted by category, with an update checker that runs on GitHub. A My library section keeps an inventory of owned books by category and genre, answers “Do I own it?” before buying with details filled in for new books, shows missing series volumes, flags duplicates and allows mass edits. A Stats section shows library value, reads per month and ratings, and the colours or a background picture can be customized.">
+<meta name="claude:search" content="A reading tracker for novels, manga, manhwa, manhua and light novels, like Goodreads or Kenmei. People search titles, keep a shelf with chapter progress and reading status, and import a Kenmei CSV export. An Add page searches titles, takes pasted lists or uploaded spreadsheets and Kenmei exports. A dashboard lists new chapters, next books in a series and titles to pick back up, sorted by category, with an update checker that runs on GitHub. A My physical library section keeps an inventory of owned books by category and genre, answers “Do I own it?” before buying with details filled in for new books, shows missing series volumes, flags duplicates and allows mass edits. A Stats section shows library value, reads per month and ratings, and the colours or a background picture can be customized.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap">
 <style>
@@ -1140,9 +1140,8 @@ async function searchComics(q){
   });
 }
 async function mangadexId(item){
-  if (item.mdId) return item.mdId;
-  const d = await getJSON("https://api.mangadex.org/manga?limit=1&contentRating[]=safe&contentRating[]=suggestive&contentRating[]=erotica&contentRating[]=pornographic&title="+encodeURIComponent(item.altTitle||item.title));
-  return d?.data?.[0]?.id || null;
+  // only a title with the same name (and the right original language) counts, never just the first search result
+  return item.mdId || await mdFind(item);
 }
 /* ---------- Chapter counts in the browser: MangaDex, then MangaUpdates ---------- */
 let chRun = null, muBlocked = false;
@@ -1153,8 +1152,10 @@ async function mdFind(it){
   if (it.mdId) return it.mdId;
   for (const nm of titleNames(it)){
     const d = await getJSON("https://api.mangadex.org/manga?limit=10&contentRating[]=safe&contentRating[]=suggestive&contentRating[]=erotica&contentRating[]=pornographic&title=" + encodeURIComponent(nm));
+    const LANG = {manhwa:["ko"], manga:["ja"], manhua:["zh","zh-hk"]}[it.cat];
+    const okLang = m => !LANG || !m.attributes?.originalLanguage || LANG.includes(m.attributes.originalLanguage);
     const hit = (d.data || []).find(m => it.anilistId && String(m.attributes?.links?.al) === String(it.anilistId))
-      || (d.data || []).find(m => [...Object.values(m.attributes?.title || {}), ...(m.attributes?.altTitles || []).flatMap(Object.values)].some(t => norm(t) === norm(nm)));
+      || (d.data || []).filter(okLang).find(m => [...Object.values(m.attributes?.title || {}), ...(m.attributes?.altTitles || []).flatMap(Object.values)].some(t => norm(t) === norm(nm)));
     if (hit) return hit.id;
     await sleep(250);
   }
@@ -1248,7 +1249,7 @@ function renderChBar(){
 }
 async function latestChapter(item){
   const id = await mangadexId(item); if (!id) return null;
-  const f = await getJSON(`https://api.mangadex.org/chapter?manga=${id}&limit=1&translatedLanguage%5B%5D=en&order%5Bchapter%5D=desc`);
+  const f = await getJSON(`https://api.mangadex.org/chapter?manga=${id}&limit=1&translatedLanguage%5B%5D=en&order%5Bchapter%5D=desc&contentRating%5B%5D=safe&contentRating%5B%5D=suggestive&contentRating%5B%5D=erotica&contentRating%5B%5D=pornographic`);
   const ch = parseFloat(f?.data?.[0]?.attributes?.chapter);
   return isNaN(ch) ? null : ch;
 }
