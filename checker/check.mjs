@@ -155,12 +155,23 @@ function similar(a, b) {
   const x = bg(a), y = bg(b); let hit = 0; for (const [k, n] of x) hit += Math.min(n, y.get(k) || 0);
   return (2 * hit) / (a.length + b.length - 2 || 1);
 }
+// MangaUpdates lists the light novel and the comic of a series as separate entries with the same name,
+// so only entries of the right kind count: never a novel for a manga/manhwa/manhua, and the matching type first.
+const MU_TYPE = { manhwa: "manhwa", manga: "manga", manhua: "manhua", ln: "novel" };
 async function mangaupdates(item) {
+  const want = MU_TYPE[item.cat] || "";
   for (const name of [item.title, item.altTitle].filter(Boolean)) {
-    const d = await get("https://api.mangaupdates.com/v1/series/search", { json: true, ua: BOT_UA, body: { search: name, perpage: 8 } });
-    const best = (d.results || []).map(r => ({ r: r.record || {}, sim: Math.max(similar(name, r.hit_title), similar(name, r.record?.title)) }))
-      .filter(x => x.sim >= 0.75 && Number(x.r.latest_chapter) > 0).sort((a, b) => b.sim - a.sim)[0];
-    if (best) return { latest: Number(best.r.latest_chapter), via: "MangaUpdates" };
+    const d = await get("https://api.mangaupdates.com/v1/series/search", { json: true, ua: BOT_UA, body: { search: name, perpage: 10 } });
+    const best = (d.results || []).map(r => {
+      const rec = r.record || {}, type = String(rec.type || "").toLowerCase();
+      const novel = type === "novel";
+      if (want !== "novel" && novel) return null;
+      if (want === "novel" && !novel) return null;
+      const sim = Math.max(similar(name, r.hit_title), similar(name, rec.title));
+      return { r: rec, sim: sim + (want && type === want ? 0.05 : 0), exact: !want || type === want };
+    }).filter(x => x && x.sim >= 0.75 && Number(x.r.latest_chapter) > 0)
+      .sort((a, b) => (b.exact - a.exact) || (b.sim - a.sim))[0];
+    if (best) return { latest: Number(best.r.latest_chapter), via: "MangaUpdates", muId: best.r.series_id };
     await sleep(800);
   }
   throw new Error("not found on MangaUpdates");
@@ -229,7 +240,7 @@ await Promise.all([...groups].map(async ([source, jobs]) => {
       catch (e) { if (e instanceof Blocked && !skip){ blockedRow++; s.blocked++; } r = await fallback(item, source); s.fallback = (s.fallback || 0) + 1; if (!skip) s.errors["used a backup source"] = (s.errors["used a backup source"] || 0) + 1; }
       if (!skip) blockedRow = r.via ? blockedRow : 0;
       s.found++;
-      results[item.id] = { latest: r.latest, checkedAt: now, source: r.via ? `${r.via} (backup)` : source, ok: true, ...(r.mdId ? { mdId: r.mdId } : {}), ...(r.cover ? { cover: r.cover } : {}), ...(r.title ? { title: r.title } : {}) };
+      results[item.id] = { latest: r.latest, checkedAt: now, source: r.via ? `${r.via} (backup)` : source, ok: true, ...(r.mdId ? { mdId: r.mdId } : {}), ...(r.muId ? { muId: r.muId } : {}), ...(r.cover ? { cover: r.cover } : {}), ...(r.title ? { title: r.title } : {}) };
     } catch (e) {
       const blocked = e instanceof Blocked;
       blocked ? s.blocked++ : s.failed++;
