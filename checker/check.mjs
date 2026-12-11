@@ -169,7 +169,7 @@ async function mangaupdates(item) {
       if (want === "novel" && !novel) return null;
       const sim = Math.max(similar(name, r.hit_title), similar(name, rec.title));
       return { r: rec, sim: sim + (want && type === want ? 0.05 : 0), exact: !want || type === want };
-    }).filter(x => x && x.sim >= 0.75 && Number(x.r.latest_chapter) > 0)
+    }).filter(x => x && x.exact && x.sim >= 0.75 && Number(x.r.latest_chapter) > 0)
       .sort((a, b) => (b.exact - a.exact) || (b.sim - a.sim))[0];
     if (best) return { latest: Number(best.r.latest_chapter), via: "MangaUpdates", muId: best.r.series_id };
     await sleep(800);
