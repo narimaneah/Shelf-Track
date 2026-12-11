@@ -588,6 +588,7 @@ textarea.copy{width:100%;min-height:120px;font-family:var(--mono);font-size:12px
     <button class="btn small" type="button" id="ssGenreGo">Apply genre</button>
     <button class="btn small primary" type="button" id="ssLookup">Find details online</button>
     <button class="btn small" type="button" id="ssCaught">Mark caught up</button>
+    <button class="btn small" type="button" id="ssRecount">Redo chapter counts</button>
     <button class="btn small danger" type="button" id="ssRemove">Remove</button>
     <button class="link" type="button" id="ssDone">Done</button>
     <span class="label" id="ssMsg" role="status" style="flex-basis:100%;margin:0"></span>
@@ -1189,7 +1190,8 @@ async function mangabaka(it){
     try{ d = await mbFetch("https://api.mangabaka.org/v1/series/search?limit=8&q=" + encodeURIComponent(nm)); }
     catch(e){ if (e instanceof TypeError) mbBlocked = true; else if (String(e.message) === "429") await sleep(30000); return null; }
     const list = Array.isArray(d?.data) ? d.data : Array.isArray(d?.results) ? d.results : Array.isArray(d) ? d : [];
-    const notNovel = s => { const t = String(s?.type || "").toLowerCase(); return it.cat === "ln" ? t === "novel" || !t : t !== "novel"; };
+    const want = {manhwa:"manhwa", manga:"manga", manhua:"manhua", ln:"novel"}[it.cat];
+    const notNovel = s => { const t = String(s?.type || "").toLowerCase(); if (!t) return it.cat !== "ln"; return want ? t === want : t !== "novel"; };
     const best = list.filter(notNovel).map(s => ({s, sim:Math.max(0, ...mbTitles(s).map(t => similar(nm, t)))}))
       .filter(x => x.sim >= 0.8 || (it.anilistId && String(x.s?.source?.anilist?.id) === String(it.anilistId))).sort((a,b) => b.sim - a.sim)[0];
     if (!best) continue;
@@ -1289,7 +1291,7 @@ function applyChecker(){
   for (const it of library){
     const r = checker.results[it.id];
     // the checker's count replaces the old one, so a wrong count (like a light novel's) gets corrected
-    if (r && typeof r.latest === "number"){ it.latest = r.latest; it.latestSrc = String(r.source || "").replace(/ \(backup\)$/, ""); }
+    if (r && typeof r.latest === "number" && !(it.recount && Date.parse(r.checkedAt || 0) < it.recount)){ it.latest = r.latest; it.latestSrc = String(r.source || "").replace(/ \(backup\)$/, ""); }
     if (r?.muId && !it.muId) it.muId = r.muId;
     if (r?.cover && !it.cover) it.cover = r.cover;
     if (r?.title && it.linkTitle){ it.title = r.title; delete it.linkTitle; }
@@ -1612,9 +1614,9 @@ function computeUpdates(){
         ups.push({kind:"next", item:it, n:seriesDone(it)+1, title:t, sub:`Book ${seriesDone(it)+1} of ${it.series.name} · ${y}`, weight:2});
       }
     } else if (it.latest && it.latest > it.progress){
-      const n = Math.round((it.latest - it.progress)*10)/10;
+      const n = Math.max(1, Math.floor(it.latest) - Math.floor(it.progress || 0));
       const u = CATS[it.cat].unit;
-      ups.push({kind:"chapters", item:it, n, title:it.title, sub:`${n} new ${u==="Vol."?"volume":"chapter"}${n===1?"":"s"} · up to ${u} ${it.latest}`, weight:1});
+      ups.push({kind:"chapters", item:it, n, title:it.title, sub:`${n} new ${u==="Vol."?"volume":"chapter"}${n===1?"":"s"} · up to ${u} ${fmtNum(it.latest)}${it.latestSrc ? ` · from ${it.latestSrc}` : ""}`, weight:1});
     }
   }
   ups.sort((a,b) => b.weight-a.weight || b.n-a.n);
@@ -1743,7 +1745,7 @@ function renderFeed(){
     h += ups.slice(0, 20).map(u => {
       const badge = u.kind==="next" ? `B${u.n}` : `+${fmtNum(u.n)}`;
       const action = u.kind==="next" ? `<button class="btn small" data-act="readnext" data-id="${esc(u.item.id)}">Mark read</button>`
-        : `${openLink(u.item,"btn small")}<button class="btn small" data-act="caughtup" data-id="${esc(u.item.id)}">Caught up</button><button class="btn small" data-act="marinate" data-id="${esc(u.item.id)}" title="Save the chapters up for later">Marinate</button>`;
+        : `${openLink(u.item,"btn small")}<button class="btn small" data-act="caughtup" data-id="${esc(u.item.id)}">Caught up</button><button class="btn small" data-act="marinate" data-id="${esc(u.item.id)}" title="Save the chapters up for later">Marinate</button><button class="link" data-act="badcount" data-id="${esc(u.item.id)}">Wrong count?</button>`;
       return `<div class="upd">${thumb(u.item, esc(badge))}
         <div><div class="t">${esc(u.title)}</div><div class="s">${esc(u.sub)}</div></div><div class="acts">${action}</div></div>`;
     }).join("");
@@ -1970,7 +1972,7 @@ function renderSel(){
   $("selNoneTop").hidden = !n;
   $("ssStatus").innerHTML = `<option value="">Status…</option>` + Object.entries(STATUSES).map(([k,l]) => `<option value="${k}">${l}</option>`).join("");
   $("ssCat").innerHTML = `<option value="">Type…</option>` + Object.entries(CATS).map(([k,v]) => `<option value="${k}">${v.label}</option>`).join("");
-  for (const id of ["ssStatus","ssCat","ssGenre","ssGenreGo","ssLookup","ssCaught","ssRemove"]) $(id).disabled = !n || ssBusy;
+  for (const id of ["ssStatus","ssCat","ssGenre","ssGenreGo","ssLookup","ssCaught","ssRecount","ssRemove"]) $(id).disabled = !n || ssBusy;
 }
 const selItems = () => [...shelfSel].map(find).filter(Boolean);
 let unsure = [];
@@ -2161,6 +2163,15 @@ $("ssRemove").addEventListener("click", e => {
   $("ssMsg").textContent = `Removed ${del.length.toLocaleString()} from My shelf.${kept ? ` ${kept} physical book${kept === 1 ? " was" : "s were"} kept.` : ""}`;
 });
 $("ssLookup").addEventListener("click", lookupSelected);
+$("ssRecount").addEventListener("click", () => {
+  const its = selItems().filter(it => !it.owned && !isBook(it)); if (!its.length) return;
+  snapshot("cleared chapter counts");
+  for (const it of its){ delete it.latest; delete it.latestSrc; delete it.chTried; delete it.mbId; it.recount = Date.now(); }
+  store.save(); render(); renderSel();
+  offerUndo(`Cleared the counts of ${its.length.toLocaleString()} titles`);
+  $("ssMsg").textContent = `Cleared ${its.length.toLocaleString()} counts. They're being looked up again now (MangaDex, MangaBaka), and the update checker refills the rest on its next run. Old results from the checker won't come back.`;
+  setTimeout(() => runChapters(true), 800);
+});
 document.addEventListener("change", e => {
   if (e.target.dataset?.act !== "attnall") return;
   attnAll = e.target.checked; try{ localStorage.setItem("shelfwatch.attnAll", attnAll ? "1" : "0"); }catch(_){}
@@ -2422,6 +2433,14 @@ document.addEventListener("click", e => {
     case "readnext": change(id, it => { it.seriesRead = seriesDone(it) + 1; it.progress = 0; delete it.pages; it.pagesTried = 0; if (it.seriesRead >= it.series.books.length) it.status = "done"; }); break;
     case "remove": { const it = find(id); snapshot(`removed “${it?.title}”`); change(id, it => { library = library.filter(x => x!==it); }); offerUndo(`Removed “${it?.title}”`); break; }
     case "undo": doUndo(); break;
+    case "badcount": {
+      // forget this count and open the series picker, where a MangaUpdates link pins the right entry
+      change(id, it => { delete it.latest; delete it.latestSrc; delete it.chTried; it.recount = Date.now(); });
+      location.hash = "#reading"; fixing = id; fixCands = []; statusFilter = find(id)?.status || statusFilter; shelfQuery = find(id)?.title || ""; $("shelfq").value = shelfQuery; render();
+      setTimeout(() => { runFix(id); document.querySelector(".fix")?.scrollIntoView({behavior:"smooth", block:"center"}); }, 100);
+      toast("Count cleared. Pick the right series, or paste the manhwa's MangaUpdates page.");
+      break;
+    }
     case "autonow": t.disabled = true; t.textContent = "Saving a copy…"; autoBackup(true).then(() => { toast("Copy saved in your account", {ok:true}); renderAutoBackups(); }).catch(() => { toast("Couldn't save the copy. Check your connection."); renderAutoBackups(); }); break;
     case "autorestore": {
       if (t.dataset.armed !== "1"){ t.dataset.armed = "1"; t.textContent = "Click again to replace everything with this copy"; setTimeout(() => { t.dataset.armed = ""; t.textContent = "Restore this copy"; }, 5000); break; }
