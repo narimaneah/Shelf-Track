@@ -1,5 +1,11 @@
 [
  {
+  "id": "al159469",
+  "title": "Honey Trouble",
+  "site": "Comix",
+  "url": "https://comix.li/title/ydzn6-honey-trouble"
+ },
+ {
   "id": "al164535",
   "title": "Codename: Anastasia",
   "site": "Comix",
@@ -567,7 +573,9 @@
   "title": "The Little Princess and Her Monster Prince",
   "site": "MangaDex",
   "url": "https://mangadex.org/title/09e6e501-b38b-410e-9856-f4e5b1b61481",
-  "mdId": "09e6e501-b38b-410e-9856-f4e5b1b61481"
+  "mdId": "09e6e501-b38b-410e-9856-f4e5b1b61481",
+  "muId": 9791193932,
+  "mbId": 974
  },
  {
   "id": "km:https://www.tappytoon.com/en/book/cry-for-me-crown-prince",
