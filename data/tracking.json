@@ -1,62 +1,5 @@
 [
  {
-  "id": "al159469",
-  "title": "Honey Trouble",
-  "site": "Comix",
-  "url": "https://comix.li/title/ydzn6-honey-trouble"
- },
- {
-  "id": "al164535",
-  "title": "Codename: Anastasia",
-  "site": "Comix",
-  "url": "https://comix.li/title/qqw71-codename-anastasia"
- },
- {
-  "id": "al214466",
-  "title": "Disorder and Desire",
-  "site": "Comix",
-  "url": "https://comix.li/title/7l32m-disorder-and-desire"
- },
- {
-  "id": "al206679",
-  "title": "Proceed With Caution",
-  "site": "Comix",
-  "altTitle": "Accident Zone",
-  "url": "https://comix.li/title/gk20g-accident-zone"
- },
- {
-  "id": "al190826",
-  "title": "Behind the Scenes",
-  "site": "Comix",
-  "altTitle": "Stage Behind",
-  "url": "https://comix.li/title/m86ld-stage-behind"
- },
- {
-  "id": "al192049",
-  "title": "Incomplete Combustion",
-  "site": "Comix",
-  "url": "https://comix.li/title/lld8e-incomplete-combustion"
- },
- {
-  "id": "al194529",
-  "title": "Tabalbaimnida",
-  "site": "Comix",
-  "altTitle": "This is the Top Part Time",
-  "url": "https://comix.li/title/dmgk3-this-is-the-top-part-time"
- },
- {
-  "id": "al194304",
-  "title": "Master-Peace",
-  "site": "Comix",
-  "url": "https://comix.li/title/d05k3-master-peace"
- },
- {
-  "id": "link:k48a6j",
-  "title": "Bite Marks of a Scumbag",
-  "site": "Comix",
-  "url": "https://comix.li/title/gmw59-bite-marks-of-a-scumbag"
- },
- {
   "id": "km:https://mangadex.org/title/f9bb3ec0-4eb1-4307-b5c8-7a5a0c41b982",
   "title": "Satori Reijou no Misukasenai Kanjou",
   "site": "MangaDex",
@@ -93,7 +36,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/hair-raising-desires",
   "title": "Hair-Raising Desires",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 22247225510,
   "mbId": 89931
  },
@@ -136,6 +79,14 @@
   "url": "https://atsu.moe/manga/fEyn",
   "muId": 57190797250,
   "mbId": 566224
+ },
+ {
+  "id": "al194304",
+  "title": "Master-Peace",
+  "site": "Comix",
+  "url": "https://comix.li/title/d05k3-master-peace",
+  "muId": 10627127737,
+  "mbId": 352730
  },
  {
   "id": "km:https://mangadex.org/title/8415b15e-0ed5-414a-ac5a-f4f2371e8bf1",
@@ -234,6 +185,15 @@
   "url": "https://atsu.moe/manga/uxTl",
   "muId": 15942809415,
   "mbId": 92323
+ },
+ {
+  "id": "al206679",
+  "title": "Proceed With Caution",
+  "site": "Comix",
+  "altTitle": "Accident Zone",
+  "url": "https://comix.li/title/gk20g-accident-zone",
+  "muId": 37597547545,
+  "mbId": 572391
  },
  {
   "id": "km:https://tapas.io/series/the-insatiable-man/info",
@@ -389,14 +349,23 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/touch-my-little-brother-and-youre-dead",
   "title": "If You Lay a Hand on My Brother, You're All Dead",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 56293965831,
   "mbId": 8997
  },
  {
+  "id": "km:https://mangadex.org/title/c3e67dee-5a10-4918-b7ab-75873cd8bd71",
+  "title": "V.B. Rose",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/c3e67dee-5a10-4918-b7ab-75873cd8bd71",
+  "mdId": "c3e67dee-5a10-4918-b7ab-75873cd8bd71",
+  "muId": 37708511410,
+  "mbId": 11832
+ },
+ {
   "id": "km:https://www.tappytoon.com/en/book/until-the-tragic-male-lead-walks-again",
   "title": "A Flowery Path for the Devastated Male Lead",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 33151667532,
   "mbId": 75817
  },
@@ -580,7 +549,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/cry-for-me-crown-prince",
   "title": "Please Cry, Crown Prince",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 70280383080,
   "mbId": 49777
  },
@@ -600,6 +569,15 @@
   "url": "https://violetmanga.com/comics/a-stepmothers-guide/",
   "muId": 21782934550,
   "mbId": 5368
+ },
+ {
+  "id": "km:https://mangadex.org/title/d88a9407-b647-4357-853d-31d6c29a35df",
+  "title": "Gift",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/d88a9407-b647-4357-853d-31d6c29a35df",
+  "mdId": "d88a9407-b647-4357-853d-31d6c29a35df",
+  "muId": 66005255095,
+  "mbId": 89677
  },
  {
   "id": "km:https://tapas.io/series/lady-evony/info",
@@ -645,13 +623,23 @@
   "id": "km:https://www.lezhinus.com/en/comic/moonlitnight_allages",
   "title": "Love Came on a Moonlit Night",
   "site": "Comix",
+  "url": "https://comix.li/title/20l3n-love-came-on-a-moonlit-night",
   "muId": 37136567526,
   "mbId": 584815
  },
  {
+  "id": "al190826",
+  "title": "Behind the Scenes",
+  "site": "Comix",
+  "altTitle": "Stage Behind",
+  "url": "https://comix.li/title/m86ld-stage-behind",
+  "muId": 46762240611,
+  "mbId": 20001
+ },
+ {
   "id": "km:https://www.tappytoon.com/en/book/bring-the-love",
   "title": "Bring the Love",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 72326952454,
   "mbId": 37657
  },
@@ -720,7 +708,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/steamy-desert",
   "title": "Steamy Desert",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 49902494753,
   "mbId": 186460
  },
@@ -753,8 +741,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/the-bondservant",
   "title": "The Bondservant",
-  "site": "Comix",
-  "url": "https://comix.li/title/kn15v-the-bondservant",
+  "site": "Tappytoon",
   "muId": 51841801145,
   "mbId": 81400
  },
@@ -802,12 +789,12 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/ennead",
   "title": "Ennead",
-  "site": "Comix"
+  "site": "Tappytoon"
  },
  {
   "id": "km:https://www.tappytoon.com/en/book/all-for-my-dearest-juliet",
   "title": "For the Beautiful Juliet",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 25851613500,
   "mbId": 6523
  },
@@ -995,6 +982,14 @@
   "mbId": 90798
  },
  {
+  "id": "link:k48a6j",
+  "title": "Bite Marks of a Scumbag",
+  "site": "Comix",
+  "url": "https://comix.li/title/gmw59-bite-marks-of-a-scumbag",
+  "muId": 6517544739,
+  "mbId": 588029
+ },
+ {
   "id": "km:https://tapas.io/series/the-villainess-is-a-marionette/info",
   "title": "The Villainess Is a Marionette",
   "site": "Comix"
@@ -1009,7 +1004,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/heaven-was-my-hell",
   "title": "Heaven Was My Hell",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 41771243162,
   "mbId": 190138
  },
@@ -1079,6 +1074,15 @@
   "mbId": 253
  },
  {
+  "id": "km:https://mangadex.org/title/095d36e0-bbeb-4b7d-9c1f-6fc8a0d3ec8b",
+  "title": "Watashitachi wa Dekoboko Shiteiru",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/095d36e0-bbeb-4b7d-9c1f-6fc8a0d3ec8b",
+  "mdId": "095d36e0-bbeb-4b7d-9c1f-6fc8a0d3ec8b",
+  "muId": 53294531562,
+  "mbId": 52373
+ },
+ {
   "id": "km:https://tapas.io/series/an-extra-stole-the-male-leads/info",
   "title": "The Male Leads Were Stolen by an Extra",
   "site": "Comix",
@@ -1115,6 +1119,14 @@
   "url": "https://atsu.moe/manga/kKdU",
   "muId": 56527728884,
   "mbId": 5321
+ },
+ {
+  "id": "al164535",
+  "title": "Codename: Anastasia",
+  "site": "Comix",
+  "url": "https://comix.li/title/qqw71-codename-anastasia",
+  "muId": 3903457859,
+  "mbId": 88262
  },
  {
   "id": "km:https://mangadex.org/title/bcdd4ddf-4d93-4a13-8c80-f6f8e0ea09ca",
@@ -1200,9 +1212,17 @@
   "mbId": 5167
  },
  {
+  "id": "km:https://www.omoi.com/series/interplanetary-intercourse",
+  "title": "Interplanetary Intercourse",
+  "site": "Omoi",
+  "url": "https://www.omoi.com/series/interplanetary-intercourse",
+  "muId": 27710175450,
+  "mbId": 67576
+ },
+ {
   "id": "km:https://www.tappytoon.com/en/book/carnephelias-curse-is-never-ending",
   "title": "Carnephelia’s Curse is Never Ending",
-  "site": "Comix"
+  "site": "Tappytoon"
  },
  {
   "id": "km:https://atsu.moe/manga/woOx",
@@ -1243,9 +1263,18 @@
   "mbId": 2630
  },
  {
+  "id": "al194529",
+  "title": "Tabalbaimnida",
+  "site": "Comix",
+  "altTitle": "This is the Top Part Time",
+  "url": "https://comix.li/title/dmgk3-this-is-the-top-part-time",
+  "muId": 22738593678,
+  "mbId": 352602
+ },
+ {
   "id": "km:https://www.webtoons.com/en/fantasy/the-spark-in-your-eyes/list?title_no=3210",
   "title": "The Spark in Your Eyes",
-  "site": "Comix",
+  "site": "Webtoon",
   "muId": 39882263655,
   "mbId": 147
  },
@@ -1260,7 +1289,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/how-i-remarried-that-monster-m",
   "title": "How I Remarried That Monster",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 78173691524,
   "mbId": 370132
  },
@@ -1283,7 +1312,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/no-love-zone",
   "title": "No Love Zone",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 35535925753,
   "mbId": 35502
  },
@@ -1298,7 +1327,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/love-kitsch-crunch",
   "title": "Love Kitsch Crunch",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 38513335150,
   "mbId": 91616
  },
@@ -1318,6 +1347,12 @@
   "mbId": 89117
  },
  {
+  "id": "al214466",
+  "title": "Disorder and Desire",
+  "site": "Comix",
+  "url": "https://comix.li/title/7l32m-disorder-and-desire"
+ },
+ {
   "id": "km:https://tapas.io/series/my-failing-divorce/info",
   "title": "I Failed to Divorce My Husband",
   "site": "Comix",
@@ -1331,6 +1366,13 @@
   "url": "https://www.omoi.com/series/the-dragon-princes-ill-mated-betrothal",
   "muId": 41540870287,
   "mbId": 81062
+ },
+ {
+  "id": "km:https://mangadex.org/title/dabb3aeb-1985-4161-9b07-acc62f5e0fb6",
+  "title": "Cheese in the Trap : Newlywed Story",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/dabb3aeb-1985-4161-9b07-acc62f5e0fb6",
+  "mdId": "dabb3aeb-1985-4161-9b07-acc62f5e0fb6"
  },
  {
   "id": "km:https://atsu.moe/manga/1lK29",
@@ -1369,7 +1411,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/villainess-lives-again",
   "title": "The Villainess Lives Again",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 39624499527,
   "mbId": 644
  },
@@ -1385,14 +1427,14 @@
  {
   "id": "km:https://www.webtoons.com/en/romance/in-between/list?title_no=6753",
   "title": "In Between",
-  "site": "Comix",
+  "site": "Webtoon",
   "muId": 55952595911,
   "mbId": 78195
  },
  {
   "id": "km:https://www.tappytoon.com/en/book/anything-but-marriage-mr-villain",
   "title": "Mastermind, I'll Do Anything For You But Marriage!",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 37370610655,
   "mbId": 87709
  },
@@ -1453,6 +1495,12 @@
   "mbId": 188361
  },
  {
+  "id": "al159469",
+  "title": "Honey Trouble",
+  "site": "Comix",
+  "url": "https://comix.li/title/ydzn6-honey-trouble"
+ },
+ {
   "id": "km:https://mangadex.org/title/79a1b98d-6bdb-41f5-b2a1-d266f193b6d9",
   "title": "The Lewd Demon",
   "site": "MangaDex",
@@ -1469,7 +1517,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/concubine-contract",
   "title": "Contract Concubine",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 5846977206,
   "mbId": 35767
  },
@@ -1505,9 +1553,15 @@
  {
   "id": "km:https://www.webtoons.com/en/romance/sheathe-your-sword-in-the-bedroom/list?title_no=9876",
   "title": "Sheathe Your Sword in the Bedroom",
-  "site": "Comix",
+  "site": "Webtoon",
   "muId": 76338135176,
   "mbId": 190224
+ },
+ {
+  "id": "al192049",
+  "title": "Incomplete Combustion",
+  "site": "Comix",
+  "url": "https://comix.li/title/lld8e-incomplete-combustion"
  },
  {
   "id": "km:https://tapas.io/series/i-wish-i-could-have-two-beds/info",
@@ -1705,6 +1759,15 @@
   "mdId": "2fdf9c63-9ccd-4098-840c-853307075f5f",
   "muId": 28072971687,
   "mbId": 128191
+ },
+ {
+  "id": "km:https://mangadex.org/title/a230bf46-68d9-4b70-8948-8c095f9f6b98",
+  "title": "Usotsuki wa Koikogareru",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/a230bf46-68d9-4b70-8948-8c095f9f6b98",
+  "mdId": "a230bf46-68d9-4b70-8948-8c095f9f6b98",
+  "muId": 23402129787,
+  "mbId": 43894
  },
  {
   "id": "km:https://mangadex.org/title/972e9773-133c-46ba-a40b-5bba7fbd1a7a",
@@ -2043,6 +2106,15 @@
   "mbId": 8163
  },
  {
+  "id": "km:https://mangadex.org/title/11e2ed11-d713-4fb6-b1df-9da410721e30",
+  "title": "Usotsuki Mille Feuille",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/11e2ed11-d713-4fb6-b1df-9da410721e30",
+  "mdId": "11e2ed11-d713-4fb6-b1df-9da410721e30",
+  "muId": 68904052733,
+  "mbId": 42735
+ },
+ {
   "id": "km:https://mangadex.org/title/3c488225-ad7f-48ee-9bfd-81bcd11113e1",
   "title": "I've Become a True Villainess",
   "site": "MangaDex",
@@ -2120,7 +2192,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/for-the-queendom",
   "title": "For the Queendom",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 56001821732,
   "mbId": 66648
  },
@@ -2141,7 +2213,7 @@
  {
   "id": "km:https://www.webtoons.com/en/romance/marriage-under-wraps/list?title_no=10338",
   "title": "Marriage Under Wraps",
-  "site": "Comix",
+  "site": "Webtoon",
   "muId": 40873545863,
   "mbId": 584605
  },
@@ -2324,7 +2396,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/how-a-mage-welcomes-death",
   "title": "The Way the Mage Faces Death",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 1141896734,
   "mbId": 51587
  },
@@ -2339,7 +2411,7 @@
  {
   "id": "km:https://www.tappytoon.com/en/book/to-my-husbands-new-wife",
   "title": "To My Husband's New Wife",
-  "site": "Comix",
+  "site": "Tappytoon",
   "muId": 54172221389,
   "mbId": 587983
  },
@@ -2365,5 +2437,12 @@
   "url": "https://mangaplus.shueisha.co.jp/titles/100874",
   "muId": 73767894124,
   "mbId": 612161
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/olgami/",
+  "title": "Trapped",
+  "site": "Violet Scans",
+  "altTitle": "Olgami",
+  "url": "https://violetmanga.com/comics/olgami/"
  }
 ]
