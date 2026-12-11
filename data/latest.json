@@ -1,0 +1,2060 @@
+{
+ "updatedAt": "2026-12-11T10:06:02.993Z",
+ "sites": {
+  "Comix": {
+   "titles": 15,
+   "found": 9,
+   "blocked": 3,
+   "failed": 6,
+   "skipped": 12,
+   "errors": {
+    "used a backup source": 3,
+    "not found on MangaUpdates": 6
+   },
+   "fallback": 9
+  },
+  "MangaDex": {
+   "titles": 92,
+   "found": 76,
+   "blocked": 0,
+   "failed": 16,
+   "skipped": 0,
+   "errors": {
+    "used a backup source": 17,
+    "not found on MangaUpdates": 16
+   },
+   "fallback": 17
+  },
+  "Atsumaru": {
+   "titles": 98,
+   "found": 84,
+   "blocked": 3,
+   "failed": 14,
+   "skipped": 95,
+   "errors": {
+    "used a backup source": 3,
+    "not found on MangaUpdates": 14
+   },
+   "fallback": 84
+  },
+  "MangaUpdates": {
+   "titles": 48,
+   "found": 39,
+   "blocked": 0,
+   "failed": 9,
+   "skipped": 0,
+   "errors": {
+    "not found on MangaUpdates": 9
+   }
+  },
+  "Violet Scans": {
+   "titles": 25,
+   "found": 25,
+   "blocked": 0,
+   "failed": 0,
+   "skipped": 0,
+   "errors": {}
+  },
+  "kmanga.kodansha.com": {
+   "titles": 3,
+   "found": 3,
+   "blocked": 0,
+   "failed": 0,
+   "skipped": 0,
+   "errors": {
+    "used a backup source": 3
+   },
+   "fallback": 3
+  },
+  "omoi.com": {
+   "titles": 9,
+   "found": 9,
+   "blocked": 0,
+   "failed": 0,
+   "skipped": 0,
+   "errors": {}
+  },
+  "mangaplus.shueisha.co.jp": {
+   "titles": 8,
+   "found": 2,
+   "blocked": 0,
+   "failed": 6,
+   "skipped": 0,
+   "errors": {
+    "not found on MangaUpdates": 6,
+    "used a backup source": 2
+   },
+   "fallback": 2
+  },
+  "MangaDex (by title)": {
+   "titles": 1,
+   "found": 0,
+   "blocked": 0,
+   "failed": 1,
+   "skipped": 0,
+   "errors": {
+    "not found on MangaUpdates": 1
+   }
+  },
+  "comikey.com": {
+   "titles": 1,
+   "found": 1,
+   "blocked": 0,
+   "failed": 0,
+   "skipped": 0,
+   "errors": {
+    "used a backup source": 1
+   },
+   "fallback": 1
+  },
+  "en-thunderscans.com": {
+   "titles": 1,
+   "found": 1,
+   "blocked": 0,
+   "failed": 0,
+   "skipped": 0,
+   "errors": {}
+  }
+ },
+ "results": {
+  "km:https://www.tappytoon.com/en/book/hair-raising-desires": {
+   "latest": 22,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://comikey.com/comics/assassin-cinderella-manga/656/": {
+   "latest": 7,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/bbqva": {
+   "latest": 10,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://violetmanga.com/comics/it-was-just-a-contract-marriage/": {
+   "latest": 183,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2025/01/2025-10-10-02-35-14-1760063714233.jpg",
+   "title": "It Was Just a Contract Marriage Manga | Violet Scans"
+  },
+  "km:https://mangadex.org/title/f9bb3ec0-4eb1-4307-b5c8-7a5a0c41b982": {
+   "latest": 3,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://en-thunderscans.com/comics/the-forgotten-field/": {
+   "latest": 202,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "en-thunderscans.com",
+   "ok": true
+  },
+  "km:https://www.omoi.com/series/love-out-on-a-limb": {
+   "latest": 1,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "omoi.com",
+   "ok": true,
+   "cover": "https://production.image.azuki.co/fd41faed-4c2e-4c99-ab48-1cb6aee40941/1200_1200-630_contain_d12e44.jpg",
+   "title": "Love Out on a Limb on Omoi"
+  },
+  "link:tzey5g": {
+   "latest": 23.1,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex (backup)",
+   "ok": true,
+   "mdId": "dbc4c472-0355-4a16-a81f-0708b27ad4bd"
+  },
+  "km:https://tapas.io/series/id-prefer-bankruptcy-over-marriage/info": {
+   "latest": 75,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://kmanga.kodansha.com/title/10364": {
+   "latest": 41.5,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex (backup)",
+   "ok": true,
+   "mdId": "2476b55c-77a3-40f7-93f5-e2269222eb4c"
+  },
+  "km:https://atsu.moe/manga/lRz2": {
+   "latest": 61,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/c2a12541-9dd7-4eb3-a896-45e7b9314ec2": {
+   "latest": 3,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "c2a12541-9dd7-4eb3-a896-45e7b9314ec2"
+  },
+  "km:https://violetmanga.com/comics/endless-yearning/": {
+   "latest": 300,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/04/2026-09-20-11-30-01-1789947001053.jpg",
+   "title": "Endless Yearning Manga | Violet Scans"
+  },
+  "al194304": {
+   "latest": 23,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://tapas.io/series/its-not-your-baby/info": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex (by title)",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://www.omoi.com/series/my-fiance-lost-his-memory-he-should-have-forgotten-about-me-but-he-still-showers-me-with-love": {
+   "latest": 8,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "omoi.com",
+   "ok": true,
+   "cover": "https://production.image.azuki.co/87bcd0ee-53de-41dc-abfb-0150acf341a2/1200_1200-630_contain_d12e44.jpg",
+   "title": "My Fiance Lost His Memory: He Should Have Forgotten About Me, But He Still Showers Me With Love on Omoi"
+  },
+  "km:https://mangaplus.shueisha.co.jp/titles/100793": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "mangaplus.shueisha.co.jp",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/CyqoS": {
+   "latest": 145,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/88949f72-43b8-48af-94a0-dc639e44be07": {
+   "latest": 28,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "88949f72-43b8-48af-94a0-dc639e44be07"
+  },
+  "km:https://kmanga.kodansha.com/title/10578": {
+   "latest": 3,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "al206679": {
+   "latest": 25,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://violetmanga.com/comics/how-to-get-my-husband-on-my-side/": {
+   "latest": 137,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2025/03/2026-12-02-08-24-38-1796243078310-713x1024.jpg",
+   "title": "How to Get My Husband on My Side Manga | Violet Scans"
+  },
+  "km:https://atsu.moe/manga/fEyn": {
+   "latest": 32,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.omoi.com/series/interplanetary-intercourse": {
+   "latest": 1,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "omoi.com",
+   "ok": true,
+   "cover": "https://production.image.azuki.co/7632d118-a424-4ff5-bda3-c3d2c810e560/1200_1200-630_contain_d12e44.jpg",
+   "title": "Interplanetary Intercourse on Omoi"
+  },
+  "km:https://mangadex.org/title/8415b15e-0ed5-414a-ac5a-f4f2371e8bf1": {
+   "latest": 57,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "8415b15e-0ed5-414a-ac5a-f4f2371e8bf1"
+  },
+  "km:https://tapas.io/series/off-track-comic/info": {
+   "latest": 17,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://tapas.io/series/i-think-my-friends-going-to-become-the-demon-king/info": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://kmanga.kodansha.com/title/10444": {
+   "latest": 22,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://violetmanga.com/comics/the-real-daughter-is-back/": {
+   "latest": 145,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2025/03/2025-03-21-08-00-22-1742587222622.jpg",
+   "title": "The Real Daughter is Back Manga | Violet Scans"
+  },
+  "km:https://atsu.moe/manga/C5pS": {
+   "latest": 41,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/fb9fb9a7-a661-49ae-a6bb-2d160b105184": {
+   "latest": 42,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "fb9fb9a7-a661-49ae-a6bb-2d160b105184"
+  },
+  "km:https://www.lezhinus.com/en/comic/moonlitnight_allages": {
+   "latest": 31,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://tapas.io/series/the-insatiable-man/info": {
+   "latest": 13,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangaplus.shueisha.co.jp/titles/100761": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "mangaplus.shueisha.co.jp",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://www.omoi.com/series/the-dragon-princes-ill-mated-betrothal": {
+   "latest": 32,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "omoi.com",
+   "ok": true,
+   "cover": "https://production.image.azuki.co/1c112aef-9e65-40be-92f2-492e0bd3087e/1200_1200-630_contain_d12e44.jpg",
+   "title": "The Dragon Prince&#x27;s Ill-Mated Betrothal on Omoi"
+  },
+  "km:https://violetmanga.com/comics/mothers-contract-marriage/": {
+   "latest": 124,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/08/2026-12-04-12-47-58-1796388478630.jpg",
+   "title": "Mother&#039;s Contract Marriage Manga | Violet Scans"
+  },
+  "km:https://www.tappytoon.com/en/book/touch-my-little-brother-and-youre-dead": {
+   "latest": 44,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/67610344-3511-4f5c-b13e-d4a6db395439": {
+   "latest": 33,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/2JhRw": {
+   "latest": 13.3,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex (backup)",
+   "ok": true,
+   "mdId": "0026052c-9091-4dc7-915c-dffce9559234"
+  },
+  "km:https://mangaplus.shueisha.co.jp/titles/100738": {
+   "latest": 1,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "al190826": {
+   "latest": 7,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex (backup)",
+   "ok": true,
+   "mdId": "ab26d427-c109-4f10-aee8-6bc03047e7d4"
+  },
+  "km:https://www.tappytoon.com/en/book/until-the-tragic-male-lead-walks-again": {
+   "latest": 22,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://violetmanga.com/comics/a-stepmothers-guide/": {
+   "latest": 183,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/08/2026-08-21-02-02-26-1787320946525.jpeg",
+   "title": "A Stepmother&#039;s Guide Manga | Violet Scans"
+  },
+  "km:https://mangadex.org/title/2748775c-1362-4df6-a820-eb222aa7958f": {
+   "latest": 16,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "2748775c-1362-4df6-a820-eb222aa7958f"
+  },
+  "km:https://atsu.moe/manga/uxTl": {
+   "latest": 57,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.omoi.com/series/we-apply-love-to-our-wounds": {
+   "latest": 18,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "omoi.com",
+   "ok": true,
+   "cover": "https://production.image.azuki.co/c4006b36-2cda-47b1-936c-472df9c2c882/1200_1200-630_contain_d12e44.jpg",
+   "title": "We Apply Love to Our Wounds on Omoi"
+  },
+  "km:https://tapas.io/series/his-majestys-secret-heroine/info": {
+   "latest": 139,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/7RX79": {
+   "latest": 128,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/42580af3-7171-4013-87ed-e37d98bfb62c": {
+   "latest": 128,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "42580af3-7171-4013-87ed-e37d98bfb62c"
+  },
+  "km:https://violetmanga.com/comics/the-villainess-who-bound-the-black-wolf-prince/": {
+   "latest": 61,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/11/2026-11-09-07-11-06-1794251466250.webp",
+   "title": "The Villainess Who Bound the Black Wolf Prince Manga | Violet Scans"
+  },
+  "km:https://www.omoi.com/series/weve-got-two-divorces-and-no-labels-between-us": {
+   "latest": 20,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "omoi.com",
+   "ok": true,
+   "cover": "https://production.image.azuki.co/cbcd823f-1eb0-4b5d-af1f-b527c18bccd7/1200_1200-630_contain_d12e44.jpg",
+   "title": "We&#x27;ve Got Two Divorces and No Labels Between Us on Omoi"
+  },
+  "km:https://tapas.io/series/i-dont-want-to-play-matchmaker/info": {
+   "latest": 123,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/mijkV": {
+   "latest": 23,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/7e6d0cd0-a97e-478b-98c7-4840f3796bb6": {
+   "latest": 10,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "7e6d0cd0-a97e-478b-98c7-4840f3796bb6"
+  },
+  "link:k48a6j": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Comix",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangaplus.shueisha.co.jp/titles/100851": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "mangaplus.shueisha.co.jp",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://violetmanga.com/comics/villainess-katrinas-art-of-condemnation/": {
+   "latest": 147,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/08/2026-08-17-09-41-01-1787002861540.jpeg",
+   "title": "Villainess Katrina&#039;s Art of Condemnation Manga | Violet Scans"
+  },
+  "km:https://tapas.io/series/unauthorized-access/info": {
+   "latest": 20,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.omoi.com/series/my-fiance-seems-to-be-cheating-on-me-is-it-okay-that-i-want-to-be-a-trendy-villainess": {
+   "latest": 20,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "omoi.com",
+   "ok": true,
+   "cover": "https://production.image.azuki.co/6de16187-6f66-45fd-9ab6-8c5b7f2bead8/1200_1200-630_contain_d12e44.jpg",
+   "title": "My Fiance Seems to be Cheating on Me! Is it Okay that I Want to be a Trendy Villainess? on Omoi"
+  },
+  "al164535": {
+   "latest": 27,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/be1d2cc1-f4f4-415e-955e-d4f1f5fa68ee": {
+   "latest": 2,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "be1d2cc1-f4f4-415e-955e-d4f1f5fa68ee"
+  },
+  "km:https://violetmanga.com/comics/the-pure-love-of-the-fallen-angel-komori-kun/": {
+   "latest": 108,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/08/2026-08-08-09-29-59-1786224599244.jpg",
+   "title": "The Pure Love of the Fallen Angel Komori-kun Manga | Violet Scans"
+  },
+  "km:https://www.tappytoon.com/en/book/cry-for-me-crown-prince": {
+   "latest": 3,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://tapas.io/series/lady-evony/info": {
+   "latest": 194,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://violetmanga.com/comics/miss-pendleton/": {
+   "latest": 206,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2025/01/2026-06-05-03-55-07-1780631707772.jpg",
+   "title": "Miss Pendleton Manga | Violet Scans"
+  },
+  "km:https://www.omoi.com/series/shoot-juliet-down": {
+   "latest": 1,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "omoi.com",
+   "ok": true,
+   "cover": "https://production.image.azuki.co/6735ce01-42f6-46bd-8f3b-f1ea80c089dd/1200_1200-630_contain_d12e44.jpg",
+   "title": "Shoot Juliet Down on Omoi"
+  },
+  "km:https://mangadex.org/title/113d8f0c-4687-4e1f-a0b6-54665cde5929": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangaplus.shueisha.co.jp/titles/100836": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "mangaplus.shueisha.co.jp",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://www.tappytoon.com/en/book/bring-the-love": {
+   "latest": 67,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/AxLF": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "al194529": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Comix",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://violetmanga.com/comics/marrying-the-enemys-illegitimate-child/": {
+   "latest": 188,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/05/2026-06-18-02-51-11-1781794271178.png",
+   "title": "Marrying the Enemy’s Illegitimate Child Manga | Violet Scans"
+  },
+  "km:https://mangadex.org/title/63a79a9a-ebbe-4dd3-8cb0-39bb15d0f566": {
+   "latest": 6,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/Dldo": {
+   "latest": 72,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.omoi.com/series/one-night-i-threatened-my-stalker-and-made-him-my-boyfriend": {
+   "latest": 43,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "omoi.com",
+   "ok": true,
+   "cover": "https://production.image.azuki.co/18a9d0ea-9915-4557-8461-8b3259c004d3/1200_1200-630_contain_d12e44.jpg",
+   "title": "One Night I Threatened My Stalker and Made Him My Boyfriend on Omoi"
+  },
+  "km:https://mangaplus.shueisha.co.jp/titles/100179": {
+   "latest": 7.5,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex (backup)",
+   "ok": true,
+   "mdId": "94bfc769-f5e5-4f88-838c-4f69e7a663c2"
+  },
+  "km:https://violetmanga.com/comics/i-was-supposed-to-be-a-stalker-lady-but-somehow-im-being-adored-instead/": {
+   "latest": 104,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/01/2026-01-20-03-59-32-1768924772543.png",
+   "title": "I Was Supposed to Be a Stalker Lady, but Somehow I&#039;m Being Adored Instead Manga | Violet Scans"
+  },
+  "km:https://atsu.moe/manga/0CkRj": {
+   "latest": 16,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/22f8f44b-823d-4adc-889e-33f307203d8b": {
+   "latest": 4,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.tappytoon.com/en/book/steamy-desert": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "al214466": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Comix",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://violetmanga.com/comics/after-the-possessor-left/": {
+   "latest": 102,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/07/2026-09-21-01-19-30-1789996770016.jpeg",
+   "title": "After The Possessor Left Manga | Violet Scans"
+  },
+  "km:https://atsu.moe/manga/wzIj": {
+   "latest": 127,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/2e77c487-5436-4e1f-86ad-d8c37860a00f": {
+   "latest": 18,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.tappytoon.com/en/book/the-bondservant": {
+   "latest": 94,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/dRay": {
+   "latest": 59,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://violetmanga.com/comics/were-getting-a-divorce-the-perfect-divorce-plan-of-a-sacrificial-lady-and-a-ruthless-military-officer/": {
+   "latest": 54,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/08/2026-08-14-02-43-55-1786675435707.webp",
+   "title": "We’re Getting a Divorce: The Perfect Divorce Plan of a Sacrificial Lady and a Ruthless Military Officer Manga | Violet Scans"
+  },
+  "km:https://mangaplus.shueisha.co.jp/titles/100876": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "mangaplus.shueisha.co.jp",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://www.tappytoon.com/en/book/ennead": {
+   "latest": 2,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/4c0808ae-1544-4d19-b618-4734cbacad3d": {
+   "latest": 7,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "4c0808ae-1544-4d19-b618-4734cbacad3d"
+  },
+  "km:https://atsu.moe/manga/2VM4c": {
+   "latest": 60,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "al159469": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Comix",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://www.tappytoon.com/en/book/all-for-my-dearest-juliet": {
+   "latest": 106,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/527246bc-2575-4ec7-93bf-4cf6951ac671": {
+   "latest": 12,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "527246bc-2575-4ec7-93bf-4cf6951ac671"
+  },
+  "km:https://violetmanga.com/comics/after-i-died-my-little-groom-changed/": {
+   "latest": 120,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2025/11/2026-09-10-01-34-21-1789047261004.jpeg",
+   "title": "After I Died, My Little Groom Changed Manga | Violet Scans"
+  },
+  "km:https://atsu.moe/manga/61z56": {
+   "latest": 94,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://violetmanga.com/comics/the-counts-secret-maid/": {
+   "latest": 119,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2024/12/2026-09-07-05-49-14-1788803354385.webp",
+   "title": "The Count&#039;s Secret Maid Manga | Violet Scans"
+  },
+  "km:https://atsu.moe/manga/FPAJs": {
+   "latest": 29,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangaplus.shueisha.co.jp/titles/100874": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "mangaplus.shueisha.co.jp",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/678fce3b-c03c-4a77-b7fc-c60006126971": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "al192049": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Comix",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://violetmanga.com/comics/our-guilds-idol/": {
+   "latest": 183,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/08/2026-09-06-10-10-12-1788732612924.jpg",
+   "title": "Our Guild&#039;s Idol Manga | Violet Scans"
+  },
+  "al129247": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/014be943-b6bb-4f70-ba5d-d3fa8664d21b": {
+   "latest": 8,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "014be943-b6bb-4f70-ba5d-d3fa8664d21b"
+  },
+  "km:https://atsu.moe/manga/X4eg": {
+   "latest": 38,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://tapas.io/series/the-villainess-is-a-marionette/info": {
+   "latest": 111,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://violetmanga.com/comics/this-marriage-will-surely-succeed/": {
+   "latest": 195,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2025/01/2026-11-04-01-02-47-1793797367860.jpeg",
+   "title": "This Marriage Will Surely Succeed Manga | Violet Scans"
+  },
+  "km:https://mangadex.org/title/b6b4ef4f-215e-426e-b69e-2755783334e3": {
+   "latest": 3,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "b6b4ef4f-215e-426e-b69e-2755783334e3"
+  },
+  "km:https://atsu.moe/manga/od50": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://tapas.io/series/hate-mate/info": {
+   "latest": 19,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/hnCH": {
+   "latest": 8,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://violetmanga.com/comics/to-be-loved/": {
+   "latest": 171,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/09/2026-09-19-12-04-04-1789819444567.jpg",
+   "title": "To Be Loved Manga | Violet Scans"
+  },
+  "km:https://www.tappytoon.com/en/book/for-the-queendom": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Comix",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/a59f050b-310d-4617-9b91-543f59807a94": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/BFyIi": {
+   "latest": 20,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://violetmanga.com/comics/ill-be-the-matriarch-in-this-life/": {
+   "latest": 243,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2025/02/2026-10-29-10-43-42-1793270622347.jpg",
+   "title": "I’ll Be The Matriarch In This Life Manga | Violet Scans"
+  },
+  "km:https://www.tappytoon.com/en/book/how-a-mage-welcomes-death": {
+   "latest": 10,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/MhId5": {
+   "latest": 134,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.tappytoon.com/en/book/heaven-was-my-hell": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/6c92ccb2-4d68-4eb7-bcaf-0a2ade93b74c": {
+   "latest": 6,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "6c92ccb2-4d68-4eb7-bcaf-0a2ade93b74c"
+  },
+  "km:https://violetmanga.com/comics/under-the-oak-tree/": {
+   "latest": 171,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/01/2026-08-23-06-11-32-1787508692561.webp",
+   "title": "Under the Oak Tree Manga | Violet Scans"
+  },
+  "km:https://atsu.moe/manga/cxc2": {
+   "latest": 126,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://tapas.io/series/the-majesty-makeover/info": {
+   "latest": 12,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/c679bf28-e054-4bb7-93e6-18c089ee79f1": {
+   "latest": 17.1,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "c679bf28-e054-4bb7-93e6-18c089ee79f1"
+  },
+  "km:https://atsu.moe/manga/VCj6C": {
+   "latest": 70,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://violetmanga.com/comics/becoming-the-villains-family/": {
+   "latest": 188,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2025/02/2026-08-13-01-10-12-1786626612788.jpeg",
+   "title": "Becoming The Villain’s Family Manga | Violet Scans"
+  },
+  "km:https://atsu.moe/manga/AR16n": {
+   "latest": 114,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/be8f73dd-8591-477c-a90a-8bc2cf02107d": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://violetmanga.com/comics/101st-confession/": {
+   "latest": 279,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2025/08/2025-08-07-01-52-14-1754574734709.jpg",
+   "title": "101st Confession Manga | Violet Scans"
+  },
+  "km:https://tapas.io/series/roxana/info": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/0866b37c-f4ae-41fd-b6fd-3f68f6c12669": {
+   "latest": 86,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "0866b37c-f4ae-41fd-b6fd-3f68f6c12669"
+  },
+  "km:https://violetmanga.com/comics/i-only-need-the-dukes-child/": {
+   "latest": 96,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2026/04/2026-04-07-02-11-58-1775571118540.jpg",
+   "title": "I Only Need the Duke&#039;s Child Manga | Violet Scans"
+  },
+  "km:https://tapas.io/series/my-numbered-days-of-happiness/info": {
+   "latest": 67,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/xh1K": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://tapas.io/series/an-extra-stole-the-male-leads/info": {
+   "latest": 102,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://violetmanga.com/comics/im-a-phantom-thief-but-i-faked-a-marriage-with-an-investigator/": {
+   "latest": 50,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Violet Scans",
+   "ok": true,
+   "cover": "https://violetmanga.com/wp-content/uploads/2025/10/2026-08-16-01-42-52-1786887772973.jpeg",
+   "title": "I’m a Phantom Thief But I Faked a Marriage With an Investigator Manga | Violet Scans"
+  },
+  "km:https://atsu.moe/manga/uNdt": {
+   "latest": 88,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/23d49e6b-73b8-4d91-9544-1292a4ce68f8": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://tapas.io/series/we-hate-the-male-lead/info": {
+   "latest": 10,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/6SwNu": {
+   "latest": 98,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/09e6e501-b38b-410e-9856-f4e5b1b61481": {
+   "latest": 17,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "09e6e501-b38b-410e-9856-f4e5b1b61481"
+  },
+  "km:https://www.tappytoon.com/en/book/carnephelias-curse-is-never-ending": {
+   "latest": 2,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://tapas.io/series/my-neighbors-a-tiger/info": {
+   "latest": 36,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/2058d122-4d59-4390-97a5-b68ee77f7c4c": {
+   "latest": 40,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/ASHc": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://www.webtoons.com/en/fantasy/the-spark-in-your-eyes/list?title_no=3210": {
+   "latest": 229,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/c_63": {
+   "latest": 5,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.tappytoon.com/en/book/how-i-remarried-that-monster-m": {
+   "latest": 54,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/79329ebe-235d-44e0-ae42-d233f6d5f954": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/uSlgj": {
+   "latest": 84,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.tappytoon.com/en/book/no-love-zone": {
+   "latest": 44,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/7d85e2eb-f92a-49cb-9b5e-67f6408de6b0": {
+   "latest": 5,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "7d85e2eb-f92a-49cb-9b5e-67f6408de6b0"
+  },
+  "km:https://atsu.moe/manga/EW1d": {
+   "latest": 20,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.tappytoon.com/en/book/love-kitsch-crunch": {
+   "latest": 10,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/1665a35c-8284-4fc8-8a28-0edd12e28c92": {
+   "latest": 3,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "1665a35c-8284-4fc8-8a28-0edd12e28c92"
+  },
+  "km:https://atsu.moe/manga/pY9G": {
+   "latest": 1,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/0a1caa35-205d-49f5-a611-018abe0b9433": {
+   "latest": 37.5,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "0a1caa35-205d-49f5-a611-018abe0b9433"
+  },
+  "km:https://atsu.moe/manga/UW1pg": {
+   "latest": 152,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.lezhinus.com/en/comic/error_detected": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/ZTHIK": {
+   "latest": 65,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/03a7e459-3b16-465e-b563-97040dc59347": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://tapas.io/series/my-failing-divorce/info": {
+   "latest": 99,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/oZLcO": {
+   "latest": 38,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.tappytoon.com/en/book/villainess-lives-again": {
+   "latest": 48,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/98017a70-5580-40fb-9d69-69e377325484": {
+   "latest": 18,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "98017a70-5580-40fb-9d69-69e377325484"
+  },
+  "km:https://atsu.moe/manga/ejG-": {
+   "latest": 54,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.webtoons.com/en/romance/in-between/list?title_no=6753": {
+   "latest": 101,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/11f236fa-3aa3-45f5-bf55-bcd59c9c3165": {
+   "latest": 6,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "11f236fa-3aa3-45f5-bf55-bcd59c9c3165"
+  },
+  "km:https://atsu.moe/manga/8VXs": {
+   "latest": 40,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.tappytoon.com/en/book/anything-but-marriage-mr-villain": {
+   "latest": 80,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/h2IA": {
+   "latest": 2,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/7f4c9a81-88a3-4794-bfdb-5b881f905040": {
+   "latest": 8,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "7f4c9a81-88a3-4794-bfdb-5b881f905040"
+  },
+  "km:https://atsu.moe/manga/6NNea": {
+   "latest": 58,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/ff21e8be-0278-4617-834a-1ee715da8981": {
+   "latest": 40.7,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "ff21e8be-0278-4617-834a-1ee715da8981"
+  },
+  "km:https://atsu.moe/manga/ts9k6": {
+   "latest": 79,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://tapas.io/series/full-moon-alchemist/info": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/7d5c90c9-d63d-4d11-b138-037fadfe8978": {
+   "latest": 3,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "7d5c90c9-d63d-4d11-b138-037fadfe8978"
+  },
+  "km:https://atsu.moe/manga/gLQIp": {
+   "latest": 37,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://tapas.io/series/a-wicked-tale-of-cinderellas-stepmom/info": {
+   "latest": 87,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/d0071eca-700f-4f98-9309-a1a839655a57": {
+   "latest": 241,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "d0071eca-700f-4f98-9309-a1a839655a57"
+  },
+  "km:https://www.tappytoon.com/en/book/concubine-contract": {
+   "latest": 68,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/b94788db-d6e4-46bb-9eac-df5bfa11c702": {
+   "latest": 3,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "b94788db-d6e4-46bb-9eac-df5bfa11c702"
+  },
+  "km:https://atsu.moe/manga/ylKiw": {
+   "latest": 38.1,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex (backup)",
+   "ok": true,
+   "mdId": "99f7458e-c881-4544-ae05-59701b226988"
+  },
+  "km:https://tapas.io/series/the-hand-that-once-fed/info": {
+   "latest": 134,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/4iS_": {
+   "latest": 62,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://www.webtoons.com/en/romance/sheathe-your-sword-in-the-bedroom/list?title_no=9876": {
+   "latest": 75,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/6edcd477-8e14-4917-99b2-b845bcd86354": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/LUcby": {
+   "latest": 194,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://tapas.io/series/i-wish-i-could-have-two-beds/info": {
+   "latest": 46,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/6ba9bfa6-8b07-431f-bfcb-9c7367909396": {
+   "latest": 2,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "6ba9bfa6-8b07-431f-bfcb-9c7367909396"
+  },
+  "km:https://tapas.io/series/house-garnets-archvillain/info": {
+   "latest": 48,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/bcdd4ddf-4d93-4a13-8c80-f6f8e0ea09ca": {
+   "latest": 17,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "bcdd4ddf-4d93-4a13-8c80-f6f8e0ea09ca"
+  },
+  "km:https://tapas.io/series/i-didnt-mean-to-seduce-the-male-lead/info": {
+   "latest": 52,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/kKdU": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/4c05ce80-01de-4b87-b0ac-d4e5a866def2": {
+   "latest": 13,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "4c05ce80-01de-4b87-b0ac-d4e5a866def2"
+  },
+  "km:https://www.webtoons.com/en/romance/marriage-under-wraps/list?title_no=10338": {
+   "latest": 38,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/o1jYC": {
+   "latest": 19,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/d942c3ae-221c-4e08-98d8-6c952ecec9a3": {
+   "latest": 8,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "d942c3ae-221c-4e08-98d8-6c952ecec9a3"
+  },
+  "km:https://atsu.moe/manga/woOx": {
+   "latest": 61,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/2c48d082-e5c2-48a4-a1ba-15d1602efdd7": {
+   "latest": 1,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "2c48d082-e5c2-48a4-a1ba-15d1602efdd7"
+  },
+  "km:https://atsu.moe/manga/JZmEt": {
+   "latest": 145,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/854933f8-27de-4d65-afb6-3eed5dadeede": {
+   "latest": 3,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "854933f8-27de-4d65-afb6-3eed5dadeede"
+  },
+  "al190148": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/GEiR5": {
+   "latest": 87,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://tapas.io/series/writing-my-male-leads-happily-ever-after/info": {
+   "latest": 109,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/7444481d-d14c-4e9d-b554-63d4e37a7b28": {
+   "latest": 1,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/DT48": {
+   "latest": 3,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/dbccff58-45ac-443c-b021-19a9717b5da2": {
+   "latest": 1,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "dbccff58-45ac-443c-b021-19a9717b5da2"
+  },
+  "km:https://mangadex.org/title/5a2ee9f5-ba1f-47ab-822e-e281507e3a7a": {
+   "latest": 26,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "5a2ee9f5-ba1f-47ab-822e-e281507e3a7a"
+  },
+  "km:https://www.tappytoon.com/en/book/to-my-husbands-new-wife": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/1lK29": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/tKEUr": {
+   "latest": 219,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/dabb3aeb-1985-4161-9b07-acc62f5e0fb6": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/fd17c8e2-ef55-4931-9ba7-94d6e834c050": {
+   "latest": 14.5,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "fd17c8e2-ef55-4931-9ba7-94d6e834c050"
+  },
+  "km:https://mangadex.org/title/28bb1b42-2b52-4d7c-bd15-6ed2c2eb7b50": {
+   "latest": 8,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "28bb1b42-2b52-4d7c-bd15-6ed2c2eb7b50"
+  },
+  "km:https://atsu.moe/manga/kLMq": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/eb211cad-7fdf-4215-8ea1-5c37a188ce35": {
+   "latest": 86,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "eb211cad-7fdf-4215-8ea1-5c37a188ce35"
+  },
+  "km:https://mangadex.org/title/67ea1473-50b8-4d51-97c0-41a1165c86da": {
+   "latest": 39,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/bw6h": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/94d2ed3d-839f-4b0b-80a8-a9428241e5e4": {
+   "latest": 105,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/uMWAV": {
+   "latest": 167,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/3547117f-4333-4c11-875a-cdf6b7e527c7": {
+   "latest": 7,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "3547117f-4333-4c11-875a-cdf6b7e527c7"
+  },
+  "km:https://atsu.moe/manga/AH2Iz": {
+   "latest": 59,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/rb1gN": {
+   "latest": 124,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/79a1b98d-6bdb-41f5-b2a1-d266f193b6d9": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/bZlGj": {
+   "latest": 20,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/e09aa090-5cba-49a2-8082-62db67fd654d": {
+   "latest": 8,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/YU5cS": {
+   "latest": 8,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/f3Vz": {
+   "latest": 4,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/SUvI": {
+   "latest": 3,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/91c60fc0-45e6-491a-9770-99b90269a228": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/8e8b5e4c-6221-4fb5-a70d-1e21da51034a": {
+   "latest": 10,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "8e8b5e4c-6221-4fb5-a70d-1e21da51034a"
+  },
+  "km:https://mangadex.org/title/c0b97ee6-36d0-4217-98b7-f890fc42f962": {
+   "latest": 6.5,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "c0b97ee6-36d0-4217-98b7-f890fc42f962"
+  },
+  "km:https://atsu.moe/manga/SolY": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/7215b1e8-bac1-49a2-83d9-ed62335dd849": {
+   "latest": 14,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "7215b1e8-bac1-49a2-83d9-ed62335dd849"
+  },
+  "km:https://atsu.moe/manga/G7SPe": {
+   "latest": 34,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/472fc06f-8312-4e15-b4eb-2333c95f41b4": {
+   "latest": 68,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/gPyPH": {
+   "latest": 38,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/2fdf9c63-9ccd-4098-840c-853307075f5f": {
+   "latest": 4,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "2fdf9c63-9ccd-4098-840c-853307075f5f"
+  },
+  "km:https://atsu.moe/manga/QlLG": {
+   "latest": 55,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/GJtfX": {
+   "latest": 7,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/a230bf46-68d9-4b70-8948-8c095f9f6b98": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/lj70U": {
+   "latest": 14,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/972e9773-133c-46ba-a40b-5bba7fbd1a7a": {
+   "latest": 4.5,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "972e9773-133c-46ba-a40b-5bba7fbd1a7a"
+  },
+  "km:https://mangadex.org/title/1ae96a86-b943-4c1f-8e06-e46981f6d4d3": {
+   "latest": 22,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "1ae96a86-b943-4c1f-8e06-e46981f6d4d3"
+  },
+  "km:https://atsu.moe/manga/mEkG": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/0fa5d81b-b7a8-42ac-8e5c-d9a862365b18": {
+   "latest": 102,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "0fa5d81b-b7a8-42ac-8e5c-d9a862365b18"
+  },
+  "km:https://atsu.moe/manga/oRsL": {
+   "latest": 4,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/fff9da56-267d-4d96-9190-99968a21caca": {
+   "latest": 48,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "fff9da56-267d-4d96-9190-99968a21caca"
+  },
+  "km:https://mangadex.org/title/ac47d75c-d4e5-4000-af55-47dfde215da0": {
+   "latest": 49,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "ac47d75c-d4e5-4000-af55-47dfde215da0"
+  },
+  "km:https://atsu.moe/manga/QWr6": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/0f708374-cec1-4df8-8474-50eb146f8d2a": {
+   "latest": 5.5,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "0f708374-cec1-4df8-8474-50eb146f8d2a"
+  },
+  "km:https://atsu.moe/manga/YyAB": {
+   "latest": 115,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/49ba1a0e-de08-4369-a273-cc095f0b6ec1": {
+   "latest": 5,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "49ba1a0e-de08-4369-a273-cc095f0b6ec1"
+  },
+  "km:https://atsu.moe/manga/gaRwp": {
+   "latest": 84,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/5e0da0b9-f2c8-4b3d-bdb9-ca0ef78741ec": {
+   "latest": 19,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/nGern": {
+   "latest": 74,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/30467594-1c02-476c-a5e1-85bbc0c243a7": {
+   "latest": 195,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/jnlfn": {
+   "latest": 13,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/61b4a5a9-1f3a-4aba-b89d-f6c0d943b4ee": {
+   "latest": 21.5,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "61b4a5a9-1f3a-4aba-b89d-f6c0d943b4ee"
+  },
+  "km:https://atsu.moe/manga/73Hl": {
+   "latest": 65,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/0d4b349e-b7a2-4d63-9ce0-f864e790c4a2": {
+   "latest": 77,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "0d4b349e-b7a2-4d63-9ce0-f864e790c4a2"
+  },
+  "km:https://mangadex.org/title/75732fed-087c-4fa0-bae8-7eec7286ba08": {
+   "latest": 41,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "75732fed-087c-4fa0-bae8-7eec7286ba08"
+  },
+  "km:https://atsu.moe/manga/XhWV": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/qa8v": {
+   "latest": 131,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/d277f46a-6ce9-4a6e-aafc-7dd3a3496534": {
+   "latest": 42,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/MmRZf": {
+   "latest": 44,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/55fc4546-ef4c-4997-ac2b-bc4ff3f56ca4": {
+   "latest": 3.1,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "55fc4546-ef4c-4997-ac2b-bc4ff3f56ca4"
+  },
+  "km:https://atsu.moe/manga/DcH4E": {
+   "latest": 53,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/22dc7d01-3019-474c-b944-2b77229bcac2": {
+   "latest": 17,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "22dc7d01-3019-474c-b944-2b77229bcac2"
+  },
+  "km:https://atsu.moe/manga/_b65": {
+   "latest": 89,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/IedF": {
+   "latest": 24,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/d13b6b29-146d-47a2-b09c-9a852fd068b5": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/3LGvq": {
+   "latest": 64,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/3c488225-ad7f-48ee-9bfd-81bcd11113e1": {
+   "latest": 117,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/bJTc": {
+   "latest": 12,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/6f1f3a84-f2e3-4512-93bf-009fd12cfce6": {
+   "latest": 13,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/pJrt": {
+   "latest": 52,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/U0sz": {
+   "latest": 44,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/583f60eb-afe3-4252-9a60-09196bfd823d": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/fcf89732-e954-4483-99fe-b362f3280372": {
+   "latest": 9,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "fcf89732-e954-4483-99fe-b362f3280372"
+  },
+  "km:https://atsu.moe/manga/wTze": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/dc30bdcc-422c-4dd0-934e-7166d0c489b1": {
+   "latest": 6,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "dc30bdcc-422c-4dd0-934e-7166d0c489b1"
+  },
+  "km:https://mangadex.org/title/88054906-9046-4d1f-a658-56172dd1a704": {
+   "latest": 8,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "88054906-9046-4d1f-a658-56172dd1a704"
+  },
+  "km:https://mangadex.org/title/eacbb6f6-6eb0-46b3-bdb8-d4029aa9cbff": {
+   "latest": 21,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/RJw3": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "Atsumaru",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://mangadex.org/title/dca7dfa7-12f9-4c2e-a2d0-73624cddea2c": {
+   "latest": 11,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "dca7dfa7-12f9-4c2e-a2d0-73624cddea2c"
+  },
+  "km:https://atsu.moe/manga/nxwM": {
+   "latest": 13,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/b891b872-ee9c-4daf-a187-62fe7c777445": {
+   "latest": 88,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": true,
+   "mdId": "b891b872-ee9c-4daf-a187-62fe7c777445"
+  },
+  "km:https://atsu.moe/manga/xOSI": {
+   "latest": 4,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/apPqj": {
+   "latest": 49,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/e9058357-b9e4-48df-b2b4-6343f049273c": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/wjEEW": {
+   "latest": 31,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/s2fXU": {
+   "latest": 99,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://mangadex.org/title/83fba711-34f6-4e17-80b9-9dfb911c3b3e": {
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaDex",
+   "ok": false,
+   "error": "not found on MangaUpdates"
+  },
+  "km:https://atsu.moe/manga/22Yb": {
+   "latest": 30,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/QQVm": {
+   "latest": 96,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/uDWpn": {
+   "latest": 27,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/2492E": {
+   "latest": 9,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/yxNf": {
+   "latest": 43,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  },
+  "km:https://atsu.moe/manga/igRe": {
+   "latest": 43,
+   "checkedAt": "2026-12-11T10:06:02.993Z",
+   "source": "MangaUpdates (backup)",
+   "ok": true
+  }
+ }
+}
