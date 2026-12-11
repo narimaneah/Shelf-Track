@@ -25,15 +25,6 @@
   "mbId": 200709
  },
  {
-  "id": "km:https://mangadex.org/title/c2a12541-9dd7-4eb3-a896-45e7b9314ec2",
-  "title": "Mayonaka ni Aishiteyo",
-  "site": "MangaDex",
-  "url": "https://mangadex.org/title/c2a12541-9dd7-4eb3-a896-45e7b9314ec2",
-  "mdId": "c2a12541-9dd7-4eb3-a896-45e7b9314ec2",
-  "muId": 20970532224,
-  "mbId": 601314
- },
- {
   "id": "km:https://www.tappytoon.com/en/book/hair-raising-desires",
   "title": "Hair-Raising Desires",
   "site": "Comix",
@@ -740,6 +731,7 @@
   "id": "km:https://www.tappytoon.com/en/book/the-bondservant",
   "title": "The Bondservant",
   "site": "Comix",
+  "url": "https://comix.li/title/kn15v-the-bondservant",
   "muId": 51841801145,
   "mbId": 81400
  },
@@ -1258,15 +1250,6 @@
   "mbId": 602736
  },
  {
-  "id": "km:https://mangadex.org/title/5a2ee9f5-ba1f-47ab-822e-e281507e3a7a",
-  "title": "Koi Suru Lip Tint",
-  "site": "MangaDex",
-  "url": "https://mangadex.org/title/5a2ee9f5-ba1f-47ab-822e-e281507e3a7a",
-  "mdId": "5a2ee9f5-ba1f-47ab-822e-e281507e3a7a",
-  "muId": 47442915855,
-  "mbId": 2630
- },
- {
   "id": "al194529",
   "title": "Tabalbaimnida",
   "site": "Comix",
@@ -1637,14 +1620,6 @@
   "url": "https://atsu.moe/manga/SUvI",
   "muId": 17600384191,
   "mbId": 43923
- },
- {
-  "id": "km:https://atsu.moe/manga/SolY",
-  "title": "Hotel Phryne",
-  "site": "Atsumaru",
-  "url": "https://atsu.moe/manga/SolY",
-  "muId": 65418539730,
-  "mbId": 34769
  },
  {
   "id": "km:https://tapas.io/series/house-garnets-archvillain/info",
