@@ -1,5 +1,11 @@
 [
  {
+  "id": "link:tzey5g",
+  "title": "Yowaki Max Reijou Nanoni Ratsuwan Konyakusha Sama No Kake Ni Notte Shimatta",
+  "site": "myanimelist.net",
+  "url": "https://myanimelist.net/manga/143374/Yowaki_Max_Reijou_nanoni_Ratsuwan_Konyakusha-sama_no_Kake_ni_Notte_Shimatta"
+ },
+ {
   "id": "km:https://mangadex.org/title/f9bb3ec0-4eb1-4307-b5c8-7a5a0c41b982",
   "title": "Satori Reijou no Misukasenai Kanjou",
   "site": "MangaDex",
@@ -1466,7 +1472,9 @@
   "id": "km:https://atsu.moe/manga/kLMq",
   "title": "Love is an Illusion! - Superstar",
   "site": "Atsumaru",
-  "url": "https://atsu.moe/manga/kLMq"
+  "url": "https://atsu.moe/manga/kLMq",
+  "muId": 23175175733,
+  "mbId": 2487
  },
  {
   "id": "km:https://tapas.io/series/full-moon-alchemist/info",
@@ -1505,7 +1513,9 @@
   "title": "The Lewd Demon",
   "site": "MangaDex",
   "url": "https://mangadex.org/title/79a1b98d-6bdb-41f5-b2a1-d266f193b6d9",
-  "mdId": "79a1b98d-6bdb-41f5-b2a1-d266f193b6d9"
+  "mdId": "79a1b98d-6bdb-41f5-b2a1-d266f193b6d9",
+  "muId": 77689833434,
+  "mbId": 139588
  },
  {
   "id": "km:https://tapas.io/series/a-wicked-tale-of-cinderellas-stepmom/info",
@@ -1540,7 +1550,9 @@
   "id": "km:https://atsu.moe/manga/AH2Iz",
   "title": "My Naughty Deity",
   "site": "Atsumaru",
-  "url": "https://atsu.moe/manga/AH2Iz"
+  "url": "https://atsu.moe/manga/AH2Iz",
+  "muId": 14908322445,
+  "mbId": 6787
  },
  {
   "id": "km:https://atsu.moe/manga/rb1gN",
@@ -1578,7 +1590,9 @@
   "title": "Akujo ga Kishi no Kyouai Kara Nogareru Houhou",
   "site": "MangaDex",
   "url": "https://mangadex.org/title/e09aa090-5cba-49a2-8082-62db67fd654d",
-  "mdId": "e09aa090-5cba-49a2-8082-62db67fd654d"
+  "mdId": "e09aa090-5cba-49a2-8082-62db67fd654d",
+  "muId": 61391646159,
+  "mbId": 3475
  },
  {
   "id": "km:https://atsu.moe/manga/bZlGj",
@@ -1650,7 +1664,9 @@
   "id": "km:https://www.omoi.com/series/weve-got-two-divorces-and-no-labels-between-us",
   "title": "We've Got Two Divorces and No Labels Between Us",
   "site": "Omoi",
-  "url": "https://www.omoi.com/series/weve-got-two-divorces-and-no-labels-between-us"
+  "url": "https://www.omoi.com/series/weve-got-two-divorces-and-no-labels-between-us",
+  "muId": 49680709248,
+  "mbId": 61201
  },
  {
   "id": "km:https://atsu.moe/manga/G7SPe",
@@ -1664,7 +1680,9 @@
   "id": "km:https://atsu.moe/manga/gPyPH",
   "title": "Tonari no Atashi",
   "site": "Atsumaru",
-  "url": "https://atsu.moe/manga/gPyPH"
+  "url": "https://atsu.moe/manga/gPyPH",
+  "muId": 3262820344,
+  "mbId": 10537
  },
  {
   "id": "km:https://atsu.moe/manga/QlLG",
@@ -1713,7 +1731,9 @@
   "title": "Sumi-iri Osananajimi no Sokubaku ga Tsurai",
   "site": "MangaDex",
   "url": "https://mangadex.org/title/c0b97ee6-36d0-4217-98b7-f890fc42f962",
-  "mdId": "c0b97ee6-36d0-4217-98b7-f890fc42f962"
+  "mdId": "c0b97ee6-36d0-4217-98b7-f890fc42f962",
+  "muId": 60847660994,
+  "mbId": 51044
  },
  {
   "id": "km:https://mangadex.org/title/7215b1e8-bac1-49a2-83d9-ed62335dd849",
@@ -2072,8 +2092,8 @@
  {
   "id": "km:https://atsu.moe/manga/X4eg",
   "title": "I Became the Female Lead's Sister-in-Law in a Childcare",
-  "site": "Atsumaru",
-  "url": "https://atsu.moe/manga/X4eg",
+  "site": "Comix",
+  "url": "https://comix.li/title/l2n87-the-sister-in-law-of-the-childcare-storys-heroine",
   "muId": 58292481614,
   "mbId": 357719
  },
@@ -2173,6 +2193,7 @@
   "id": "km:https://www.tappytoon.com/en/book/for-the-queendom",
   "title": "For the Queendom",
   "site": "Comix",
+  "url": "https://comix.li/title/39jxn-for-the-queendom",
   "muId": 56001821732,
   "mbId": 66648
  },
