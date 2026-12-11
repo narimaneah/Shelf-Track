@@ -1,5 +1,11 @@
 [
  {
+  "id": "link:k48a6j",
+  "title": "Bite Marks of a Scumbag",
+  "site": "Comix",
+  "url": "https://comix.li/title/gmw59-bite-marks-of-a-scumbag"
+ },
+ {
   "id": "km:https://mangadex.org/title/f9bb3ec0-4eb1-4307-b5c8-7a5a0c41b982",
   "title": "Satori Reijou no Misukasenai Kanjou",
   "site": "MangaDex",
@@ -651,13 +657,6 @@
   "mdId": "1665a35c-8284-4fc8-8a28-0edd12e28c92"
  },
  {
-  "id": "link:1kqxce7",
-  "title": "Trapped",
-  "site": "Comix",
-  "altTitle": "Olgami",
-  "url": "https://comix.li/title/5n07-olgami"
- },
- {
   "id": "km:https://atsu.moe/manga/uNdt",
   "title": "I'm Fine, Thank You, and You?",
   "site": "Atsumaru",
@@ -702,6 +701,7 @@
   "id": "km:https://www.tappytoon.com/en/book/the-bondservant",
   "title": "The Bondservant",
   "site": "Comix",
+  "url": "https://comix.li/title/kn15v-the-bondservant",
   "muId": 51841801145,
   "mbId": 81400
  },
