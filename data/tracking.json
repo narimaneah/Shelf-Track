@@ -1,5 +1,11 @@
 [
  {
+  "id": "link:1kqxce7",
+  "title": "Olgami",
+  "site": "Comix",
+  "url": "https://comix.li/title/5n07-olgami"
+ },
+ {
   "id": "km:https://mangadex.org/title/f9bb3ec0-4eb1-4307-b5c8-7a5a0c41b982",
   "title": "Satori Reijou no Misukasenai Kanjou",
   "site": "MangaDex",
@@ -1954,15 +1960,6 @@
   "url": "https://atsu.moe/manga/X4eg",
   "muId": 58292481614,
   "mbId": 357719
- },
- {
-  "id": "km:https://violetmanga.com/comics/olgami/",
-  "title": "Trapped",
-  "site": "Comix",
-  "altTitle": "Olgami",
-  "url": "https://comix.li/title/5n07-olgami",
-  "muId": 53331115985,
-  "mbId": 47203
  },
  {
   "id": "km:https://mangadex.org/title/d13b6b29-146d-47a2-b09c-9a852fd068b5",
