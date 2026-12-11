@@ -326,6 +326,31 @@ textarea.copy{width:100%;min-height:120px;font-family:var(--mono);font-size:12px
 .stat b{font-family:var(--mono);font-size:20px;font-variant-numeric:tabular-nums}
 .stat span{font-size:13px;color:var(--muted)}
 .authpanel{max-width:520px;margin-inline:auto}
+/* book club */
+body.pubmode .views, body.pubmode #notice, body.pubmode .backprompt{display:none!important}
+.clubgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin:6px 0 14px}
+.clubcard{display:flex;gap:12px;align-items:flex-start;text-align:left;border:1.5px solid var(--line);background:var(--surface);border-radius:16px;padding:10px;cursor:pointer;font:inherit;color:var(--ink)}
+.clubcard>span{display:grid;gap:3px}.clubcard:hover{border-color:var(--accent)}
+.clubhead{display:flex;gap:16px;align-items:flex-start;margin:6px 0 10px}.clubhead>div{display:grid;gap:4px}
+.qrow{display:grid;grid-template-columns:28px 1fr auto auto auto;gap:8px;align-items:start;margin:6px 0}
+.qrow textarea{width:100%;font:inherit;border:1.5px solid var(--line);border-radius:12px;padding:8px;background:var(--surface);color:var(--ink)}
+.qn{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--on-accent,#fff);font-weight:700;font-size:13px}
+@media (max-width:640px){.qrow{grid-template-columns:28px 1fr}.qrow .chip,.qrow .link{grid-column:2}}
+.qlist li,.clubpub ol li{margin:4px 0}
+.qans{border-top:1px solid var(--line);padding:8px 0}.qans summary{cursor:pointer}
+.qans blockquote{margin:6px 0 6px 10px;padding:6px 10px;border-left:3px solid var(--accent);background:var(--sunk);border-radius:0 10px 10px 0}
+.note{display:flex;gap:8px;align-items:baseline;border-top:1px dashed var(--line);padding:6px 0}.note>span:first-of-type{flex:1}
+.res.picked{border:2px solid var(--accent);border-radius:14px;padding:8px}
+#clubPubBody form{display:grid;gap:12px}#clubPubBody form label{display:grid;gap:6px;font-weight:400}
+#clubPubBody textarea,#clubPubBody input{font:inherit;border:1.5px solid var(--line);border-radius:12px;padding:10px;background:var(--surface);color:var(--ink)}
+.rk{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--cacc,var(--accent))}
+.reportcard{max-width:560px;margin:0 auto;text-align:center;display:grid;gap:8px;justify-items:center;background:linear-gradient(160deg,var(--cbg,#fff1f6),var(--csoft,#f4d9ff));border-radius:28px;padding:28px 22px;color:var(--cink,var(--ink))}
+.reportcard h2{margin:6px 0 0;font-size:30px}.reportcard .stars{font-size:34px;color:var(--cacc,var(--accent));letter-spacing:4px}
+.reportcard .st{background:linear-gradient(90deg,var(--cacc,var(--accent)) var(--f),rgba(255,255,255,.75) var(--f));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1.5px var(--cacc,var(--accent))}
+.reportcard .themes{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}.reportcard .themes span{background:rgba(255,255,255,.7);border-radius:999px;padding:4px 12px;font-weight:700;font-size:14px}
+.reportcard .one{font-style:italic;font-size:18px;max-width:46ch}.reportcard ul,.reportcard ol{text-align:left;justify-self:stretch;background:rgba(255,255,255,.6);border-radius:16px;padding:12px 12px 12px 32px;margin:0}
+.reportcard h3{margin:10px 0 0}
+.reportcard .spine,.clubhead .spine{width:120px;height:180px}
 .feed .more{display:none}
 .feedmore{width:100%;margin-top:8px;justify-content:center}
 .skipshelf{display:none}
@@ -371,7 +396,7 @@ textarea.copy{width:100%;min-height:120px;font-family:var(--mono);font-size:12px
   <rect x="18" y="62" width="184" height="34" fill="var(--butter)" stroke="var(--accent)" stroke-width="2.5"/>
   <text x="110" y="85.5" text-anchor="middle" font-family="Fredoka,Quicksand,sans-serif" font-weight="600" font-size="18" letter-spacing="3" fill="var(--accent)">NARI’S SHELF</text>
 </svg></a><h1 class="sr">Nari's Shelf</h1>
-      <nav class="views" aria-label="Sections"><a href="#reading" id="navReading">My shelf</a><a href="#library" id="navLibrary">My physical library</a><a href="#stats" id="navStats">Stats</a><button type="button" id="themeBtn" class="navbtn">Customize</button><button type="button" id="acctBtn" class="navbtn" hidden>Log in</button></nav>
+      <nav class="views" aria-label="Sections"><a href="#reading" id="navReading">My shelf</a><a href="#library" id="navLibrary">My physical library</a><a href="#stats" id="navStats">Stats</a><a href="#clubs" id="navClubs">Book club</a><button type="button" id="themeBtn" class="navbtn">Customize</button><button type="button" id="acctBtn" class="navbtn" hidden>Log in</button></nav>
     </div>
   </header>
 
@@ -574,6 +599,12 @@ textarea.copy{width:100%;min-height:120px;font-family:var(--mono);font-size:12px
   </section>
 </div>
 
+<div class="wrap" id="clubView" hidden>
+  <section class="panel" id="clubBody"></section>
+</div>
+<div class="wrap" id="clubPub" hidden>
+  <section class="panel clubpub" id="clubPubBody"></section>
+</div>
 <div class="wrap sv" id="statsView" hidden>
   <section class="panel" id="statsBody"></section>
 </div>
@@ -3629,14 +3660,26 @@ applyTheme();
 
 /* ---------- Sections: #reading (default), #library, #stats ---------- */
 function showView(){
-  const v = {"#library":"library", "#stats":"stats", "#add":"add"}[location.hash] || "reading";
+  const pub = location.hash.match(/^#(club|report)\/([\w-]+)/);
+  document.body.classList.toggle("pubmode", !!pub);
+  $("clubPub").hidden = !pub;
+  if (pub){
+    document.querySelectorAll(".rv").forEach(el => el.hidden = true);
+    for (const id of ["libraryView","statsView","addView","clubView","checkerPanel"]) $(id).hidden = true;
+    renderClubPublic(pub[1], pub[2]);
+    return;
+  }
+  const v = {"#library":"library", "#stats":"stats", "#add":"add", "#clubs":"clubs"}[location.hash] || "reading";
+  if (v === "clubs" && showView.last !== "clubs" && showView.last){ club.view = "list"; club.cur = null; club.draft = null; }
+  showView.last = v;
+  $("clubView").hidden = v !== "clubs"; if (v === "clubs") renderClubs();
   document.querySelectorAll(".rv").forEach(el => el.hidden = v !== "reading");
   if (v !== "reading" && selectMode){ selectMode = false; shelfSel.clear(); renderSel(); }
   $("libraryView").hidden = v !== "library"; $("statsView").hidden = v !== "stats"; $("addView").hidden = v !== "add";
   if (v !== "reading") $("checkerPanel").hidden = true;
   if (v === "add") setTimeout(() => { if (!$("tabSearch").hidden) $("q").focus({preventScroll:true}); }, 50);
   window.scrollTo({top:0});
-  for (const [id, k] of [["navReading","reading"],["navLibrary","library"],["navStats","stats"]]){ if (v === k) $(id).setAttribute("aria-current","page"); else $(id).removeAttribute("aria-current"); }
+  for (const [id, k] of [["navReading","reading"],["navLibrary","library"],["navStats","stats"],["navClubs","clubs"]]){ if (v === k) $(id).setAttribute("aria-current","page"); else $(id).removeAttribute("aria-current"); }
   if (v === "library") renderLibrary(); else renderSelBar();
   if (v === "stats") renderStats();
 }
@@ -4145,6 +4188,498 @@ const coverWatch = new MutationObserver(muts => {
   }
 });
 coverWatch.observe(document.body, {childList:true, subtree:true});
+
+/* =====================================================================
+   Book clubs: plan a club, questions (auto + your own), share a link,
+   collect answers (locked until club day), group discussion, rating,
+   and a shareable report card in the book cover's colours.
+   Stored in Firestore: clubs/{id} (public: book, date, questions, report)
+   clubs/{id}/answers/{x} (anyone can add; only you can read, from club day)
+   clubs/{id}/private/notes (only you)
+   ===================================================================== */
+const club = {list:[], cur:null, answers:null, notes:null, draft:null, view:"list"};
+const CLUB_BASE = () => location.origin + location.pathname;
+const clubLink = id => `${CLUB_BASE()}#club/${id}`;
+const reportLink = id => `${CLUB_BASE()}#report/${id}`;
+const fsTs = d => firebase.firestore.Timestamp.fromDate(d);
+const tsDate = t => t?.toDate ? t.toDate() : (t ? new Date(t) : null);
+const dayLabel = d => d ? d.toLocaleDateString(undefined, {weekday:"short", month:"long", day:"numeric", year:"numeric"}) : "";
+function clubsReady(){ return accounts.on && accounts.db; }
+const rid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+
+/* ---------- Question generator ---------- */
+const GENERAL_QS = [
+  "What was your overall impression of the book? Did it meet your expectations?",
+  "Which character did you connect with most, and why?",
+  "Was there a quote or passage that stayed with you? Share it.",
+  "Which scene or moment felt like the turning point for you?",
+  "How did you feel about the ending? Would you change anything?",
+  "What do you think the title means, now that you've finished it?",
+  "Did the book change how you think about anything?",
+  "Who would you recommend this book to, and who might not enjoy it?",
+  "If it were adapted into a film or series, who would you cast?",
+  "What questions would you ask the author?"
+];
+const THEME_QS = [
+  [/love|romance|relationship|marriage/i, "Love & relationships", t => `How does ${t} portray love and relationships? Which relationship felt the most real to you?`],
+  [/grief|death|loss|mourning/i, "Grief & loss", t => `How do the characters deal with grief and loss? Did it ring true to you?`],
+  [/family|mother|father|sister|brother|parent/i, "Family", t => `What does ${t} say about family: the one we're born into and the one we choose?`],
+  [/friend/i, "Friendship", t => `Which friendship in the book mattered most, and how did it change over the story?`],
+  [/identity|self-discovery|coming of age|growing up|bildungsroman/i, "Identity & growing up", t => `How do the main characters figure out who they are? What shaped them the most?`],
+  [/power|politic|govern|corrupt|rebellion|revolution/i, "Power", t => `Who holds power in this story, and how do they use it or lose it?`],
+  [/war|military|soldier|battle/i, "War", t => `How does the war (or conflict) shape the characters' choices and who they become?`],
+  [/race|racism|slavery|colonial|discrimination/i, "Race & justice", t => `How does the book deal with race and injustice? What did it make you think about?`],
+  [/immigra|refugee|diaspora|exile/i, "Belonging & migration", t => `What does home and belonging mean to the characters? How does moving between places change them?`],
+  [/class|poverty|wealth|money|rich/i, "Class & money", t => `How do money and social class shape the characters' lives and options?`],
+  [/women|feminis|gender|patriarch/i, "Gender", t => `How are gender roles shown, and do the characters push against them?`],
+  [/mental|depress|anxiety|trauma|psycholog/i, "Mental health & trauma", t => `How does the book show mental health or trauma? Was it handled with care?`],
+  [/faith|religio|god|church|spiritual/i, "Faith", t => `What role does faith or belief play for the characters?`],
+  [/revenge|betray/i, "Betrayal & revenge", t => `Was the betrayal or revenge in the story justified? Where would you draw the line?`],
+  [/magic|fantasy|dragon|fae|witch|myth/i, "Magic & worldbuilding", t => `What did you think of the world and its magic? Which rule or place fascinated you most?`],
+  [/science fiction|dystop|future|space|robot|artificial/i, "Society & the future", t => `What does this future (or alternate world) warn us about, or hope for, in our own?`],
+  [/mystery|detective|crime|murder|thriller|suspense/i, "Secrets & suspense", t => `When did you start suspecting the truth? Were the twists fair?`],
+  [/histor|century|victorian|regency|medieval/i, "History", t => `How did the historical setting shape the story? What surprised you about that time?`],
+  [/memory|past|nostalg/i, "Memory", t => `How do memory and the past shape the present in the story? Can the narrator be trusted?`],
+  [/nature|environment|climate|animal/i, "Nature", t => `What role does nature or the environment play in the book?`],
+  [/freedom|captiv|prison|escape/i, "Freedom", t => `What does freedom mean for the characters, and what does it cost them?`],
+  [/survival|surviv/i, "Survival", t => `What did surviving require of the characters, and what did they give up?`],
+  [/humou?r|comedy|satire/i, "Humour", t => `What role does humour play? Did it work for you?`]
+];
+async function bookInfo(title, author){
+  const out = {subjects:[], people:[], places:[], times:[], description:"", cover:"", year:""};
+  try{
+    const s = await getJSON(`https://openlibrary.org/search.json?limit=1&fields=key,cover_i,first_publish_year,subject,person,place,time&title=${encodeURIComponent(title)}${author ? "&author=" + encodeURIComponent(author) : ""}`);
+    const d = s.docs?.[0];
+    if (d){
+      out.subjects = d.subject || []; out.people = d.person || []; out.places = d.place || []; out.times = d.time || [];
+      out.year = d.first_publish_year || ""; if (d.cover_i) out.cover = `https://covers.openlibrary.org/b/id/${d.cover_i}-L.jpg`;
+      try{
+        const w = await getJSON(`https://openlibrary.org${d.key}.json`);
+        out.description = typeof w.description === "string" ? w.description : (w.description?.value || "");
+        out.subjects = [...new Set([...(w.subjects || []), ...out.subjects])];
+        out.people = [...new Set([...(w.subject_people || []), ...out.people])];
+        out.places = [...new Set([...(w.subject_places || []), ...out.places])];
+      }catch(e){}
+    }
+  }catch(e){}
+  if (!out.description){
+    try{
+      const g = await getJSON(`https://www.googleapis.com/books/v1/volumes?maxResults=1&q=${encodeURIComponent(`intitle:"${title}"` + (author ? ` inauthor:"${author}"` : ""))}`);
+      const v = g.items?.[0]?.volumeInfo;
+      if (v){ out.description = v.description || ""; out.subjects = [...out.subjects, ...(v.categories || [])]; }
+    }catch(e){}
+  }
+  return out;
+}
+function makeQuestions(book, info){
+  const t = `“${book.title}”`;
+  const text = [...info.subjects, info.description].join(" | ");
+  const specific = [], themes = [];
+  for (const [rx, name, q] of THEME_QS) if (rx.test(text) && themes.length < 6){ themes.push(name); specific.push(q(t)); }
+  // characters and places the catalogues list for this book
+  const people = info.people.filter(p => !/\(fictitious|character\)/i.test(p) || true).map(p => p.replace(/\s*\((Fictitious|fictitious) character\)/, "").replace(/,.*$/, "").trim()).filter(p => p && p.split(" ").length <= 4).slice(0, 2);
+  for (const p of people) specific.push(`What did you make of ${p}? Did your view of them change by the end?`);
+  if (people.length >= 2) specific.push(`How would you describe the relationship between ${people[0]} and ${people[1]}?`);
+  const place = info.places.find(p => p.length < 40);
+  if (place) specific.push(`How did the setting (${place.replace(/\s*\(.*\)/, "")}) shape the story and the characters?`);
+  if (info.description){
+    specific.push(`The book's summary sets up its story in a certain way. Now that you've read it, what was it really about for you?`);
+  }
+  const general = GENERAL_QS.slice(0, specific.length >= 5 ? 5 : 7);
+  return {questions:[...specific.map(q => ({q, kind:"specific"})), ...general.map(q => ({q, kind:"general"}))], themes};
+}
+function questionSearchLinks(b){
+  const q = encodeURIComponent(`"${b.title}" ${b.author || ""}`.trim());
+  return [
+    ["Book club questions", `https://www.google.com/search?q=${q}+book+club+discussion+questions`],
+    ["Goodreads discussions", `https://www.goodreads.com/search?q=${encodeURIComponent(b.title)}`],
+    ["LitLovers guides", `https://www.google.com/search?q=site:litlovers.com+${q}`],
+    ["Publisher reading guide", `https://www.google.com/search?q=${q}+reading+group+guide`]
+  ];
+}
+
+/* ---------- Cover colours ---------- */
+async function coverPalette(src){
+  const fallback = {bg:"#FFF1F6", accent:"#7B45C8", soft:"#F4D9FF", ink:"#3A2550", ok:false};
+  if (!src) return fallback;
+  try{
+    const img = await new Promise((res, rej) => { const i = new Image(); i.crossOrigin = "anonymous"; i.onload = () => res(i); i.onerror = rej; i.src = src; });
+    const c = document.createElement("canvas"); c.width = 24; c.height = 36; const x = c.getContext("2d");
+    x.drawImage(img, 0, 0, 24, 36);
+    const px = x.getImageData(0, 0, 24, 36).data;
+    let r = 0, g = 0, b = 0, n = 0, best = null, bestSat = -1;
+    for (let i = 0; i < px.length; i += 4){
+      const R = px[i], G = px[i+1], B = px[i+2]; r += R; g += G; b += B; n++;
+      const mx = Math.max(R,G,B), mn = Math.min(R,G,B), sat = mx ? (mx - mn) / mx : 0, lum = (mx + mn) / 2;
+      if (lum > 40 && lum < 220 && sat > bestSat){ bestSat = sat; best = [R,G,B]; }
+    }
+    const avg = [r/n, g/n, b/n].map(Math.round), vivid = best || avg;
+    const mix = (a, w, t) => a.map((v, i) => Math.round(v + (w[i] - v) * t));
+    const hex = a => "#" + a.map(v => Math.max(0, Math.min(255, v)).toString(16).padStart(2, "0")).join("");
+    return {bg:hex(mix(avg, [255,255,255], 0.82)), soft:hex(mix(vivid, [255,255,255], 0.6)), accent:hex(mix(vivid, [0,0,0], 0.25)), ink:hex(mix(avg, [20,10,30], 0.78)), ok:true, img};
+  }catch(e){ return fallback; }
+}
+
+/* ---------- Report card image ---------- */
+async function reportCanvas(c){
+  const W = 1080, H = 1350, cv = document.createElement("canvas"); cv.width = W; cv.height = H; const x = cv.getContext("2d");
+  const r = c.report || {};
+  const pal = await coverPalette(c.coverData || c.cover);
+  try{ await document.fonts.load('700 64px Fredoka'); await document.fonts.load('600 32px Quicksand'); }catch(e){}
+  const grad = x.createLinearGradient(0, 0, W, H); grad.addColorStop(0, pal.bg); grad.addColorStop(1, pal.soft);
+  x.fillStyle = grad; x.fillRect(0, 0, W, H);
+  // soft dots
+  x.fillStyle = "rgba(255,255,255,.45)"; for (let i = 0; i < 18; i++){ x.beginPath(); x.arc((i * 197) % W, (i * 311) % H, 6 + (i % 4) * 5, 0, 7); x.fill(); }
+  const rr = (X, Y, w, h, rad) => { x.beginPath(); x.moveTo(X + rad, Y); x.arcTo(X + w, Y, X + w, Y + h, rad); x.arcTo(X + w, Y + h, X, Y + h, rad); x.arcTo(X, Y + h, X, Y, rad); x.arcTo(X, Y, X + w, Y, rad); x.closePath(); };
+  // card
+  x.fillStyle = "rgba(255,255,255,.88)"; rr(70, 70, W - 140, H - 140, 48); x.fill();
+  x.fillStyle = pal.accent; x.font = "600 30px Quicksand, sans-serif"; x.textAlign = "center";
+  x.fillText("BOOK CLUB REVIEW", W / 2, 150);
+  // cover
+  const cw = 330, ch = 495, cx = (W - cw) / 2, cy = 185;
+  x.save(); x.shadowColor = "rgba(0,0,0,.22)"; x.shadowBlur = 30; x.shadowOffsetY = 14; x.fillStyle = pal.accent; rr(cx, cy, cw, ch, 22); x.fill(); x.restore();
+  if (pal.img){ x.save(); rr(cx, cy, cw, ch, 22); x.clip(); x.drawImage(pal.img, cx, cy, cw, ch); x.restore(); }
+  else { x.fillStyle = "#fff"; x.font = "700 40px Fredoka, sans-serif"; wrapText(x, c.title, W / 2, cy + ch / 2 - 30, cw - 40, 48, 4); }
+  // title + author
+  let y = cy + ch + 80;
+  x.fillStyle = pal.ink; x.font = "700 56px Fredoka, sans-serif"; y = wrapText(x, c.title, W / 2, y, W - 220, 62, 2);
+  x.font = "500 32px Quicksand, sans-serif"; x.fillStyle = pal.ink; x.globalAlpha = .8; x.fillText(c.author || "", W / 2, y + 6); x.globalAlpha = 1;
+  // stars
+  y += 78; const rating = +r.rating || 0;
+  const star = (cx, cy, R) => { x.beginPath(); for (let k = 0; k < 10; k++){ const a = -Math.PI / 2 + k * Math.PI / 5, rr2 = k % 2 ? R * .45 : R; x.lineTo(cx + rr2 * Math.cos(a), cy + rr2 * Math.sin(a)); } x.closePath(); };
+  for (let i = 0; i < 5; i++){
+    const sx = W / 2 + (i - 2) * 92, sy = y - 22, fill = Math.max(0, Math.min(1, rating - i));
+    star(sx, sy, 38); x.fillStyle = pal.soft; x.fill(); x.lineWidth = 3; x.strokeStyle = pal.accent; x.stroke();
+    if (fill > 0){ x.save(); x.beginPath(); x.rect(sx - 40, sy - 40, 80 * fill, 80); x.clip(); star(sx, sy, 38); x.fillStyle = pal.accent; x.fill(); x.restore(); }
+  }
+  x.fillStyle = pal.accent;
+  x.font = "600 30px Quicksand, sans-serif"; x.fillText(`${fmtNum(rating)} / 5`, W / 2, y + 44);
+  // themes
+  y += 100; const th = (r.themes || []).slice(0, 4);
+  if (th.length){
+    x.font = "600 26px Quicksand, sans-serif";
+    const widths = th.map(t => x.measureText(t).width + 44), total = widths.reduce((a, b) => a + b, 0) + (th.length - 1) * 14;
+    let X = (W - total) / 2;
+    th.forEach((t, i) => { x.fillStyle = pal.soft; rr(X, y - 34, widths[i], 50, 25); x.fill(); x.fillStyle = pal.ink; x.textAlign = "left"; x.fillText(t, X + 22, y); X += widths[i] + 14; });
+    x.textAlign = "center"; y += 60;
+  }
+  // one-liner
+  if (r.oneLine){ x.font = "italic 500 30px Quicksand, sans-serif"; x.fillStyle = pal.ink; y = wrapText(x, `“${r.oneLine}”`, W / 2, y + 10, W - 260, 40, 3); }
+  // footer
+  x.font = "600 24px Quicksand, sans-serif"; x.fillStyle = pal.accent;
+  x.fillText([tsDate(c.date) ? tsDate(c.date).toLocaleDateString(undefined, {month:"long", day:"numeric", year:"numeric"}) : "", r.members ? `${r.members} readers` : "", "Nari's Shelf"].filter(Boolean).join("  ·  "), W / 2, H - 110);
+  return cv;
+}
+function wrapText(x, text, cx, y, maxW, lh, maxLines){
+  const words = String(text || "").split(/\s+/); let line = "", lines = [];
+  for (const w of words){ const t = line ? line + " " + w : w; if (x.measureText(t).width > maxW && line){ lines.push(line); line = w; } else line = t; }
+  if (line) lines.push(line);
+  if (lines.length > maxLines){ lines = lines.slice(0, maxLines); lines[maxLines - 1] = lines[maxLines - 1].replace(/\s*\S*$/, "…"); }
+  lines.forEach((l, i) => x.fillText(l, cx, y + i * lh));
+  return y + lines.length * lh;
+}
+async function reportBlob(c){
+  const cv = await reportCanvas(c);
+  try{ return await new Promise((res, rej) => cv.toBlob(b => b ? res(b) : rej(new Error("blank")), "image/png")); }
+  catch(e){
+    // the cover couldn't be used in an image (its site doesn't allow it): make the card without it
+    const c2 = {...c, cover:"", coverData:""}; const cv2 = await reportCanvas(c2);
+    return await new Promise(res => cv2.toBlob(res, "image/png"));
+  }
+}
+
+/* ---------- Data ---------- */
+async function loadMyClubs(){
+  if (!accounts.user) return [];
+  const q = await accounts.db.collection("clubs").where("owner", "==", accounts.user.uid).get();
+  club.list = q.docs.map(d => ({id:d.id, ...d.data()})).sort((a, b) => (tsDate(b.date) || 0) - (tsDate(a.date) || 0));
+  return club.list;
+}
+async function getClub(id){ const s = await accounts.db.collection("clubs").doc(id).get(); return s.exists ? {id, ...s.data()} : null; }
+const unlocked = c => tsDate(c.unlockAt) && Date.now() >= tsDate(c.unlockAt).getTime();
+
+/* ---------- Owner views ---------- */
+async function renderClubs(){
+  const el = $("clubBody"); if (!el) return;
+  if (!clubsReady()){ el.innerHTML = `<div class="panel-head"><h2>Book club</h2></div><p>Book clubs work on your GitHub site, where you log in. Your questions, the answers people send and your reports are saved to your account.</p>`; return; }
+  if (!accounts.user){ el.innerHTML = `<div class="panel-head"><h2>Book club</h2></div><p>Log in to plan a book club. Your clubs, the answers your members send and your reports are kept in your account.</p><button class="btn primary" type="button" data-act="openauth">Log in</button>`; return; }
+  if (club.view === "new") return renderClubNew();
+  if (club.view === "club" && club.cur) return renderClubOwner();
+  el.innerHTML = `<div class="panel-head"><h2>Book club</h2><button class="btn primary small" type="button" data-club="new">+ Plan a book club</button></div><p class="label" style="margin:0">Loading your clubs…</p>`;
+  let list = [];
+  try{ list = await loadMyClubs(); }catch(e){ el.innerHTML += `<p class="label">Couldn't load your clubs (${esc(e.code || e.message)}). If it says “permission”, publish the new Firestore rules.</p>`; return; }
+  const now = Date.now();
+  const card = c => { const d = tsDate(c.date); const state = c.status === "done" ? "Report shared" : unlocked(c) ? "Club day: answers open" : `Answers open ${dayLabel(tsDate(c.unlockAt))}`;
+    return `<button type="button" class="clubcard" data-club="open" data-id="${esc(c.id)}">${spine({title:c.title, cat:"novel", cover:c.coverData || c.cover}, true)}<span><b>${esc(c.title)}</b><span class="a">${esc(c.author || "")}</span><span class="a">${esc(dayLabel(d))}</span><span class="chip">${esc(state)}</span></span></button>`; };
+  const up = list.filter(c => c.status !== "done" && (tsDate(c.date) || 0) >= now - 864e5), past = list.filter(c => !up.includes(c));
+  el.innerHTML = `<div class="panel-head"><h2>Book club</h2><button class="btn primary small" type="button" data-club="new">+ Plan a book club</button></div>
+    ${list.length ? "" : `<p>Plan your first one: pick the book and the date, choose questions, and share the link with your members.</p>`}
+    ${up.length ? `<div class="group-label">Coming up</div><div class="clubgrid">${up.map(card).join("")}</div>` : ""}
+    ${past.length ? `<div class="group-label">Past clubs</div><div class="clubgrid">${past.map(card).join("")}</div>` : ""}`;
+}
+function renderClubNew(){
+  const d = club.draft || (club.draft = {step:1, book:null, questions:[], themes:[], date:"", start:""});
+  const el = $("clubBody");
+  if (d.step === 1){
+    el.innerHTML = `<div class="panel-head"><h2>Plan a book club</h2><button class="link" type="button" data-club="cancel">Cancel</button></div>
+      <p class="label" style="margin:0 0 6px">Step 1 of 3 · the book and the dates</p>
+      <div class="row"><input type="search" id="cbQ" placeholder="Search a title or author" aria-label="Search the book" value="${esc(d.q || "")}"><button class="btn small" type="button" data-club="search">Search</button></div>
+      <div id="cbRes" class="results"></div>
+      ${d.book ? `<div class="res picked">${spine({title:d.book.title, cat:"novel", cover:d.book.cover}, true)}<div><div class="t">${esc(d.book.title)}</div><div class="a">${esc(d.book.author || "")}</div></div><span class="chip">Picked</span></div>` : ""}
+      <div class="form" style="margin-top:12px">
+        <label for="cbStart">Start reading (optional)<input id="cbStart" type="date" value="${esc(d.start)}"></label>
+        <label for="cbDate">Book club day<input id="cbDate" type="date" value="${esc(d.date)}" required></label>
+        <label for="cbTime">Time (optional)<input id="cbTime" type="time" value="${esc(d.time || "")}"></label>
+        <label for="cbWhere">Where (optional)<input id="cbWhere" value="${esc(d.where || "")}" placeholder="Café, someone's place, online…"></label>
+      </div>
+      <div class="row-btns"><button class="btn primary" type="button" data-club="next1">Next: questions</button><span class="label" id="cbMsg"></span></div>`;
+    setTimeout(() => $("cbQ")?.focus(), 50);
+    return;
+  }
+  if (d.step === 2){
+    el.innerHTML = `<div class="panel-head"><h2>Questions for ${esc(d.book.title)}</h2><button class="link" type="button" data-club="back">Back</button></div>
+      <p class="label" style="margin:0 0 6px">Step 2 of 3 · questions</p>
+      ${d.asked ? "" : `<div class="warnbox"><b>Would you like questions filled in automatically for this book?</b>
+        <span>A mix of general questions and questions about this book's characters, setting and themes.</span>
+        <div class="row-btns"><button class="btn primary" type="button" data-club="autoyes">Yes, fill them in</button><button class="btn" type="button" data-club="autono">No, I'll write my own</button></div></div>`}
+      <div id="cbQs">${d.questions.map((x, i) => `<div class="qrow"><span class="qn">${i + 1}</span><textarea data-qi="${i}" rows="2" aria-label="Question ${i + 1}">${esc(x.q)}</textarea><span class="chip">${x.kind === "specific" ? "About this book" : x.kind === "mine" ? "Yours" : "General"}</span><button class="link" type="button" data-club="qup" data-i="${i}" aria-label="Move up">↑</button><button class="link" type="button" data-club="qdel" data-i="${i}" aria-label="Remove question ${i + 1}">Remove</button></div>`).join("")}</div>
+      <div class="row" style="margin-top:8px"><input id="cbNewQ" placeholder="Write a question…" aria-label="New question"><button class="btn small" type="button" data-club="qadd">+ Add a question</button></div>
+      <details style="margin-top:10px"><summary>Find more questions online, then paste them here</summary>
+        <div class="row-btns" style="margin:8px 0">${questionSearchLinks(d.book).map(([l, u]) => `<a class="btn small" href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`).join("")}</div>
+        <textarea id="cbPaste" rows="4" placeholder="Paste questions here, one per line" aria-label="Paste questions, one per line" style="width:100%"></textarea>
+        <button class="btn small" type="button" data-club="qpaste">Add these questions</button>
+      </details>
+      <div class="row-btns" style="margin-top:12px"><button class="btn primary" type="button" data-club="next2" ${d.questions.length ? "" : "disabled"}>Next: share</button><span class="label" id="cbMsg"></span></div>`;
+    return;
+  }
+}
+function collectQs(){ document.querySelectorAll("#cbQs textarea[data-qi]").forEach(t => { const q = club.draft.questions[+t.dataset.qi]; if (q) q.q = t.value.trim(); }); club.draft.questions = club.draft.questions.filter(x => x.q); }
+async function createClub(){
+  const d = club.draft; const msg = $("cbMsg");
+  const date = new Date(d.date + "T" + (d.time || "00:00"));
+  const unlockAt = new Date(d.date + "T00:00");
+  msg.textContent = "Saving…";
+  const id = rid();
+  const doc = {owner:accounts.user.uid, ownerName:(accounts.user.displayName || accounts.user.email?.split("@")[0] || ""), title:d.book.title, author:d.book.author || "", cover:d.book.cover || "", coverData:d.book.coverData || "",
+    date:fsTs(date), unlockAt:fsTs(unlockAt), start:d.start || "", time:d.time || "", where:d.where || "",
+    questions:d.questions.map(x => x.q), themes:d.themes || [], status:"open", createdAt:Date.now()};
+  try{ await accounts.db.collection("clubs").doc(id).set(doc); }
+  catch(e){ msg.textContent = `Couldn't save: ${e.code === "permission-denied" ? "Firebase refused it. Publish the new Firestore rules (see below)." : e.message}`; return; }
+  club.draft = null; club.cur = {id, ...doc}; club.view = "club"; club.answers = null; club.notes = null;
+  renderClubs(); toast("Book club created. Share the link with your members.", {ok:true});
+}
+async function renderClubOwner(){
+  const c = club.cur, el = $("clubBody"), link = clubLink(c.id);
+  const open = unlocked(c);
+  if (open && !club.answers){
+    el.innerHTML = `<p class="label">Loading answers…</p>`;
+    try{ const a = await accounts.db.collection("clubs").doc(c.id).collection("answers").get(); club.answers = a.docs.map(x => ({id:x.id, ...x.data()})).sort((p, q) => (p.at || 0) - (q.at || 0)); }
+    catch(e){ club.answers = []; club.answerErr = e.code || e.message; }
+    try{ const n = await accounts.db.collection("clubs").doc(c.id).collection("private").doc("notes").get(); club.notes = n.exists ? n.data() : {items:[]}; }catch(e){ club.notes = {items:[]}; }
+  }
+  const notes = club.notes?.items || [];
+  const r = c.report || {};
+  const shareRow = (url, text) => `<div class="row" style="margin-top:6px"><input readonly value="${esc(url)}" aria-label="Link" onclick="this.select()"><button class="btn small" type="button" data-club="copy" data-url="${esc(url)}">Copy link</button></div>
+      <div class="row-btns" style="margin-top:6px">
+        ${navigator.share ? `<button class="btn small" type="button" data-club="nshare" data-url="${esc(url)}" data-text="${esc(text)}">Share…</button>` : ""}
+        <a class="btn small" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(text + " " + url)}">WhatsApp</a>
+        <a class="btn small" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}">Facebook</a>
+        <a class="btn small" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}">X</a>
+      </div>`;
+  el.innerHTML = `<div class="panel-head"><h2>${esc(c.title)}</h2><button class="link" type="button" data-club="list">All clubs</button></div>
+    <div class="clubhead">${spine({title:c.title, cat:"novel", cover:c.coverData || c.cover})}<div>
+      <div class="a">${esc(c.author || "")}</div>
+      <div><b>Book club:</b> ${esc(dayLabel(tsDate(c.date)))}${c.time ? ` at ${esc(c.time)}` : ""}${c.where ? ` · ${esc(c.where)}` : ""}</div>
+      ${c.start ? `<div class="a">Reading from ${esc(dayLabel(new Date(c.start + "T00:00")))}</div>` : ""}
+      <div class="chip">${c.status === "done" ? "Report shared" : open ? "Answers are open" : `🔒 Answers unlock ${esc(dayLabel(tsDate(c.unlockAt)))}`}</div>
+    </div></div>
+    <h3>Questions (${c.questions.length})</h3><ol class="qlist">${c.questions.map(q => `<li>${esc(q)}</li>`).join("")}</ol>
+    ${c.status !== "done" ? `<h3>Invite your members</h3>
+      <p class="label" style="margin:0">They can read the questions and send their answers before the club. No account needed. Only you can see the answers, from the morning of the club.</p>
+      ${shareRow(link, `Book club: ${c.title}. Here are the questions. Send your answers before ${dayLabel(tsDate(c.date))}!`)}
+      <div class="row" style="margin-top:6px"><input id="cbEmails" placeholder="Emails, separated by commas" aria-label="Emails to invite"><button class="btn small" type="button" data-club="email">Email the link</button></div>` : ""}
+    ${!open ? `<div class="warnbox" style="margin-top:14px"><b>Answers are locked until club day.</b><span>On ${esc(dayLabel(tsDate(c.unlockAt)))}, you'll see everyone's answers here and can take notes during the discussion.</span></div>` : `
+      <h3>Answers${club.answers ? ` (${pl(new Set(club.answers.map(a => a.name)).size, "member")})` : ""}</h3>
+      ${club.answerErr ? `<p class="label">Couldn't load answers (${esc(club.answerErr)}).</p>` : ""}
+      ${c.questions.map((q, i) => `<details class="qans" ${i === 0 ? "open" : ""}><summary><b>${i + 1}. ${esc(q)}</b> <span class="a">${pl((club.answers || []).filter(a => (a.answers || [])[i]).length, "answer")}</span></summary>
+        ${(club.answers || []).filter(a => (a.answers || [])[i]).map(a => `<blockquote><b>${esc(a.name)}:</b> ${esc(a.answers[i])}</blockquote>`).join("") || `<p class="label">No answers to this one.</p>`}</details>`).join("")}
+      <h3>Group discussion</h3>
+      <p class="label" style="margin:0 0 6px">Jot down what comes up as you talk: ideas, quotes, disagreements, funny moments. Star the ones you'd like on the report.</p>
+      <div id="cbNotes">${notes.map((n, i) => `<div class="note"><button class="link" type="button" data-club="nstar" data-i="${i}" aria-pressed="${!!n.star}" aria-label="Show on the report">${n.star ? "★" : "☆"}</button><span>${esc(n.text)}</span><span class="a">${n.who ? esc(n.who) + " · " : ""}${esc(n.time || "")}</span><button class="link" type="button" data-club="ndel" data-i="${i}">Remove</button></div>`).join("") || `<p class="label">Nothing yet.</p>`}</div>
+      <div class="row" style="margin-top:6px"><input id="cbNote" placeholder="What was said…" aria-label="Add to the discussion"><input id="cbWho" placeholder="Who (optional)" style="max-width:160px" aria-label="Who said it"><button class="btn small" type="button" data-club="nadd">Add</button></div>
+      <h3>Wrap up</h3>
+      <div class="form">
+        <label for="cbRating">Group rating (out of 5)<input id="cbRating" type="number" min="0" max="5" step="0.5" value="${esc(r.rating ?? "")}"></label>
+        <label for="cbOne">In one line<input id="cbOne" maxlength="140" value="${esc(r.oneLine || "")}" placeholder="What the club thought, in a sentence"></label>
+        <label for="cbThemes">Big themes (comma separated)<input id="cbThemes" value="${esc((r.themes || c.themes || []).join(", "))}"></label>
+      </div>
+      <div class="row-btns"><button class="btn small" type="button" data-club="coverpick">Use my own cover photo</button><input type="file" id="cbCover" accept="image/*" hidden><span class="label">The card uses the cover's colours.</span></div>
+      <div class="row-btns" style="margin-top:10px"><button class="btn primary" type="button" data-club="preview">Preview the report</button>${c.status === "done" ? `<button class="btn" type="button" data-club="publish">Update the shared report</button>` : `<button class="btn" type="button" data-club="publish">Submit the report</button>`}<span class="label" id="cbMsg"></span></div>
+      <div id="cbPreview"></div>
+      ${c.status === "done" ? `<h3>Share the report</h3>${shareRow(reportLink(c.id), `Our book club read ${c.title}: ${fmtNum(r.rating || 0)}/5`)}
+        <div class="row-btns" style="margin-top:6px"><button class="btn small" type="button" data-club="png">Download the picture</button></div>` : ""}`}
+    <div class="row-btns" style="margin-top:16px"><button class="link danger" type="button" data-club="delete">Delete this club</button></div>`;
+}
+async function saveNotes(){ await accounts.db.collection("clubs").doc(club.cur.id).collection("private").doc("notes").set({items:club.notes.items}); }
+function reportFromForm(){
+  const c = club.cur;
+  const rating = Math.max(0, Math.min(5, parseFloat($("cbRating")?.value) || 0));
+  const themes = ($("cbThemes")?.value || "").split(",").map(s => s.trim()).filter(Boolean).slice(0, 6);
+  const highlights = (club.notes?.items || []).filter(n => n.star).map(n => ({text:n.text, who:n.who || ""})).slice(0, 8);
+  return {rating, oneLine:($("cbOne")?.value || "").trim(), themes, highlights, members:new Set((club.answers || []).map(a => a.name)).size, at:Date.now()};
+}
+
+/* ---------- Public pages: answer the questions, see a report ---------- */
+async function renderClubPublic(kind, id){
+  const el = $("clubPubBody");
+  if (!clubsReady()){ el.innerHTML = `<p>Loading…</p>`; return; }
+  el.innerHTML = `<p class="label">Loading…</p>`;
+  let c; try{ c = await getClub(id); }catch(e){}
+  if (!c){ el.innerHTML = `<h2>This book club wasn't found</h2><p>The link may be incomplete, or the club was deleted.</p>`; return; }
+  if (kind === "report" || c.status === "done"){
+    const r = c.report || {};
+    const pal = await coverPalette(c.coverData || c.cover);
+    el.style.setProperty("--cbg", pal.bg); el.style.setProperty("--csoft", pal.soft); el.style.setProperty("--cacc", pal.accent); el.style.setProperty("--cink", pal.ink);
+    el.innerHTML = `<article class="reportcard">
+      <div class="rk">Book club review</div>
+      ${spine({title:c.title, cat:"novel", cover:c.coverData || c.cover})}
+      <h2>${esc(c.title)}</h2><div class="a">${esc(c.author || "")}</div>
+      <div class="stars" aria-label="${fmtNum(r.rating || 0)} out of 5">${[...Array(5)].map((_, i) => `<span class="st" style="--f:${Math.max(0, Math.min(1, (r.rating || 0) - i)) * 100}%">★</span>`).join("")}</div>
+      <div class="a">${fmtNum(r.rating || 0)} / 5 · ${esc(dayLabel(tsDate(c.date)))}${r.members ? ` · ${pl(r.members, "reader")}` : ""}</div>
+      ${(r.themes || []).length ? `<div class="themes">${r.themes.map(t => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
+      ${r.oneLine ? `<p class="one">“${esc(r.oneLine)}”</p>` : ""}
+      ${(r.highlights || []).length ? `<h3>What we talked about</h3><ul>${r.highlights.map(h => `<li>${esc(h.text)}${h.who ? ` <span class="a">· ${esc(h.who)}</span>` : ""}</li>`).join("")}</ul>` : ""}
+      <h3>The questions</h3><ol>${c.questions.map(q => `<li>${esc(q)}</li>`).join("")}</ol>
+      <div class="row-btns" style="justify-content:center;margin-top:12px">${navigator.share ? `<button class="btn small" type="button" data-club="pubshare" data-id="${esc(c.id)}">Share</button>` : ""}<button class="btn small" type="button" data-club="pubpng" data-id="${esc(c.id)}">Download the picture</button></div>
+      <p class="label" style="text-align:center;margin-top:14px">Made with Nari's Shelf</p></article>`;
+    club.pub = c; return;
+  }
+  club.pub = c;
+  const sent = (() => { try{ return localStorage.getItem("shelfwatch.answered." + id); }catch(e){ return null; } })();
+  el.innerHTML = `<div class="clubhead">${spine({title:c.title, cat:"novel", cover:c.coverData || c.cover})}<div>
+      <div class="rk">Book club${c.ownerName ? ` with ${esc(c.ownerName)}` : ""}</div>
+      <h2 style="margin:0">${esc(c.title)}</h2><div class="a">${esc(c.author || "")}</div>
+      <div><b>${esc(dayLabel(tsDate(c.date)))}</b>${c.time ? ` at ${esc(c.time)}` : ""}${c.where ? ` · ${esc(c.where)}` : ""}</div></div></div>
+    ${sent ? `<div class="warnbox" style="margin-top:12px"><b>Thanks, your answers were sent.</b><span>You can send again if you'd like to add something.</span></div>` : ""}
+    <p>Answer any questions you like before the club. Your answers go only to the host, who sees them on club day.</p>
+    <form id="ansForm">
+      <label for="ansName">Your name<input id="ansName" required maxlength="60" autocomplete="name"></label>
+      ${c.questions.map((q, i) => `<label for="ans${i}"><b>${i + 1}. ${esc(q)}</b><textarea id="ans${i}" rows="3" maxlength="3000" placeholder="Your thoughts (optional)"></textarea></label>`).join("")}
+      <div class="row-btns"><button class="btn primary" type="submit">Send my answers</button><span class="label" id="ansMsg" role="status"></span></div>
+    </form>`;
+}
+document.addEventListener("submit", async e => {
+  if (e.target.id !== "ansForm") return;
+  e.preventDefault();
+  const c = club.pub; const msg = $("ansMsg");
+  const name = $("ansName").value.trim(); if (!name){ msg.textContent = "Please add your name."; return; }
+  const answers = c.questions.map((_, i) => ($("ans" + i)?.value || "").trim().slice(0, 3000));
+  if (!answers.some(Boolean)){ msg.textContent = "Answer at least one question."; return; }
+  msg.textContent = "Sending…";
+  try{
+    await accounts.db.collection("clubs").doc(c.id).collection("answers").add({name:name.slice(0, 60), answers, at:Date.now()});
+    try{ localStorage.setItem("shelfwatch.answered." + c.id, "1"); }catch(_){}
+    e.target.reset(); msg.textContent = "";
+    $("clubPubBody").insertAdjacentHTML("afterbegin", `<div class="warnbox" style="margin-bottom:12px"><b>Sent! Thank you, ${esc(name)}.</b><span>See you at the club.</span></div>`);
+    window.scrollTo({top:0, behavior:"smooth"});
+  }catch(err){ msg.textContent = "Couldn't send: " + (err.code === "permission-denied" ? "this club isn't taking answers anymore." : (err.message || "no connection")); }
+});
+
+/* ---------- Clicks ---------- */
+document.addEventListener("click", e => { if (e.target.closest("#navClubs") && location.hash === "#clubs"){ club.view = "list"; club.cur = null; club.draft = null; renderClubs(); } });
+document.addEventListener("click", async e => {
+  const t = e.target.closest("[data-club]"); if (!t) return;
+  const a = t.dataset.club, d = club.draft, msgEl = () => $("cbMsg");
+  if (a === "new"){ club.view = "new"; club.draft = null; return renderClubs(); }
+  if (a === "cancel" || a === "list"){ club.view = "list"; club.cur = null; club.draft = null; return renderClubs(); }
+  if (a === "open"){ club.cur = club.list.find(x => x.id === t.dataset.id); club.view = "club"; club.answers = null; club.notes = null; return renderClubs(); }
+  if (a === "search"){
+    const q = $("cbQ").value.trim(); if (!q) return; d.q = q;
+    const box = $("cbRes"); box.innerHTML = `<p class="label">Searching…</p>`;
+    const own = library.filter(x => (x.owned || isBook(x)) && norm(x.title).includes(norm(q))).slice(0, 4).map(x => ({title:x.title, author:x.author || "", cover:coverSrc(x) || x.cover || "", from:"Your shelf"}));
+    let online = []; if (mode === "live"){ try{ online = (await lookupBooks(q, isIsbnLike(q))).slice(0, 6).map(r => ({title:r.title, author:r.author, cover:r.cover, from:r.from})); }catch(_){} }
+    d.results = [...own, ...online];
+    box.innerHTML = d.results.length ? d.results.map((r, i) => `<div class="res">${spine({title:r.title, cat:"novel", cover:r.cover}, true)}<div><div class="t">${esc(r.title)}</div><div class="a">${esc([r.author, r.from].filter(Boolean).join(" · "))}</div></div><button class="btn small" type="button" data-club="pick" data-i="${i}">Pick</button></div>`).join("") : `<p class="label">Nothing found. Try another spelling.</p>`;
+    return;
+  }
+  if (a === "pick"){ d.book = d.results[+t.dataset.i]; d.date = $("cbDate").value; d.start = $("cbStart").value; d.time = $("cbTime").value; d.where = $("cbWhere").value; return renderClubNew(); }
+  if (a === "next1"){
+    d.date = $("cbDate").value; d.start = $("cbStart").value; d.time = $("cbTime").value; d.where = $("cbWhere").value.trim();
+    if (!d.book){ msgEl().textContent = "Pick the book first."; return; }
+    if (!d.date){ msgEl().textContent = "Choose the book club day."; return; }
+    d.step = 2; return renderClubNew();
+  }
+  if (a === "back"){ collectQs(); d.step = 1; return renderClubNew(); }
+  if (a === "autoyes"){
+    t.disabled = true; t.textContent = "Writing questions…";
+    const info = mode === "live" ? await bookInfo(d.book.title, d.book.author) : {subjects:[], people:[], places:[], times:[], description:""};
+    if (!d.book.cover && info.cover) d.book.cover = info.cover;
+    d.book.coverOL = info.cover;
+    const made = makeQuestions(d.book, info);
+    d.questions = [...d.questions, ...made.questions]; d.themes = made.themes; d.asked = true;
+    return renderClubNew();
+  }
+  if (a === "autono"){ d.asked = true; d.themes = []; renderClubNew(); setTimeout(() => $("cbNewQ")?.focus(), 30); return; }
+  if (a === "qadd"){ collectQs(); const v = $("cbNewQ").value.trim(); if (!v) return; d.questions.push({q:v, kind:"mine"}); d.asked = true; renderClubNew(); setTimeout(() => $("cbNewQ")?.focus(), 30); return; }
+  if (a === "qpaste"){ collectQs(); const lines = $("cbPaste").value.split(/\n+/).map(s => s.replace(/^\s*(\d+[.)]|[-*•])\s*/, "").trim()).filter(s => s.length > 3); lines.forEach(q => d.questions.push({q, kind:"mine"})); d.asked = true; renderClubNew(); toast(`Added ${pl(lines.length, "question")}`, {ok:true}); return; }
+  if (a === "qdel"){ collectQs(); d.questions.splice(+t.dataset.i, 1); return renderClubNew(); }
+  if (a === "qup"){ collectQs(); const i = +t.dataset.i; if (i > 0){ [d.questions[i-1], d.questions[i]] = [d.questions[i], d.questions[i-1]]; } return renderClubNew(); }
+  if (a === "next2"){ collectQs(); if (!d.questions.length) return; if (d.book.coverOL && !/^data:/.test(d.book.cover || "")) d.book.cover = d.book.coverOL || d.book.cover; return createClub(); }
+  if (a === "copy"){ try{ await navigator.clipboard.writeText(t.dataset.url); toast("Link copied", {ok:true}); }catch(_){ toast("Select the link and copy it."); } return; }
+  if (a === "nshare"){ try{ await navigator.share({title:club.cur?.title, text:t.dataset.text, url:t.dataset.url}); }catch(_){} return; }
+  if (a === "email"){
+    const emails = ($("cbEmails").value || "").split(/[,;\s]+/).filter(x => /@/.test(x));
+    const c = club.cur, body = `Hi!\n\nOur next book club is ${c.title}${c.author ? " by " + c.author : ""} on ${dayLabel(tsDate(c.date))}${c.time ? " at " + c.time : ""}${c.where ? " (" + c.where + ")" : ""}.\n\nHere are the questions. You can send your answers before the club if you'd like:\n${clubLink(c.id)}\n\nSee you there!`;
+    location.href = `mailto:?bcc=${encodeURIComponent(emails.join(","))}&subject=${encodeURIComponent("Book club: " + c.title)}&body=${encodeURIComponent(body)}`; return;
+  }
+  if (a === "nadd"){
+    const v = $("cbNote").value.trim(); if (!v) return;
+    club.notes.items.push({text:v, who:$("cbWho").value.trim(), time:new Date().toLocaleTimeString(undefined, {hour:"2-digit", minute:"2-digit"}), star:false});
+    await saveNotes().catch(() => toast("Couldn't save the note. Check your connection."));
+    renderClubOwner(); setTimeout(() => $("cbNote")?.focus(), 30); return;
+  }
+  if (a === "nstar"){ const n = club.notes.items[+t.dataset.i]; n.star = !n.star; await saveNotes().catch(() => {}); return renderClubOwner(); }
+  if (a === "ndel"){ club.notes.items.splice(+t.dataset.i, 1); await saveNotes().catch(() => {}); return renderClubOwner(); }
+  if (a === "coverpick"){ $("cbCover").click(); return; }
+  if (a === "preview" || a === "png" || a === "pubpng" || a === "pubshare"){
+    const c = a.startsWith("pub") ? club.pub : {...club.cur, report: a === "preview" ? reportFromForm() : club.cur.report};
+    t.disabled = true; const label = t.textContent; t.textContent = "Making the picture…";
+    try{
+      const blob = await reportBlob(c);
+      if (a === "preview"){ const u = URL.createObjectURL(blob); $("cbPreview").innerHTML = `<img src="${u}" alt="Report card for ${esc(c.title)}" style="width:min(420px,100%);border-radius:18px;margin-top:10px;box-shadow:0 10px 30px rgba(0,0,0,.15)">`; }
+      else if (a === "pubshare" && navigator.canShare?.({files:[new File([blob], "book-club.png", {type:"image/png"})]})){ await navigator.share({files:[new File([blob], "book-club.png", {type:"image/png"})], title:c.title, text:`Our book club read ${c.title}`, url:reportLink(c.id)}); }
+      else { const u = URL.createObjectURL(blob), l = document.createElement("a"); l.href = u; l.download = `book-club-${norm(c.title).slice(0, 30) || "report"}.png`; document.body.appendChild(l); l.click(); l.remove(); setTimeout(() => URL.revokeObjectURL(u), 4000); }
+    }catch(err){ toast("Couldn't make the picture."); }
+    t.disabled = false; t.textContent = label; return;
+  }
+  if (a === "publish"){
+    const report = reportFromForm(); const m = msgEl();
+    if (!report.rating){ m.textContent = "Add a rating first."; return; }
+    m.textContent = "Saving…";
+    try{
+      await accounts.db.collection("clubs").doc(club.cur.id).update({report, status:"done", coverData:club.cur.coverData || ""});
+      club.cur = {...club.cur, report, status:"done"}; renderClubOwner(); toast("Report shared. Copy the link or download the picture.", {ok:true});
+    }catch(err){ m.textContent = "Couldn't save: " + (err.code || err.message); }
+    return;
+  }
+  if (a === "delete"){
+    if (t.dataset.armed !== "1"){ t.dataset.armed = "1"; t.textContent = "Click again to delete this club, its answers and notes"; setTimeout(() => { t.dataset.armed = ""; t.textContent = "Delete this club"; }, 5000); return; }
+    try{
+      const ref = accounts.db.collection("clubs").doc(club.cur.id);
+      if (unlocked(club.cur)){ const as = await ref.collection("answers").get(); await Promise.all(as.docs.map(x => x.ref.delete())); }
+      await ref.collection("private").doc("notes").delete().catch(() => {});
+      await ref.delete();
+      club.view = "list"; club.cur = null; renderClubs(); toast("Book club deleted");
+    }catch(err){ toast("Couldn't delete: " + (err.code || err.message)); }
+  }
+});
+document.addEventListener("change", async e => {
+  if (e.target.id !== "cbCover") return;
+  const f = e.target.files[0]; if (!f) return;
+  try{ const data = await shrinkImage(f, 500); club.cur.coverData = data; await accounts.db.collection("clubs").doc(club.cur.id).update({coverData:data}); toast("Cover photo saved", {ok:true}); renderClubOwner(); }
+  catch(err){ toast("Couldn't use that photo."); }
+});
+const isIsbnLike = q => /^[\d\s-]{10,17}x?$/i.test(q.trim());
 
 /* ---------- Start ---------- */
 library = structuredClone(EXAMPLE_SHELF);
