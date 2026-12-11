@@ -24,7 +24,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Check each title's source
         run: node checker/check.mjs
@@ -35,11 +35,21 @@ jobs:
         run: |
           git config user.name "shelfwatch-bot"
           git config user.email "shelfwatch-bot@users.noreply.github.com"
-          git add data/latest.json
-          if git diff --cached --quiet; then
-            echo "No changes."
-            exit 0
-          fi
-          git commit -m "Update chapter counts"
-          git pull --rebase
-          git push
+          # These results are the newest, so they replace whatever another run saved meanwhile.
+          cp data/latest.json "$RUNNER_TEMP/latest.json"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            mkdir -p data
+            cp "$RUNNER_TEMP/latest.json" data/latest.json
+            git add data/latest.json
+            if git diff --cached --quiet; then
+              echo "No changes."
+              exit 0
+            fi
+            git commit -m "Update chapter counts"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Someone saved at the same time, trying again…"
+            sleep 5
+          done
+          exit 1
