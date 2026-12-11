@@ -1189,7 +1189,8 @@ async function mangabaka(it){
     try{ d = await mbFetch("https://api.mangabaka.org/v1/series/search?limit=8&q=" + encodeURIComponent(nm)); }
     catch(e){ if (e instanceof TypeError) mbBlocked = true; else if (String(e.message) === "429") await sleep(30000); return null; }
     const list = Array.isArray(d?.data) ? d.data : Array.isArray(d?.results) ? d.results : Array.isArray(d) ? d : [];
-    const best = list.map(s => ({s, sim:Math.max(0, ...mbTitles(s).map(t => similar(nm, t)))}))
+    const notNovel = s => { const t = String(s?.type || "").toLowerCase(); return it.cat === "ln" ? t === "novel" || !t : t !== "novel"; };
+    const best = list.filter(notNovel).map(s => ({s, sim:Math.max(0, ...mbTitles(s).map(t => similar(nm, t)))}))
       .filter(x => x.sim >= 0.8 || (it.anilistId && String(x.s?.source?.anilist?.id) === String(it.anilistId))).sort((a,b) => b.sim - a.sim)[0];
     if (!best) continue;
     let s = best.s, n = mbChapters(s);
@@ -1287,7 +1288,9 @@ function applyChecker(){
   if (!checker?.results) return;
   for (const it of library){
     const r = checker.results[it.id];
-    if (r && typeof r.latest === "number") it.latest = Math.max(r.latest, it.latest || 0);
+    // the checker's count replaces the old one, so a wrong count (like a light novel's) gets corrected
+    if (r && typeof r.latest === "number"){ it.latest = r.latest; it.latestSrc = String(r.source || "").replace(/ \(backup\)$/, ""); }
+    if (r?.muId && !it.muId) it.muId = r.muId;
     if (r?.cover && !it.cover) it.cover = r.cover;
     if (r?.title && it.linkTitle){ it.title = r.title; delete it.linkTitle; }
   }
@@ -1295,7 +1298,7 @@ function applyChecker(){
 const TRACK_STATUSES = new Set(["reading","marinating","hold"]);
 function trackingList(){
   return library.filter(it => TRACK_STATUSES.has(it.status) && it.cat !== "novel" && !it.owned).map(it => {
-    const o = {id:it.id, title:it.title, site:it.site || ""};
+    const o = {id:it.id, title:it.title, site:it.site || "", cat:it.cat};
     if (it.altTitle) o.altTitle = it.altTitle;
     if (it.url && !needsSource(it)) o.url = it.url;
     if (it.mdId) o.mdId = it.mdId;
@@ -1792,8 +1795,11 @@ document.addEventListener("focusin", e => { const s = e.target.closest?.("select
 /* ---------- Needs attention ---------- */
 const ISSUES = {source:"Paid or broken source", link:"No exact link", count:"No chapter count", match:"Not matched online", picture:"No picture"};
 let attnF = "all";
+let attnAll = (() => { try{ return localStorage.getItem("shelfwatch.attnAll") === "1"; }catch(e){ return false; } })();
+const ACTIVE = new Set(["reading","marinating","hold"]);
 function issuesOf(it){
   if (it.owned || it.donated || isBook(it) || it.source === "Library") return [];
+  if (!attnAll && !ACTIVE.has(it.status)) return [];
   const out = [];
   if (needsSource(it)) out.push("source");
   else if (!it.url || it.sourceGuess) out.push("link");
@@ -1885,7 +1891,7 @@ function card(it){
       </div>
       ${tot ? `<div class="bar"><i style="width:${pct}%;background:${CATS[it.cat].color}"></i></div>
         <div class="a chstate">${caughtUp(it) ? `<span class="caught">✓ Caught up</span>${hideCaught ? "" : ` <button class="link" data-act="hidecaught">Hide caught-up titles</button>`}`
-          : (it.progress || 0) < tot ? `${fmtNum(tot - (it.progress || 0))} chapter${tot - (it.progress || 0) === 1 ? "" : "s"} left to read` : ""}${it.latestSrc === "MangaBaka" && it.mbId ? ` · count from <a href="https://mangabaka.org/${encodeURIComponent(it.mbId)}" target="_blank" rel="noopener">MangaBaka</a>` : ""}</div>`
+          : (it.progress || 0) < tot ? `${fmtNum(tot - (it.progress || 0))} chapter${tot - (it.progress || 0) === 1 ? "" : "s"} left to read` : ""}${it.latestSrc ? ` · count from ${it.latestSrc === "MangaBaka" && it.mbId ? `<a href="https://mangabaka.org/${encodeURIComponent(it.mbId)}" target="_blank" rel="noopener">MangaBaka</a>` : esc(it.latestSrc)} <button class="link" type="button" data-act="fixmatch" data-id="${esc(it.id)}" title="Pick the right series, or paste its MangaUpdates page">wrong?</button>` : ""}</div>`
         : `<div class="a chstate">${mode !== "live" ? "Type the chapter you're on." : it.muId ? "Linked to MangaUpdates. The update checker fills in the count on its next run." : chRun && !it.chTried ? "Looking up the chapter count…" : it.chTried ? ("Not found on MangaDex or MangaBaka. The update checker gets it from MangaUpdates. To be sure it finds the right one, paste the MangaUpdates link under Wrong series?") : "Chapter count not found yet."}</div>`}`}
       <div class="prog">
         <select id="st-${d}" data-act="setstatus" data-id="${esc(it.id)}" aria-label="Status">${Object.entries(STATUSES).map(([k,l])=>`<option value="${k}" ${k===it.status?"selected":""}>${l}</option>`).join("")}</select>
@@ -2154,11 +2160,17 @@ $("ssRemove").addEventListener("click", e => {
   $("ssMsg").textContent = `Removed ${del.length.toLocaleString()} from My shelf.${kept ? ` ${kept} physical book${kept === 1 ? " was" : "s were"} kept.` : ""}`;
 });
 $("ssLookup").addEventListener("click", lookupSelected);
+document.addEventListener("change", e => {
+  if (e.target.dataset?.act !== "attnall") return;
+  attnAll = e.target.checked; try{ localStorage.setItem("shelfwatch.attnAll", attnAll ? "1" : "0"); }catch(_){}
+  shown = PAGE; render();
+});
 function attnChips(){
   if (statusFilter !== "attention") return "";
   const base = library.filter(x => inCat(x));
   const n = k => base.filter(x => { const is = issuesOf(x); return k === "all" ? is.length : is.includes(k); }).length;
   return `<div class="attnbar" role="group" aria-label="Kind of problem">${[["all","Everything"], ...Object.entries(ISSUES)].map(([k,l]) => `<button type="button" data-status="attention" data-attn="${k}" aria-pressed="${attnF===k}">${l} <span class="n">${n(k).toLocaleString()}</span></button>`).join("")}</div>
+    <label class="label" style="grid-column:1/-1;display:flex;gap:8px;align-items:center;margin:0 0 6px;font-weight:400"><input type="checkbox" data-act="attnall" ${attnAll ? "checked" : ""}> Also include TBR, finished and dropped titles (normally only Reading, Marinating and On hold)</label>
     <p class="label" style="margin:0 0 10px;grid-column:1/-1">${{all:"Titles with something missing. Use Select for mass fixes: “Find details online” fills in pictures, matches and many chapter counts.", source:"These are on paid sites or sources that stopped working. Paste a free link, or move them all at once.", link:"Read guesses the page for these. Paste the exact link once, and the update checker can read its chapters.", count:"Find details online, a MangaUpdates link under Wrong series?, or the update checker fills these in.", match:"Not matched to AniList or MangaDex yet. Select them all and click Find details online.", picture:"Find details online usually brings the cover."}[attnF]}</p>`;
 }
 function renderShelf(){
@@ -4124,6 +4136,7 @@ render(); showView();
   if (mode==="live" && sync.cfg()) await sync.pull(true);
   if (store.kind === "cloud") setTimeout(() => autoBackup(false).catch(() => {}), 20000);
   if (store.kind === "cloud" && !isExample) store.syncTracker().catch(() => {});
+  try{ if (!localStorage.getItem("shelfwatch.fixNovelCounts")){ let n = 0; for (const it of library) if (it.latestSrc === "MangaBaka"){ delete it.latest; delete it.chTried; n++; } localStorage.setItem("shelfwatch.fixNovelCounts", "1"); if (n) store.save(); } }catch(e){}
   if (mode==="live") setTimeout(() => runChapters(false), 1500);
   const bm = $("bmLink"); if (bm) bm.setAttribute("href", bookmarkletHref());
   if (window.__pendingShare){ const s = window.__pendingShare; window.__pendingShare = null; setTimeout(() => handleShare(s.link, s.title), 300); }
