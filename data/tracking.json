@@ -1,5 +1,845 @@
 [
  {
+  "id": "km:https://mangadex.org/title/f9bb3ec0-4eb1-4307-b5c8-7a5a0c41b982",
+  "title": "Satori Reijou no Misukasenai Kanjou",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/f9bb3ec0-4eb1-4307-b5c8-7a5a0c41b982",
+  "mdId": "f9bb3ec0-4eb1-4307-b5c8-7a5a0c41b982",
+  "muId": 57634615891,
+  "mbId": 98259
+ },
+ {
+  "id": "km:https://atsu.moe/manga/bbqva",
+  "title": "Queen's Quality",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/bbqva",
+  "muId": 32275989766,
+  "mbId": 26125
+ },
+ {
+  "id": "km:https://atsu.moe/manga/lRz2",
+  "title": "Tamed The Monster Prince",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/lRz2",
+  "muId": 21931814169,
+  "mbId": 200709
+ },
+ {
+  "id": "km:https://mangadex.org/title/c2a12541-9dd7-4eb3-a896-45e7b9314ec2",
+  "title": "Mayonaka ni Aishiteyo",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/c2a12541-9dd7-4eb3-a896-45e7b9314ec2",
+  "mdId": "c2a12541-9dd7-4eb3-a896-45e7b9314ec2",
+  "muId": 20970532224,
+  "mbId": 601314
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/hair-raising-desires",
+  "title": "Hair-Raising Desires",
+  "site": "Comix",
+  "muId": 22247225510,
+  "mbId": 89931
+ },
+ {
+  "id": "km:https://tapas.io/series/id-prefer-bankruptcy-over-marriage/info",
+  "title": "I'd Prefer Bankruptcy Over Marriage",
+  "site": "Comix",
+  "muId": 66776254500,
+  "mbId": 121674
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/it-was-just-a-contract-marriage/",
+  "title": "It Was Just a Contract Marriage",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/it-was-just-a-contract-marriage/",
+  "muId": 71867453876,
+  "mbId": 3074
+ },
+ {
+  "id": "km:https://atsu.moe/manga/CyqoS",
+  "title": "The Confession of the Demon King",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/CyqoS",
+  "muId": 39465983016,
+  "mbId": 4245
+ },
+ {
+  "id": "km:https://mangadex.org/title/88949f72-43b8-48af-94a0-dc639e44be07",
+  "title": "Company and Private Life -On and Off-",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/88949f72-43b8-48af-94a0-dc639e44be07",
+  "mdId": "88949f72-43b8-48af-94a0-dc639e44be07",
+  "muId": 11447450760,
+  "mbId": 2098
+ },
+ {
+  "id": "km:https://atsu.moe/manga/fEyn",
+  "title": "Hashtag-neun Cheotsarang",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/fEyn",
+  "muId": 57190797250,
+  "mbId": 566224
+ },
+ {
+  "id": "km:https://mangadex.org/title/8415b15e-0ed5-414a-ac5a-f4f2371e8bf1",
+  "title": "Beast with Flowers",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/8415b15e-0ed5-414a-ac5a-f4f2371e8bf1",
+  "mdId": "8415b15e-0ed5-414a-ac5a-f4f2371e8bf1",
+  "muId": 74405253195,
+  "mbId": 35831
+ },
+ {
+  "id": "km:https://mangadex.org/title/fb9fb9a7-a661-49ae-a6bb-2d160b105184",
+  "title": "Hana-kun to Koisuru Watashi",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/fb9fb9a7-a661-49ae-a6bb-2d160b105184",
+  "mdId": "fb9fb9a7-a661-49ae-a6bb-2d160b105184",
+  "muId": 59448264499,
+  "mbId": 14963
+ },
+ {
+  "id": "km:https://mangadex.org/title/67610344-3511-4f5c-b13e-d4a6db395439",
+  "title": "The Careful Empress",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/67610344-3511-4f5c-b13e-d4a6db395439",
+  "mdId": "67610344-3511-4f5c-b13e-d4a6db395439",
+  "muId": 73121495738,
+  "mbId": 39121
+ },
+ {
+  "id": "km:https://mangadex.org/title/2748775c-1362-4df6-a820-eb222aa7958f",
+  "title": "Otona-Najimi",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/2748775c-1362-4df6-a820-eb222aa7958f",
+  "mdId": "2748775c-1362-4df6-a820-eb222aa7958f",
+  "muId": 64268804348,
+  "mbId": 33280
+ },
+ {
+  "id": "km:https://mangadex.org/title/42580af3-7171-4013-87ed-e37d98bfb62c",
+  "title": "Behold the True Villainess",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/42580af3-7171-4013-87ed-e37d98bfb62c",
+  "mdId": "42580af3-7171-4013-87ed-e37d98bfb62c",
+  "muId": 5363514940,
+  "mbId": 9237
+ },
+ {
+  "id": "km:https://mangadex.org/title/7e6d0cd0-a97e-478b-98c7-4840f3796bb6",
+  "title": "Amegashi",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/7e6d0cd0-a97e-478b-98c7-4840f3796bb6",
+  "mdId": "7e6d0cd0-a97e-478b-98c7-4840f3796bb6",
+  "muId": 62802317407,
+  "mbId": 35232
+ },
+ {
+  "id": "km:https://kmanga.kodansha.com/title/10364",
+  "title": "Peach Girl NEXT",
+  "site": "K Manga",
+  "url": "https://kmanga.kodansha.com/title/10364",
+  "muId": 17106549410,
+  "mbId": 24723
+ },
+ {
+  "id": "km:https://tapas.io/series/i-think-my-friends-going-to-become-the-demon-king/info",
+  "title": "I Think My Friend's Going to Become the Demon King",
+  "site": "Comix",
+  "muId": 13105624804,
+  "mbId": 90644
+ },
+ {
+  "id": "km:https://atsu.moe/manga/C5pS",
+  "title": "Toru ni Taranai",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/C5pS",
+  "muId": 1838834581,
+  "mbId": 405
+ },
+ {
+  "id": "km:https://atsu.moe/manga/2JhRw",
+  "title": "A Story About The Reaper and a High School Girl Who Will Die in 7 Days",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/2JhRw",
+  "mbId": 204049
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/endless-yearning/",
+  "title": "Always Missing You",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/endless-yearning/"
+ },
+ {
+  "id": "km:https://atsu.moe/manga/uxTl",
+  "title": "My Husband's a Possessed Hero",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/uxTl",
+  "muId": 15942809415,
+  "mbId": 92323
+ },
+ {
+  "id": "km:https://tapas.io/series/the-insatiable-man/info",
+  "title": "The Man Who Can't Taste",
+  "site": "Comix",
+  "muId": 30441856747,
+  "mbId": 49430
+ },
+ {
+  "id": "km:https://mangadex.org/title/be1d2cc1-f4f4-415e-955e-d4f1f5fa68ee",
+  "title": "Mayonaka no High Heels",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/be1d2cc1-f4f4-415e-955e-d4f1f5fa68ee",
+  "mdId": "be1d2cc1-f4f4-415e-955e-d4f1f5fa68ee",
+  "muId": 61194765785,
+  "mbId": 34986
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/how-to-get-my-husband-on-my-side/",
+  "title": "How to Get My Husband on My Side",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/how-to-get-my-husband-on-my-side/",
+  "muId": 24624509638,
+  "mbId": 5346
+ },
+ {
+  "id": "km:https://mangadex.org/title/113d8f0c-4687-4e1f-a0b6-54665cde5929",
+  "title": "Kagemusha Ouji no Amai Shuuchaku ni Torawarete",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/113d8f0c-4687-4e1f-a0b6-54665cde5929",
+  "mdId": "113d8f0c-4687-4e1f-a0b6-54665cde5929",
+  "muId": 17174488923,
+  "mbId": 612279
+ },
+ {
+  "id": "km:https://mangadex.org/title/63a79a9a-ebbe-4dd3-8cb0-39bb15d0f566",
+  "title": "Yakuza ni Ofuro de Hatarakasaretemasu.",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/63a79a9a-ebbe-4dd3-8cb0-39bb15d0f566",
+  "mdId": "63a79a9a-ebbe-4dd3-8cb0-39bb15d0f566",
+  "muId": 77549449110,
+  "mbId": 3150
+ },
+ {
+  "id": "km:https://mangadex.org/title/22f8f44b-823d-4adc-889e-33f307203d8b",
+  "title": "Ou to Kisaki",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/22f8f44b-823d-4adc-889e-33f307203d8b",
+  "mdId": "22f8f44b-823d-4adc-889e-33f307203d8b",
+  "muId": 46255165899,
+  "mbId": 81030
+ },
+ {
+  "id": "km:https://atsu.moe/manga/7RX79",
+  "title": "My In-laws Are Obsessed With Me",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/7RX79",
+  "muId": 54012066230,
+  "mbId": 8885
+ },
+ {
+  "id": "km:https://atsu.moe/manga/mijkV",
+  "title": "Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/mijkV",
+  "muId": 39027830985,
+  "mbId": 75577
+ },
+ {
+  "id": "km:https://atsu.moe/manga/AxLF",
+  "title": "I Never Fall in Love with Amano Kun",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/AxLF",
+  "muId": 28355498639,
+  "mbId": 56454
+ },
+ {
+  "id": "km:https://www.omoi.com/series/love-out-on-a-limb",
+  "title": "Bokura no Suki wa Warikirenai",
+  "site": "Omoi",
+  "url": "https://www.omoi.com/series/love-out-on-a-limb",
+  "muId": 54469262746,
+  "mbId": 8719
+ },
+ {
+  "id": "km:https://atsu.moe/manga/Dldo",
+  "title": "I Thought I'd Be Saved When My Husband Died",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/Dldo",
+  "muId": 34262847891,
+  "mbId": 521398
+ },
+ {
+  "id": "km:https://mangadex.org/title/2e77c487-5436-4e1f-86ad-d8c37860a00f",
+  "title": "Jipchak Series",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/2e77c487-5436-4e1f-86ad-d8c37860a00f",
+  "mdId": "2e77c487-5436-4e1f-86ad-d8c37860a00f",
+  "muId": 63360434412,
+  "mbId": 601393
+ },
+ {
+  "id": "km:https://mangadex.org/title/4c0808ae-1544-4d19-b618-4734cbacad3d",
+  "title": "Next Door Friend",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/4c0808ae-1544-4d19-b618-4734cbacad3d",
+  "mdId": "4c0808ae-1544-4d19-b618-4734cbacad3d",
+  "muId": 35236355189,
+  "mbId": 39251
+ },
+ {
+  "id": "km:https://tapas.io/series/off-track-comic/info",
+  "title": "Off Track",
+  "site": "Comix",
+  "url": "https://comix.li/title/7nqj0-off-track",
+  "muId": 21582267528,
+  "mbId": 92769
+ },
+ {
+  "id": "km:https://mangadex.org/title/527246bc-2575-4ec7-93bf-4cf6951ac671",
+  "title": "My Wife Came To Her Own Funeral",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/527246bc-2575-4ec7-93bf-4cf6951ac671",
+  "mdId": "527246bc-2575-4ec7-93bf-4cf6951ac671",
+  "muId": 18427479250,
+  "mbId": 364853
+ },
+ {
+  "id": "km:https://atsu.moe/manga/0CkRj",
+  "title": "Date or Kill: Secret Matching",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/0CkRj",
+  "muId": 7227695893,
+  "mbId": 188687
+ },
+ {
+  "id": "km:https://mangadex.org/title/678fce3b-c03c-4a77-b7fc-c60006126971",
+  "title": "Have a Bad Memory",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/678fce3b-c03c-4a77-b7fc-c60006126971",
+  "mdId": "678fce3b-c03c-4a77-b7fc-c60006126971",
+  "mbId": 3365
+ },
+ {
+  "id": "km:https://mangadex.org/title/014be943-b6bb-4f70-ba5d-d3fa8664d21b",
+  "title": "Souiu Koto Nara, Watashi ga.",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/014be943-b6bb-4f70-ba5d-d3fa8664d21b",
+  "mdId": "014be943-b6bb-4f70-ba5d-d3fa8664d21b",
+  "muId": 74963582246,
+  "mbId": 49115
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/touch-my-little-brother-and-youre-dead",
+  "title": "If You Lay a Hand on My Brother, You're All Dead",
+  "site": "Comix",
+  "muId": 56293965831,
+  "mbId": 8997
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/until-the-tragic-male-lead-walks-again",
+  "title": "A Flowery Path for the Devastated Male Lead",
+  "site": "Comix",
+  "muId": 33151667532,
+  "mbId": 75817
+ },
+ {
+  "id": "km:https://mangadex.org/title/b6b4ef4f-215e-426e-b69e-2755783334e3",
+  "title": "Memoirs of a Witch",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/b6b4ef4f-215e-426e-b69e-2755783334e3",
+  "mdId": "b6b4ef4f-215e-426e-b69e-2755783334e3",
+  "muId": 12113074870,
+  "mbId": 8477
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/the-real-daughter-is-back/",
+  "title": "The Real Daughter Is Back",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/the-real-daughter-is-back/",
+  "muId": 13282932702,
+  "mbId": 9478
+ },
+ {
+  "id": "km:https://www.omoi.com/series/my-fiance-lost-his-memory-he-should-have-forgotten-about-me-but-he-still-showers-me-with-love",
+  "title": "My Fiance Lost His Memory: He Should Have Forgotten About Me, But He Still Showers Me With Love",
+  "site": "Omoi",
+  "url": "https://www.omoi.com/series/my-fiance-lost-his-memory-he-should-have-forgotten-about-me-but-he-still-showers-me-with-love"
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/mothers-contract-marriage/",
+  "title": "My Mother had a Contractual Marriage",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/mothers-contract-marriage/"
+ },
+ {
+  "id": "km:https://mangadex.org/title/a59f050b-310d-4617-9b91-543f59807a94",
+  "title": "Inu o Okuru",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/a59f050b-310d-4617-9b91-543f59807a94",
+  "mdId": "a59f050b-310d-4617-9b91-543f59807a94",
+  "mbId": 168756
+ },
+ {
+  "id": "km:https://tapas.io/series/his-majestys-secret-heroine/info",
+  "title": "Yeon Lok Heun",
+  "site": "Comix",
+  "muId": 26228426185,
+  "mbId": 2165
+ },
+ {
+  "id": "km:https://tapas.io/series/i-dont-want-to-play-matchmaker/info",
+  "title": "I Don't Want to Be a Magpie Bridge",
+  "site": "Comix",
+  "muId": 57260375498,
+  "mbId": 7061
+ },
+ {
+  "id": "km:https://mangadex.org/title/6c92ccb2-4d68-4eb7-bcaf-0a2ade93b74c",
+  "title": "Kawaii no wa Ore de Aru",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/6c92ccb2-4d68-4eb7-bcaf-0a2ade93b74c",
+  "mdId": "6c92ccb2-4d68-4eb7-bcaf-0a2ade93b74c",
+  "muId": 4358924238,
+  "mbId": 1059
+ },
+ {
+  "id": "km:https://kmanga.kodansha.com/title/10578",
+  "title": "Koiseyo Mayakashi Tenshi-domo",
+  "site": "K Manga",
+  "url": "https://kmanga.kodansha.com/title/10578",
+  "muId": 11242844633,
+  "mbId": 2649
+ },
+ {
+  "id": "km:https://tapas.io/series/unauthorized-access/info",
+  "title": "Unauthorized Access",
+  "site": "Comix",
+  "muId": 30534192038,
+  "mbId": 186572
+ },
+ {
+  "id": "km:https://mangadex.org/title/c679bf28-e054-4bb7-93e6-18c089ee79f1",
+  "title": "Chikasugiru Futari",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/c679bf28-e054-4bb7-93e6-18c089ee79f1",
+  "mdId": "c679bf28-e054-4bb7-93e6-18c089ee79f1",
+  "muId": 3236302268,
+  "mbId": 577290
+ },
+ {
+  "id": "km:https://atsu.moe/manga/wzIj",
+  "title": "The Wolf That Picked Something Up",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/wzIj",
+  "muId": 72012426724,
+  "mbId": 38983
+ },
+ {
+  "id": "km:https://atsu.moe/manga/dRay",
+  "title": "School of Romance Fantasy",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/dRay",
+  "muId": 20218379767,
+  "mbId": 351154
+ },
+ {
+  "id": "km:https://atsu.moe/manga/2VM4c",
+  "title": "We Lost Our Engagement",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/2VM4c",
+  "muId": 31229743268,
+  "mbId": 87905
+ },
+ {
+  "id": "km:https://atsu.moe/manga/61z56",
+  "title": "I Am the Real One",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/61z56",
+  "muId": 42833586006,
+  "mbId": 43830
+ },
+ {
+  "id": "km:https://atsu.moe/manga/FPAJs",
+  "title": "Vanitas no Carte",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/FPAJs",
+  "muId": 68520397079,
+  "mbId": 22564
+ },
+ {
+  "id": "km:https://atsu.moe/manga/od50",
+  "title": "It’s A Misunderstanding That I’m Dating The Villain",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/od50",
+  "mbId": 512504
+ },
+ {
+  "id": "km:https://mangadex.org/title/be8f73dd-8591-477c-a90a-8bc2cf02107d",
+  "title": "Hanayome Miman Escape",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/be8f73dd-8591-477c-a90a-8bc2cf02107d",
+  "mdId": "be8f73dd-8591-477c-a90a-8bc2cf02107d",
+  "muId": 46898925349,
+  "mbId": 50599
+ },
+ {
+  "id": "km:https://mangadex.org/title/0866b37c-f4ae-41fd-b6fd-3f68f6c12669",
+  "title": "Eternal Love",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/0866b37c-f4ae-41fd-b6fd-3f68f6c12669",
+  "mdId": "0866b37c-f4ae-41fd-b6fd-3f68f6c12669",
+  "muId": 37124409585,
+  "mbId": 1694
+ },
+ {
+  "id": "km:https://mangadex.org/title/23d49e6b-73b8-4d91-9544-1292a4ce68f8",
+  "title": "Imada Nakunatte Inai Hito",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/23d49e6b-73b8-4d91-9544-1292a4ce68f8",
+  "mdId": "23d49e6b-73b8-4d91-9544-1292a4ce68f8",
+  "muId": 8100141647,
+  "mbId": 7964
+ },
+ {
+  "id": "km:https://mangaplus.shueisha.co.jp/titles/100793",
+  "title": "Velmoria",
+  "site": "Manga Plus",
+  "url": "https://mangaplus.shueisha.co.jp/titles/100793",
+  "muId": 42593010152,
+  "mbId": 595880
+ },
+ {
+  "id": "km:https://mangadex.org/title/09e6e501-b38b-410e-9856-f4e5b1b61481",
+  "title": "The Little Princess and Her Monster Prince",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/09e6e501-b38b-410e-9856-f4e5b1b61481",
+  "mdId": "09e6e501-b38b-410e-9856-f4e5b1b61481"
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/cry-for-me-crown-prince",
+  "title": "Please Cry, Crown Prince",
+  "site": "Comix",
+  "muId": 70280383080,
+  "mbId": 49777
+ },
+ {
+  "id": "km:https://mangadex.org/title/2058d122-4d59-4390-97a5-b68ee77f7c4c",
+  "title": "Marital Enemies",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/2058d122-4d59-4390-97a5-b68ee77f7c4c",
+  "mdId": "2058d122-4d59-4390-97a5-b68ee77f7c4c",
+  "muId": 15606937251,
+  "mbId": 571412
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/a-stepmothers-guide/",
+  "title": "Mama Haha no Kokoro-e",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/a-stepmothers-guide/",
+  "muId": 21782934550,
+  "mbId": 5368
+ },
+ {
+  "id": "km:https://tapas.io/series/lady-evony/info",
+  "title": "Lady Evony",
+  "site": "Comix",
+  "muId": 28406962958,
+  "mbId": 2004
+ },
+ {
+  "id": "km:https://mangadex.org/title/79329ebe-235d-44e0-ae42-d233f6d5f954",
+  "title": "Tora-Ou no Hanayome-san",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/79329ebe-235d-44e0-ae42-d233f6d5f954",
+  "mdId": "79329ebe-235d-44e0-ae42-d233f6d5f954",
+  "muId": 29097092883,
+  "mbId": 65745
+ },
+ {
+  "id": "km:https://atsu.moe/manga/hnCH",
+  "title": "Kanojo ga Kuzu wo Aisuru Wake wa.",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/hnCH",
+  "muId": 41436521492,
+  "mbId": 6285
+ },
+ {
+  "id": "km:https://atsu.moe/manga/BFyIi",
+  "title": "Futari Switch",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/BFyIi",
+  "muId": 54396821242,
+  "mbId": 9450
+ },
+ {
+  "id": "km:https://atsu.moe/manga/MhId5",
+  "title": "Sousei no Onmyouji",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/MhId5",
+  "muId": 1463806469,
+  "mbId": 2675
+ },
+ {
+  "id": "km:https://www.lezhinus.com/en/comic/moonlitnight_allages",
+  "title": "Love Came on a Moonlit Night",
+  "site": "Comix",
+  "muId": 37136567526,
+  "mbId": 584815
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/bring-the-love",
+  "title": "Bring the Love",
+  "site": "Comix",
+  "muId": 72326952454,
+  "mbId": 37657
+ },
+ {
+  "id": "km:https://mangadex.org/title/7d85e2eb-f92a-49cb-9b5e-67f6408de6b0",
+  "title": "Sasada wa Okane de Oshi wo Daku",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/7d85e2eb-f92a-49cb-9b5e-67f6408de6b0",
+  "mdId": "7d85e2eb-f92a-49cb-9b5e-67f6408de6b0",
+  "muId": 53243565643,
+  "mbId": 1986
+ },
+ {
+  "id": "km:https://atsu.moe/manga/cxc2",
+  "title": "No Place for the Fake Princess",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/cxc2"
+ },
+ {
+  "id": "km:https://atsu.moe/manga/VCj6C",
+  "title": "A Common Story of a Lady's New Life",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/VCj6C",
+  "muId": 6181890418,
+  "mbId": 39079
+ },
+ {
+  "id": "km:https://atsu.moe/manga/AR16n",
+  "title": "See You in My 19th Life",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/AR16n",
+  "muId": 56855323414,
+  "mbId": 8948
+ },
+ {
+  "id": "km:https://atsu.moe/manga/xh1K",
+  "title": "Fan/Girl X Call/Boy",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/xh1K",
+  "muId": 26131014292,
+  "mbId": 4394
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/the-villainess-who-bound-the-black-wolf-prince/",
+  "title": "Anubis Denka wa Akujo ni Tsunagareu",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/the-villainess-who-bound-the-black-wolf-prince/",
+  "muId": 16286282545,
+  "mbId": 610586
+ },
+ {
+  "id": "km:https://mangadex.org/title/1665a35c-8284-4fc8-8a28-0edd12e28c92",
+  "title": "Saikuru",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/1665a35c-8284-4fc8-8a28-0edd12e28c92",
+  "mdId": "1665a35c-8284-4fc8-8a28-0edd12e28c92"
+ },
+ {
+  "id": "km:https://atsu.moe/manga/uNdt",
+  "title": "I'm Fine, Thank You, and You?",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/uNdt",
+  "muId": 32354051904,
+  "mbId": 7145
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/steamy-desert",
+  "title": "Steamy Desert",
+  "site": "Comix",
+  "muId": 49902494753,
+  "mbId": 186460
+ },
+ {
+  "id": "km:https://mangadex.org/title/0a1caa35-205d-49f5-a611-018abe0b9433",
+  "title": "Brinny and the Empty Seat",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/0a1caa35-205d-49f5-a611-018abe0b9433",
+  "mdId": "0a1caa35-205d-49f5-a611-018abe0b9433",
+  "muId": 30681803106,
+  "mbId": 8897
+ },
+ {
+  "id": "km:https://mangadex.org/title/03a7e459-3b16-465e-b563-97040dc59347",
+  "title": "Koi to Kimi to Kaerimichi",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/03a7e459-3b16-465e-b563-97040dc59347",
+  "mdId": "03a7e459-3b16-465e-b563-97040dc59347",
+  "mbId": 3166
+ },
+ {
+  "id": "km:https://mangadex.org/title/98017a70-5580-40fb-9d69-69e377325484",
+  "title": "I Picked This World's Strategy Guide!",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/98017a70-5580-40fb-9d69-69e377325484",
+  "mdId": "98017a70-5580-40fb-9d69-69e377325484",
+  "muId": 9192702421,
+  "mbId": 5237
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/the-bondservant",
+  "title": "The Bondservant",
+  "site": "Comix",
+  "muId": 51841801145,
+  "mbId": 81400
+ },
+ {
+  "id": "km:https://atsu.moe/manga/6SwNu",
+  "title": "Press Play, Sami",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/6SwNu",
+  "muId": 53206757058,
+  "mbId": 2690
+ },
+ {
+  "id": "km:https://atsu.moe/manga/ASHc",
+  "title": "The Stone Thrown in the Lake",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/ASHc",
+  "muId": 23694921067,
+  "mbId": 187632
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/villainess-katrinas-art-of-condemnation/",
+  "title": "Akuyaku Reijou Katolina no Danzai Bigaku",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/villainess-katrinas-art-of-condemnation/",
+  "muId": 32084947846,
+  "mbId": 577696
+ },
+ {
+  "id": "km:https://atsu.moe/manga/c_63",
+  "title": "The Disliked Sensual Noblewoman Who Wants to Rebuild Her Domain Is Doted on by the Rising Aristocrat",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/c_63",
+  "muId": 76101406920,
+  "mbId": 579594
+ },
+ {
+  "id": "km:https://mangadex.org/title/11f236fa-3aa3-45f5-bf55-bcd59c9c3165",
+  "title": "Onee na Kareshi to Boyish Kanojo",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/11f236fa-3aa3-45f5-bf55-bcd59c9c3165",
+  "mdId": "11f236fa-3aa3-45f5-bf55-bcd59c9c3165",
+  "muId": 40515507249,
+  "mbId": 29657
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/ennead",
+  "title": "Ennead",
+  "site": "Comix"
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/all-for-my-dearest-juliet",
+  "title": "For the Beautiful Juliet",
+  "site": "Comix",
+  "muId": 25851613500,
+  "mbId": 6523
+ },
+ {
+  "id": "km:https://mangadex.org/title/7f4c9a81-88a3-4794-bfdb-5b881f905040",
+  "title": "Konyakusha ni Wasurerareta Watashi Ringoku no Koutaishi Denka to Gisou Konyaku suru Koto ni narimashita (※Tadashi, Denka no Honmei wa Watashi Mitai desu!?)",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/7f4c9a81-88a3-4794-bfdb-5b881f905040",
+  "mdId": "7f4c9a81-88a3-4794-bfdb-5b881f905040",
+  "muId": 27320950424,
+  "mbId": 81475
+ },
+ {
+  "id": "km:https://mangadex.org/title/ff21e8be-0278-4617-834a-1ee715da8981",
+  "title": "Hime-chan no Ribbon",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/ff21e8be-0278-4617-834a-1ee715da8981",
+  "mdId": "ff21e8be-0278-4617-834a-1ee715da8981",
+  "muId": 20974378726,
+  "mbId": 15138
+ },
+ {
+  "id": "km:https://mangadex.org/title/7d5c90c9-d63d-4d11-b138-037fadfe8978",
+  "title": "Uchi no Ojou-sama no Hanashi o Kiite Kure: Akuyaku Reijou Isabella Kouryaku Kiroku",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/7d5c90c9-d63d-4d11-b138-037fadfe8978",
+  "mdId": "7d5c90c9-d63d-4d11-b138-037fadfe8978",
+  "muId": 27979554895,
+  "mbId": 610744
+ },
+ {
+  "id": "km:https://atsu.moe/manga/uSlgj",
+  "title": "NANA",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/uSlgj",
+  "muId": 54125238536,
+  "mbId": 11530
+ },
+ {
+  "id": "km:https://atsu.moe/manga/EW1d",
+  "title": "Ohitorisama ni wa Naremashita no de. Konyakusha Houchi-chuu!",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/EW1d",
+  "muId": 46922875523,
+  "mbId": 462
+ },
+ {
+  "id": "km:https://atsu.moe/manga/pY9G",
+  "title": "Zense Furyou no Akuyaku Reijou Nanoni, Yandere Ouji kara no Dekiai Route Nante Kiitenai!",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/pY9G",
+  "muId": 45997915669,
+  "mbId": 80692
+ },
+ {
+  "id": "km:https://tapas.io/series/its-not-your-baby/info",
+  "title": "The Baby Isn't Yours",
+  "site": "Comix",
+  "mbId": 374672
+ },
+ {
+  "id": "km:https://mangadex.org/title/2a840e99-ba84-4cde-bf43-f26226784084",
+  "title": "Nekozuka-kun Wears a Secret",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/2a840e99-ba84-4cde-bf43-f26226784084",
+  "mdId": "2a840e99-ba84-4cde-bf43-f26226784084",
+  "muId": 8535169777,
+  "mbId": 76499
+ },
+ {
+  "id": "km:https://atsu.moe/manga/UW1pg",
+  "title": "Selena",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/UW1pg",
+  "muId": 23727862074,
+  "mbId": 3771
+ },
+ {
+  "id": "km:https://atsu.moe/manga/ZTHIK",
+  "title": "Do Not Hold on to the Broken Branch",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/ZTHIK",
+  "muId": 7531827332,
+  "mbId": 88773
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/the-pure-love-of-the-fallen-angel-komori-kun/",
+  "title": "The Pure Love of the Fallen Angel Komori-kun",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/the-pure-love-of-the-fallen-angel-komori-kun/",
+  "muId": 26367975109,
+  "mbId": 520254
+ },
+ {
   "id": "al129247",
   "title": "PASSION",
   "site": "",
@@ -8,11 +848,1469 @@
   "mbId": 30775
  },
  {
+  "id": "km:https://mangadex.org/title/d0071eca-700f-4f98-9309-a1a839655a57",
+  "title": "KAKAO 79%",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/d0071eca-700f-4f98-9309-a1a839655a57",
+  "mdId": "d0071eca-700f-4f98-9309-a1a839655a57"
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/miss-pendleton/",
+  "title": "Miss Pendleton",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/miss-pendleton/",
+  "muId": 48712437197,
+  "mbId": 3738
+ },
+ {
+  "id": "km:https://atsu.moe/manga/oZLcO",
+  "title": "Raise wa Tanin ga Ii",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/oZLcO"
+ },
+ {
+  "id": "km:https://atsu.moe/manga/ejG-",
+  "title": "When My Enemies Began to Regret",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/ejG-",
+  "muId": 71805125153,
+  "mbId": 578519
+ },
+ {
+  "id": "km:https://atsu.moe/manga/8VXs",
+  "title": "I Returned Thinking It Was the Ending, But The Genre Had Changed",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/8VXs",
+  "muId": 49077723851,
+  "mbId": 579419
+ },
+ {
+  "id": "km:https://mangadex.org/title/b94788db-d6e4-46bb-9eac-df5bfa11c702",
+  "title": "Konaide Kounotori",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/b94788db-d6e4-46bb-9eac-df5bfa11c702",
+  "mdId": "b94788db-d6e4-46bb-9eac-df5bfa11c702",
+  "muId": 11870917298,
+  "mbId": 69371
+ },
+ {
+  "id": "km:https://mangadex.org/title/6edcd477-8e14-4917-99b2-b845bcd86354",
+  "title": "The Armored Prince's Awkward Love",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/6edcd477-8e14-4917-99b2-b845bcd86354",
+  "mdId": "6edcd477-8e14-4917-99b2-b845bcd86354",
+  "muId": 48750373438,
+  "mbId": 97937
+ },
+ {
+  "id": "km:https://atsu.moe/manga/h2IA",
+  "title": "Belle Puppée’s Engagement - The Doll Princess and the Smitten Prince",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/h2IA",
+  "muId": 38193044379,
+  "mbId": 314
+ },
+ {
+  "id": "km:https://atsu.moe/manga/6NNea",
+  "title": "Secret Lady",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/6NNea"
+ },
+ {
+  "id": "km:https://mangaplus.shueisha.co.jp/titles/100761",
+  "title": "Dream Partner",
+  "site": "Manga Plus",
+  "url": "https://mangaplus.shueisha.co.jp/titles/100761",
+  "muId": 43247294444,
+  "mbId": 589006
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/marrying-the-enemys-illegitimate-child/",
+  "title": "What if I Married My Enemy?",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/marrying-the-enemys-illegitimate-child/",
+  "muId": 35853056518,
+  "mbId": 90798
+ },
+ {
+  "id": "km:https://tapas.io/series/the-villainess-is-a-marionette/info",
+  "title": "The Villainess Is a Marionette",
+  "site": "Comix"
+ },
+ {
+  "id": "km:https://tapas.io/series/hate-mate/info",
+  "title": "How to Hate Mate",
+  "site": "Comix",
+  "muId": 33410854740,
+  "mbId": 32455
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/heaven-was-my-hell",
+  "title": "Heaven Was My Hell",
+  "site": "Comix",
+  "muId": 41771243162,
+  "mbId": 190138
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/i-was-supposed-to-be-a-stalker-lady-but-somehow-im-being-adored-instead/",
+  "title": "The Lady Is a Stalker",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/i-was-supposed-to-be-a-stalker-lady-but-somehow-im-being-adored-instead/",
+  "mbId": 397283
+ },
+ {
+  "id": "km:https://mangadex.org/title/6ba9bfa6-8b07-431f-bfcb-9c7367909396",
+  "title": "Oshi no Imouto ni Tensei Shite Shimatta no de, Saikyou no Akujo ni Natte Onii-sama wo Dokusen Suru Koto ni Itashimasu",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/6ba9bfa6-8b07-431f-bfcb-9c7367909396",
+  "mdId": "6ba9bfa6-8b07-431f-bfcb-9c7367909396",
+  "muId": 27398633023,
+  "mbId": 97939
+ },
+ {
+  "id": "km:https://tapas.io/series/the-majesty-makeover/info",
+  "title": "Our Majesty Has Changed",
+  "site": "Comix",
+  "muId": 66963331838,
+  "mbId": 80385
+ },
+ {
+  "id": "km:https://atsu.moe/manga/ts9k6",
+  "title": "I Stan the Prince",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/ts9k6"
+ },
+ {
+  "id": "km:https://atsu.moe/manga/gLQIp",
+  "title": "Uruwashi no Yoi no Tsuki",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/gLQIp",
+  "muId": 68233124088,
+  "mbId": 2245
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/after-the-possessor-left/",
+  "title": "After The Possessor Left",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/after-the-possessor-left/",
+  "muId": 67904591219,
+  "mbId": 87156
+ },
+ {
+  "id": "km:https://tapas.io/series/roxana/info",
+  "title": "Roxana",
+  "site": "Comix"
+ },
+ {
+  "id": "km:https://tapas.io/series/my-numbered-days-of-happiness/info",
+  "title": "I Was Just Having Fun With the Time Limit",
+  "site": "Comix",
+  "muId": 54277107913,
+  "mbId": 5711
+ },
+ {
+  "id": "km:https://atsu.moe/manga/ylKiw",
+  "title": "Otaku mo Koi mo Rensa suru",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/ylKiw",
+  "muId": 28123420092,
+  "mbId": 253
+ },
+ {
+  "id": "km:https://tapas.io/series/an-extra-stole-the-male-leads/info",
+  "title": "The Male Leads Were Stolen by an Extra",
+  "site": "Comix",
+  "muId": 47258041792,
+  "mbId": 2554
+ },
+ {
+  "id": "km:https://tapas.io/series/we-hate-the-male-lead/info",
+  "title": "The Male Lead? I Don't Want Him",
+  "site": "Comix",
+  "muId": 74619515439,
+  "mbId": 2877
+ },
+ {
+  "id": "km:https://atsu.moe/manga/4iS_",
+  "title": "The Law of a Jerk",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/4iS_",
+  "muId": 5043895719,
+  "mbId": 515
+ },
+ {
+  "id": "km:https://atsu.moe/manga/LUcby",
+  "title": "Lucia",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/LUcby",
+  "muId": 59196553971,
+  "mbId": 8390
+ },
+ {
+  "id": "km:https://atsu.moe/manga/kKdU",
+  "title": "Shisei",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/kKdU",
+  "muId": 56527728884,
+  "mbId": 5321
+ },
+ {
+  "id": "km:https://mangadex.org/title/bcdd4ddf-4d93-4a13-8c80-f6f8e0ea09ca",
+  "title": "Chicchai Toki Kara Suki Dakedo",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/bcdd4ddf-4d93-4a13-8c80-f6f8e0ea09ca",
+  "mdId": "bcdd4ddf-4d93-4a13-8c80-f6f8e0ea09ca"
+ },
+ {
+  "id": "km:https://mangadex.org/title/4c05ce80-01de-4b87-b0ac-d4e5a866def2",
+  "title": "Tokoton Kuzu Na Watarase Nanoni",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/4c05ce80-01de-4b87-b0ac-d4e5a866def2",
+  "mdId": "4c05ce80-01de-4b87-b0ac-d4e5a866def2",
+  "muId": 42717055400,
+  "mbId": 82259
+ },
+ {
+  "id": "km:https://mangadex.org/title/d942c3ae-221c-4e08-98d8-6c952ecec9a3",
+  "title": "Horeta Hareta Panda",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/d942c3ae-221c-4e08-98d8-6c952ecec9a3",
+  "mdId": "d942c3ae-221c-4e08-98d8-6c952ecec9a3",
+  "muId": 52283761716,
+  "mbId": 566440
+ },
+ {
+  "id": "km:https://atsu.moe/manga/o1jYC",
+  "title": "Tonari no Stella",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/o1jYC",
+  "muId": 36994548817,
+  "mbId": 2406
+ },
+ {
+  "id": "km:https://mangaplus.shueisha.co.jp/titles/100738",
+  "title": "Sanagi no Heart",
+  "site": "Manga Plus",
+  "url": "https://mangaplus.shueisha.co.jp/titles/100738",
+  "muId": 73765068541,
+  "mbId": 2405
+ },
+ {
+  "id": "km:https://mangadex.org/title/2c48d082-e5c2-48a4-a1ba-15d1602efdd7",
+  "title": "The Keepsake Of Youth",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/2c48d082-e5c2-48a4-a1ba-15d1602efdd7",
+  "mdId": "2c48d082-e5c2-48a4-a1ba-15d1602efdd7",
+  "muId": 76706321721,
+  "mbId": 201554
+ },
+ {
+  "id": "km:https://mangaplus.shueisha.co.jp/titles/100851",
+  "title": "Villain Belt",
+  "site": "Manga Plus",
+  "url": "https://mangaplus.shueisha.co.jp/titles/100851",
+  "muId": 68979378553,
+  "mbId": 608075
+ },
+ {
+  "id": "km:https://mangadex.org/title/854933f8-27de-4d65-afb6-3eed5dadeede",
+  "title": "High School Debut",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/854933f8-27de-4d65-afb6-3eed5dadeede",
+  "mdId": "854933f8-27de-4d65-afb6-3eed5dadeede",
+  "muId": 60441355228,
+  "mbId": 12672
+ },
+ {
+  "id": "km:https://mangadex.org/title/7444481d-d14c-4e9d-b554-63d4e37a7b28",
+  "title": "The Way Back To You",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/7444481d-d14c-4e9d-b554-63d4e37a7b28",
+  "mdId": "7444481d-d14c-4e9d-b554-63d4e37a7b28"
+ },
+ {
+  "id": "km:https://mangadex.org/title/dbccff58-45ac-443c-b021-19a9717b5da2",
+  "title": "Oshitai shite Orimasu.",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/dbccff58-45ac-443c-b021-19a9717b5da2",
+  "mdId": "dbccff58-45ac-443c-b021-19a9717b5da2",
+  "muId": 59469088023,
+  "mbId": 5167
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/carnephelias-curse-is-never-ending",
+  "title": "Carnephelia’s Curse is Never Ending",
+  "site": "Comix"
+ },
+ {
+  "id": "km:https://atsu.moe/manga/woOx",
+  "title": "Our Contract Marriage Ends Here",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/woOx",
+  "muId": 77499390774,
+  "mbId": 350297
+ },
+ {
+  "id": "km:https://tapas.io/series/my-neighbors-a-tiger/info",
+  "title": "My Neighbor's a Tiger",
+  "site": "Comix",
+  "muId": 19359714421,
+  "mbId": 339234
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/were-getting-a-divorce-the-perfect-divorce-plan-of-a-sacrificial-lady-and-a-ruthless-military-officer/",
+  "title": "We’re Getting a Divorce: The Perfect Divorce Plan of a Sacrificial Lady and a Ruthless Military Officer",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/were-getting-a-divorce-the-perfect-divorce-plan-of-a-sacrificial-lady-and-a-ruthless-military-officer/"
+ },
+ {
+  "id": "km:https://mangaplus.shueisha.co.jp/titles/100836",
+  "title": "The Tracks We Left",
+  "site": "Manga Plus",
+  "url": "https://mangaplus.shueisha.co.jp/titles/100836",
+  "muId": 4980041863,
+  "mbId": 602736
+ },
+ {
+  "id": "km:https://mangadex.org/title/5a2ee9f5-ba1f-47ab-822e-e281507e3a7a",
+  "title": "Koi Suru Lip Tint",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/5a2ee9f5-ba1f-47ab-822e-e281507e3a7a",
+  "mdId": "5a2ee9f5-ba1f-47ab-822e-e281507e3a7a",
+  "muId": 47442915855,
+  "mbId": 2630
+ },
+ {
+  "id": "km:https://www.webtoons.com/en/fantasy/the-spark-in-your-eyes/list?title_no=3210",
+  "title": "The Spark in Your Eyes",
+  "site": "Comix",
+  "muId": 39882263655,
+  "mbId": 147
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/after-i-died-my-little-groom-changed/",
+  "title": "After I Died, My Childhood Husband",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/after-i-died-my-little-groom-changed/",
+  "muId": 52122440641,
+  "mbId": 567488
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/how-i-remarried-that-monster-m",
+  "title": "How I Remarried That Monster",
+  "site": "Comix",
+  "muId": 78173691524,
+  "mbId": 370132
+ },
+ {
+  "id": "km:https://atsu.moe/manga/JZmEt",
+  "title": "SPY×FAMILY",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/JZmEt",
+  "muId": 67814124606,
+  "mbId": 1288
+ },
+ {
+  "id": "km:https://atsu.moe/manga/GEiR5",
+  "title": "Sensitive Boy",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/GEiR5",
+  "muId": 16767867793,
+  "mbId": 2177
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/no-love-zone",
+  "title": "No Love Zone",
+  "site": "Comix",
+  "muId": 35535925753,
+  "mbId": 35502
+ },
+ {
+  "id": "km:https://atsu.moe/manga/DT48",
+  "title": "Regas",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/DT48",
+  "muId": 28065812295,
+  "mbId": 79630
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/love-kitsch-crunch",
+  "title": "Love Kitsch Crunch",
+  "site": "Comix",
+  "muId": 38513335150,
+  "mbId": 91616
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/the-counts-secret-maid/",
+  "title": "The Count's Secret Maid",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/the-counts-secret-maid/",
+  "muId": 76307312357,
+  "mbId": 32
+ },
+ {
+  "id": "km:https://www.lezhinus.com/en/comic/error_detected",
+  "title": "Error Detected",
+  "site": "Comix",
+  "muId": 63842913382,
+  "mbId": 89117
+ },
+ {
+  "id": "km:https://tapas.io/series/my-failing-divorce/info",
+  "title": "I Failed to Divorce My Husband",
+  "site": "Comix",
+  "muId": 36166641859,
+  "mbId": 4898
+ },
+ {
+  "id": "km:https://www.omoi.com/series/the-dragon-princes-ill-mated-betrothal",
+  "title": "The Dragon Prince’s Ill-Mated Betrothal",
+  "site": "Omoi",
+  "url": "https://www.omoi.com/series/the-dragon-princes-ill-mated-betrothal",
+  "muId": 41540870287,
+  "mbId": 81062
+ },
+ {
+  "id": "km:https://atsu.moe/manga/1lK29",
+  "title": "Look Back",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/1lK29",
+  "muId": 62512335978,
+  "mbId": 9465
+ },
+ {
+  "id": "km:https://atsu.moe/manga/tKEUr",
+  "title": "Like Wind on a Dry Branch",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/tKEUr",
+  "muId": 65705770052,
+  "mbId": 43430
+ },
+ {
+  "id": "km:https://mangadex.org/title/fd17c8e2-ef55-4931-9ba7-94d6e834c050",
+  "title": "Fudanshi Tenshi",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/fd17c8e2-ef55-4931-9ba7-94d6e834c050",
+  "mdId": "fd17c8e2-ef55-4931-9ba7-94d6e834c050",
+  "muId": 59912506816,
+  "mbId": 361925
+ },
+ {
+  "id": "km:https://mangadex.org/title/28bb1b42-2b52-4d7c-bd15-6ed2c2eb7b50",
+  "title": "Raou-kun wa Watashi ni Kamau",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/28bb1b42-2b52-4d7c-bd15-6ed2c2eb7b50",
+  "mdId": "28bb1b42-2b52-4d7c-bd15-6ed2c2eb7b50",
+  "muId": 21234417656,
+  "mbId": 56523
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/villainess-lives-again",
+  "title": "The Villainess Lives Again",
+  "site": "Comix",
+  "muId": 39624499527,
+  "mbId": 644
+ },
+ {
+  "id": "km:https://mangadex.org/title/eb211cad-7fdf-4215-8ea1-5c37a188ce35",
+  "title": "Childhood Friend Complex",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/eb211cad-7fdf-4215-8ea1-5c37a188ce35",
+  "mdId": "eb211cad-7fdf-4215-8ea1-5c37a188ce35",
+  "muId": 10963267926,
+  "mbId": 4106
+ },
+ {
+  "id": "km:https://www.webtoons.com/en/romance/in-between/list?title_no=6753",
+  "title": "In Between",
+  "site": "Comix",
+  "muId": 55952595911,
+  "mbId": 78195
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/anything-but-marriage-mr-villain",
+  "title": "Mastermind, I'll Do Anything For You But Marriage!",
+  "site": "Comix",
+  "muId": 37370610655,
+  "mbId": 87709
+ },
+ {
+  "id": "km:https://mangadex.org/title/67ea1473-50b8-4d51-97c0-41a1165c86da",
+  "title": "How I, the Royal Spy, Won Over Five Princes",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/67ea1473-50b8-4d51-97c0-41a1165c86da",
+  "mdId": "67ea1473-50b8-4d51-97c0-41a1165c86da",
+  "muId": 46201894964,
+  "mbId": 330828
+ },
+ {
+  "id": "km:https://mangadex.org/title/94d2ed3d-839f-4b0b-80a8-a9428241e5e4",
+  "title": "The Emperor Reverses Time",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/94d2ed3d-839f-4b0b-80a8-a9428241e5e4",
+  "mdId": "94d2ed3d-839f-4b0b-80a8-a9428241e5e4",
+  "muId": 22231042361,
+  "mbId": 47005
+ },
+ {
+  "id": "km:https://www.omoi.com/series/we-apply-love-to-our-wounds",
+  "title": "We Apply Love to Our Wounds",
+  "site": "Omoi",
+  "url": "https://www.omoi.com/series/we-apply-love-to-our-wounds",
+  "muId": 29273274006,
+  "mbId": 326636
+ },
+ {
+  "id": "km:https://atsu.moe/manga/kLMq",
+  "title": "Love is an Illusion! - Superstar",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/kLMq"
+ },
+ {
+  "id": "km:https://tapas.io/series/full-moon-alchemist/info",
+  "title": "Full Moon Alchemist",
+  "site": "Comix",
+  "muId": 28930156136,
+  "mbId": 89545
+ },
+ {
+  "id": "km:https://atsu.moe/manga/bw6h",
+  "title": "Marriage, Like the Moon, Waxes and Wanes",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/bw6h",
+  "muId": 39510130569,
+  "mbId": 600514
+ },
+ {
+  "id": "km:https://mangadex.org/title/3547117f-4333-4c11-875a-cdf6b7e527c7",
+  "title": "Oshikoi Capriccio",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/3547117f-4333-4c11-875a-cdf6b7e527c7",
+  "mdId": "3547117f-4333-4c11-875a-cdf6b7e527c7",
+  "muId": 36936517362,
+  "mbId": 188361
+ },
+ {
+  "id": "km:https://mangadex.org/title/79a1b98d-6bdb-41f5-b2a1-d266f193b6d9",
+  "title": "The Lewd Demon",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/79a1b98d-6bdb-41f5-b2a1-d266f193b6d9",
+  "mdId": "79a1b98d-6bdb-41f5-b2a1-d266f193b6d9"
+ },
+ {
+  "id": "km:https://tapas.io/series/a-wicked-tale-of-cinderellas-stepmom/info",
+  "title": "A Wicked Tale of Cinderella's Stepmom",
+  "site": "Comix",
+  "muId": 21005410146,
+  "mbId": 2497
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/concubine-contract",
+  "title": "Contract Concubine",
+  "site": "Comix",
+  "muId": 5846977206,
+  "mbId": 35767
+ },
+ {
+  "id": "km:https://tapas.io/series/the-hand-that-once-fed/info",
+  "title": "Bitten by the Dog I Abandoned",
+  "site": "Comix",
+  "muId": 31969831037,
+  "mbId": 7949
+ },
+ {
+  "id": "km:https://atsu.moe/manga/uMWAV",
+  "title": "I'm Being Raised by Villains",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/uMWAV",
+  "muId": 13090530175,
+  "mbId": 436
+ },
+ {
+  "id": "km:https://atsu.moe/manga/AH2Iz",
+  "title": "My Naughty Deity",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/AH2Iz"
+ },
+ {
+  "id": "km:https://atsu.moe/manga/rb1gN",
+  "title": "A Beast Tamed by the Villainess",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/rb1gN",
+  "muId": 56668606386,
+  "mbId": 7569
+ },
+ {
+  "id": "km:https://www.webtoons.com/en/romance/sheathe-your-sword-in-the-bedroom/list?title_no=9876",
+  "title": "Sheathe Your Sword in the Bedroom",
+  "site": "Comix",
+  "muId": 76338135176,
+  "mbId": 190224
+ },
+ {
+  "id": "km:https://tapas.io/series/i-wish-i-could-have-two-beds/info",
+  "title": "My Wish Is Two Separate Beds",
+  "site": "Comix",
+  "muId": 16163569150,
+  "mbId": 4438
+ },
+ {
+  "id": "km:https://mangadex.org/title/e09aa090-5cba-49a2-8082-62db67fd654d",
+  "title": "Akujo ga Kishi no Kyouai Kara Nogareru Houhou",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/e09aa090-5cba-49a2-8082-62db67fd654d",
+  "mdId": "e09aa090-5cba-49a2-8082-62db67fd654d"
+ },
+ {
+  "id": "km:https://atsu.moe/manga/bZlGj",
+  "title": "Don't Call Javotte an Evil Stepsister",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/bZlGj",
+  "muId": 9997662358,
+  "mbId": 48167
+ },
+ {
+  "id": "km:https://atsu.moe/manga/YU5cS",
+  "title": "Please Save My Husband",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/YU5cS",
+  "muId": 74104619702,
+  "mbId": 43970
+ },
+ {
+  "id": "km:https://atsu.moe/manga/f3Vz",
+  "title": "Twisted Devotion",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/f3Vz",
+  "muId": 36834390570,
+  "mbId": 565427
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/our-guilds-idol/",
+  "title": "Our Guild's Idol",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/our-guilds-idol/",
+  "muId": 74676957579,
+  "mbId": 2091
+ },
+ {
+  "id": "km:https://atsu.moe/manga/SUvI",
+  "title": "Kasenjiki RomiJuri Kousou Kyoku",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/SUvI",
+  "muId": 17600384191,
+  "mbId": 43923
+ },
+ {
+  "id": "km:https://atsu.moe/manga/SolY",
+  "title": "Hotel Phryne",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/SolY",
+  "muId": 65418539730,
+  "mbId": 34769
+ },
+ {
+  "id": "km:https://tapas.io/series/house-garnets-archvillain/info",
+  "title": "Devious Daughter of the Duchy",
+  "site": "Comix",
+  "muId": 28566925992,
+  "mbId": 57011
+ },
+ {
+  "id": "km:https://mangadex.org/title/91c60fc0-45e6-491a-9770-99b90269a228",
+  "title": "‏Your Grace, Please Leave Me Alone",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/91c60fc0-45e6-491a-9770-99b90269a228",
+  "mdId": "91c60fc0-45e6-491a-9770-99b90269a228",
+  "muId": 9655760515,
+  "mbId": 4910
+ },
+ {
+  "id": "km:https://www.omoi.com/series/weve-got-two-divorces-and-no-labels-between-us",
+  "title": "We've Got Two Divorces and No Labels Between Us",
+  "site": "Omoi",
+  "url": "https://www.omoi.com/series/weve-got-two-divorces-and-no-labels-between-us"
+ },
+ {
+  "id": "km:https://atsu.moe/manga/G7SPe",
+  "title": "Shi ni Modori no Mahou Gakkou Seikatsu wo, Moto Koibito to Prologue Kara (※Tadashi, Koukando wa Zero)",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/G7SPe",
+  "muId": 33984974978,
+  "mbId": 4437
+ },
+ {
+  "id": "km:https://atsu.moe/manga/gPyPH",
+  "title": "Tonari no Atashi",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/gPyPH"
+ },
+ {
+  "id": "km:https://atsu.moe/manga/QlLG",
+  "title": "My Meddler in Love",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/QlLG",
+  "muId": 69889910831,
+  "mbId": 566308
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/this-marriage-will-surely-succeed/",
+  "title": "This Marriage Will Surely Succeed",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/this-marriage-will-surely-succeed/",
+  "muId": 28356094192,
+  "mbId": 3824
+ },
+ {
+  "id": "km:https://atsu.moe/manga/GJtfX",
+  "title": "Dousei Yankee Akamatsu Seven",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/GJtfX",
+  "muId": 27856980397,
+  "mbId": 35945
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/to-be-loved/",
+  "title": "To Be Loved",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/to-be-loved/",
+  "muId": 64356510736,
+  "mbId": 602362
+ },
+ {
+  "id": "km:https://mangadex.org/title/8e8b5e4c-6221-4fb5-a70d-1e21da51034a",
+  "title": "Kimi no Ashiato wa Barairo",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/8e8b5e4c-6221-4fb5-a70d-1e21da51034a",
+  "mdId": "8e8b5e4c-6221-4fb5-a70d-1e21da51034a",
+  "muId": 53804587027,
+  "mbId": 48325
+ },
+ {
+  "id": "km:https://mangadex.org/title/c0b97ee6-36d0-4217-98b7-f890fc42f962",
+  "title": "Sumi-iri Osananajimi no Sokubaku ga Tsurai",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/c0b97ee6-36d0-4217-98b7-f890fc42f962",
+  "mdId": "c0b97ee6-36d0-4217-98b7-f890fc42f962"
+ },
+ {
+  "id": "km:https://mangadex.org/title/7215b1e8-bac1-49a2-83d9-ed62335dd849",
+  "title": "Kekkon shiyou. Rikon zentei de.",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/7215b1e8-bac1-49a2-83d9-ed62335dd849",
+  "mdId": "7215b1e8-bac1-49a2-83d9-ed62335dd849",
+  "muId": 39493705391,
+  "mbId": 3278
+ },
+ {
+  "id": "km:https://mangadex.org/title/472fc06f-8312-4e15-b4eb-2333c95f41b4",
+  "title": "The Hidden Muse",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/472fc06f-8312-4e15-b4eb-2333c95f41b4",
+  "mdId": "472fc06f-8312-4e15-b4eb-2333c95f41b4",
+  "muId": 23258481913,
+  "mbId": 116755
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/ill-be-the-matriarch-in-this-life/",
+  "title": "I Shall Master This Family",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/ill-be-the-matriarch-in-this-life/",
+  "muId": 59678448845,
+  "mbId": 1058
+ },
+ {
+  "id": "km:https://atsu.moe/manga/lj70U",
+  "title": "Encounter Between Polar Opposites with Their Dogs",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/lj70U",
+  "muId": 64966766430,
+  "mbId": 62
+ },
+ {
+  "id": "km:https://atsu.moe/manga/mEkG",
+  "title": "My Master Doesn't Bite People!",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/mEkG",
+  "muId": 57078825809,
+  "mbId": 350948
+ },
+ {
+  "id": "km:https://mangadex.org/title/2fdf9c63-9ccd-4098-840c-853307075f5f",
+  "title": "Canvas o Kimi de Umeru made",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/2fdf9c63-9ccd-4098-840c-853307075f5f",
+  "mdId": "2fdf9c63-9ccd-4098-840c-853307075f5f",
+  "muId": 28072971687,
+  "mbId": 128191
+ },
+ {
+  "id": "km:https://mangadex.org/title/972e9773-133c-46ba-a40b-5bba7fbd1a7a",
+  "title": "Ura mo Omote mo Kimi ga Suki",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/972e9773-133c-46ba-a40b-5bba7fbd1a7a",
+  "mdId": "972e9773-133c-46ba-a40b-5bba7fbd1a7a",
+  "muId": 3430872587,
+  "mbId": 66958
+ },
+ {
+  "id": "km:https://mangadex.org/title/1ae96a86-b943-4c1f-8e06-e46981f6d4d3",
+  "title": "Aoi-kun no Waidan ga Tamaranai!!",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/1ae96a86-b943-4c1f-8e06-e46981f6d4d3",
+  "mdId": "1ae96a86-b943-4c1f-8e06-e46981f6d4d3",
+  "muId": 75951366049,
+  "mbId": 80492
+ },
+ {
+  "id": "km:https://mangadex.org/title/0fa5d81b-b7a8-42ac-8e5c-d9a862365b18",
+  "title": "Minikui Yuukaku no Ko",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/0fa5d81b-b7a8-42ac-8e5c-d9a862365b18",
+  "mdId": "0fa5d81b-b7a8-42ac-8e5c-d9a862365b18",
+  "muId": 9927577480,
+  "mbId": 1262
+ },
+ {
+  "id": "km:https://mangadex.org/title/fff9da56-267d-4d96-9190-99968a21caca",
+  "title": "I'm Going to Kill the Male Lead",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/fff9da56-267d-4d96-9190-99968a21caca",
+  "mdId": "fff9da56-267d-4d96-9190-99968a21caca",
+  "muId": 44774508339,
+  "mbId": 336
+ },
+ {
+  "id": "km:https://atsu.moe/manga/oRsL",
+  "title": "Concubine Walkthrough",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/oRsL",
+  "muId": 66169492723,
+  "mbId": 44726
+ },
+ {
+  "id": "km:https://atsu.moe/manga/QWr6",
+  "title": "Plus-sized Love",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/QWr6",
+  "muId": 28799265783,
+  "mbId": 289068
+ },
+ {
+  "id": "km:https://mangadex.org/title/ac47d75c-d4e5-4000-af55-47dfde215da0",
+  "title": "Liar",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/ac47d75c-d4e5-4000-af55-47dfde215da0",
+  "mdId": "ac47d75c-d4e5-4000-af55-47dfde215da0",
+  "muId": 57759734058,
+  "mbId": 27465
+ },
+ {
+  "id": "km:https://comikey.com/comics/assassin-cinderella-manga/656/",
+  "title": "Assassin × Cinderella",
+  "site": "Comikey",
+  "url": "https://comikey.com/comics/assassin-cinderella-manga/656/",
+  "muId": 28663620154,
+  "mbId": 55699
+ },
+ {
+  "id": "km:https://mangadex.org/title/0f708374-cec1-4df8-8474-50eb146f8d2a",
+  "title": "Ojou-sama to Inu Keiyakukon no Hajimekata",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/0f708374-cec1-4df8-8474-50eb146f8d2a",
+  "mdId": "0f708374-cec1-4df8-8474-50eb146f8d2a",
+  "muId": 41195395365,
+  "mbId": 366638
+ },
+ {
+  "id": "km:https://atsu.moe/manga/YyAB",
+  "title": "Trash Belongs in the Trash Can!",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/YyAB",
+  "muId": 41548723348,
+  "mbId": 9047
+ },
+ {
+  "id": "km:https://atsu.moe/manga/gaRwp",
+  "title": "Revenge Wedding",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/gaRwp",
+  "muId": 66184561913,
+  "mbId": 38523
+ },
+ {
+  "id": "km:https://mangadex.org/title/49ba1a0e-de08-4369-a273-cc095f0b6ec1",
+  "title": "Ateuma Flag",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/49ba1a0e-de08-4369-a273-cc095f0b6ec1",
+  "mdId": "49ba1a0e-de08-4369-a273-cc095f0b6ec1",
+  "muId": 26912544514,
+  "mbId": 599126
+ },
+ {
+  "id": "km:https://mangadex.org/title/cd9bec73-d406-4ec3-b131-baaf7f8720f1",
+  "title": "Shangri La no Tori",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/cd9bec73-d406-4ec3-b131-baaf7f8720f1",
+  "mdId": "cd9bec73-d406-4ec3-b131-baaf7f8720f1",
+  "muId": 45532077578,
+  "mbId": 31762
+ },
+ {
+  "id": "km:https://kmanga.kodansha.com/title/10444",
+  "title": "Kawaii nante Kiitenai!!",
+  "site": "K Manga",
+  "url": "https://kmanga.kodansha.com/title/10444",
+  "muId": 12044246211,
+  "mbId": 4123
+ },
+ {
+  "id": "km:https://mangadex.org/title/5e0da0b9-f2c8-4b3d-bdb9-ca0ef78741ec",
+  "title": "I Reincarnated as a Hated Villain Noble, So I Decided to Crush My Doom Flags and Become the Strongest",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/5e0da0b9-f2c8-4b3d-bdb9-ca0ef78741ec",
+  "mdId": "5e0da0b9-f2c8-4b3d-bdb9-ca0ef78741ec",
+  "muId": 26376345721,
+  "mbId": 571110
+ },
+ {
+  "id": "km:https://atsu.moe/manga/nGern",
+  "title": "I Raised a Black Dragon",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/nGern",
+  "muId": 73719865715,
+  "mbId": 47186
+ },
+ {
+  "id": "km:https://atsu.moe/manga/jnlfn",
+  "title": "To Die or To Fall In Love",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/jnlfn",
+  "muId": 60180412681,
+  "mbId": 76975
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/under-the-oak-tree/",
+  "title": "Under the Oak Tree",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/under-the-oak-tree/",
+  "muId": 22856385000,
+  "mbId": 1784
+ },
+ {
+  "id": "km:https://www.omoi.com/series/my-fiance-seems-to-be-cheating-on-me-is-it-okay-that-i-want-to-be-a-trendy-villainess",
+  "title": "Kon'yakusha ga Uwaki Shiteiru you na ndesukedo Watashi wa Hayari no Akuyaku Reijou tte koto de Attemasu ka?",
+  "site": "Omoi",
+  "url": "https://www.omoi.com/series/my-fiance-seems-to-be-cheating-on-me-is-it-okay-that-i-want-to-be-a-trendy-villainess",
+  "muId": 40549330098,
+  "mbId": 60869
+ },
+ {
+  "id": "km:https://atsu.moe/manga/73Hl",
+  "title": "Empress Hunt",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/73Hl",
+  "muId": 76243662054,
+  "mbId": 56113
+ },
+ {
+  "id": "km:https://mangadex.org/title/30467594-1c02-476c-a5e1-85bbc0c243a7",
+  "title": "Koi Inu",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/30467594-1c02-476c-a5e1-85bbc0c243a7",
+  "mdId": "30467594-1c02-476c-a5e1-85bbc0c243a7",
+  "muId": 52510130352,
+  "mbId": 21629
+ },
+ {
+  "id": "km:https://mangadex.org/title/61b4a5a9-1f3a-4aba-b89d-f6c0d943b4ee",
+  "title": "A Pervert in Love Is a Demon",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/61b4a5a9-1f3a-4aba-b89d-f6c0d943b4ee",
+  "mdId": "61b4a5a9-1f3a-4aba-b89d-f6c0d943b4ee",
+  "muId": 19462399659,
+  "mbId": 37598
+ },
+ {
+  "id": "km:https://mangadex.org/title/0d4b349e-b7a2-4d63-9ce0-f864e790c4a2",
+  "title": "Veil",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/0d4b349e-b7a2-4d63-9ce0-f864e790c4a2",
+  "mdId": "0d4b349e-b7a2-4d63-9ce0-f864e790c4a2",
+  "muId": 46141317364,
+  "mbId": 1259
+ },
+ {
+  "id": "km:https://mangadex.org/title/75732fed-087c-4fa0-bae8-7eec7286ba08",
+  "title": "Studio Cabana",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/75732fed-087c-4fa0-bae8-7eec7286ba08",
+  "mdId": "75732fed-087c-4fa0-bae8-7eec7286ba08",
+  "muId": 44750840088,
+  "mbId": 2709
+ },
+ {
+  "id": "km:https://tapas.io/series/i-didnt-mean-to-seduce-the-male-lead/info",
+  "title": "I Didn't Mean to Seduce the Male Lead",
+  "site": "Comix",
+  "muId": 1262995275,
+  "mbId": 48388
+ },
+ {
+  "id": "km:https://mangadex.org/title/d277f46a-6ce9-4a6e-aafc-7dd3a3496534",
+  "title": "Why Don't I Have Anyone By My Side?",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/d277f46a-6ce9-4a6e-aafc-7dd3a3496534",
+  "mdId": "d277f46a-6ce9-4a6e-aafc-7dd3a3496534",
+  "muId": 45949932501,
+  "mbId": 55211
+ },
+ {
+  "id": "km:https://mangadex.org/title/55fc4546-ef4c-4997-ac2b-bc4ff3f56ca4",
+  "title": "Nabakari Bitch to Incubus",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/55fc4546-ef4c-4997-ac2b-bc4ff3f56ca4",
+  "mdId": "55fc4546-ef4c-4997-ac2b-bc4ff3f56ca4",
+  "muId": 3416993286,
+  "mbId": 5559
+ },
+ {
+  "id": "km:https://www.omoi.com/series/shoot-juliet-down",
+  "title": "Shoot Juliet",
+  "site": "Omoi",
+  "url": "https://www.omoi.com/series/shoot-juliet-down",
+  "muId": 4520983491,
+  "mbId": 50331
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/becoming-the-villains-family/",
+  "title": "The Siren",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/becoming-the-villains-family/",
+  "muId": 9657457707,
+  "mbId": 2968
+ },
+ {
+  "id": "km:https://atsu.moe/manga/XhWV",
+  "title": "Jiyujiyo",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/XhWV",
+  "muId": 60750876012,
+  "mbId": 200045
+ },
+ {
+  "id": "km:https://mangadex.org/title/22dc7d01-3019-474c-b944-2b77229bcac2",
+  "title": "Shibatte Mitsumete",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/22dc7d01-3019-474c-b944-2b77229bcac2",
+  "mdId": "22dc7d01-3019-474c-b944-2b77229bcac2",
+  "muId": 2862787990,
+  "mbId": 4509
+ },
+ {
+  "id": "km:https://atsu.moe/manga/qa8v",
+  "title": "The Broken Ring: This Marriage Will Fail Anyway",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/qa8v",
+  "muId": 12341710441,
+  "mbId": 54616
+ },
+ {
+  "id": "km:https://atsu.moe/manga/MmRZf",
+  "title": "On Your Knees, Your Grace!",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/MmRZf",
+  "muId": 9219161084,
+  "mbId": 91268
+ },
+ {
+  "id": "km:https://atsu.moe/manga/DcH4E",
+  "title": "A Royal Princess with Black Hair",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/DcH4E",
+  "muId": 24011193297,
+  "mbId": 36966
+ },
+ {
+  "id": "km:https://atsu.moe/manga/_b65",
+  "title": "Imperfect Cinderella Story",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/_b65",
+  "muId": 134719266,
+  "mbId": 8154
+ },
+ {
+  "id": "km:https://atsu.moe/manga/IedF",
+  "title": "Marriage Subscription Lottery",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/IedF",
+  "muId": 58111892327,
+  "mbId": 594949
+ },
+ {
+  "id": "km:https://atsu.moe/manga/X4eg",
+  "title": "I Became the Female Lead's Sister-in-Law in a Childcare",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/X4eg",
+  "muId": 58292481614,
+  "mbId": 357719
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/olgami/",
+  "title": "Trapped",
+  "site": "Violet Scans",
+  "altTitle": "Olgami",
+  "url": "https://violetmanga.com/comics/olgami/",
+  "muId": 53331115985,
+  "mbId": 47203
+ },
+ {
+  "id": "km:https://mangadex.org/title/d13b6b29-146d-47a2-b09c-9a852fd068b5",
+  "title": "Kisarazu-kun no xx ga Mitai",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/d13b6b29-146d-47a2-b09c-9a852fd068b5",
+  "mdId": "d13b6b29-146d-47a2-b09c-9a852fd068b5",
+  "muId": 52767901029,
+  "mbId": 54753
+ },
+ {
+  "id": "km:https://atsu.moe/manga/3LGvq",
+  "title": "Otome Kaijuu Caramelize",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/3LGvq",
+  "muId": 74840067456,
+  "mbId": 2959
+ },
+ {
+  "id": "km:https://atsu.moe/manga/bJTc",
+  "title": "Sachi and Yuuka",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/bJTc",
+  "muId": 38653997822,
+  "mbId": 8163
+ },
+ {
+  "id": "km:https://mangadex.org/title/3c488225-ad7f-48ee-9bfd-81bcd11113e1",
+  "title": "I've Become a True Villainess",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/3c488225-ad7f-48ee-9bfd-81bcd11113e1",
+  "mdId": "3c488225-ad7f-48ee-9bfd-81bcd11113e1",
+  "muId": 22924964336,
+  "mbId": 3065
+ },
+ {
+  "id": "km:https://mangadex.org/title/c91f15c5-1beb-458b-b6f6-1b395b25a326",
+  "title": "Dice",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/c91f15c5-1beb-458b-b6f6-1b395b25a326",
+  "mdId": "c91f15c5-1beb-458b-b6f6-1b395b25a326",
+  "muId": 60085561294,
+  "mbId": 1
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/101st-confession/",
+  "title": "The 101st Confession",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/101st-confession/",
+  "muId": 65810060505,
+  "mbId": 366202
+ },
+ {
+  "id": "km:https://atsu.moe/manga/pJrt",
+  "title": "Koori no Jouheki",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/pJrt",
+  "muId": 12335954301,
+  "mbId": 461
+ },
+ {
+  "id": "km:https://atsu.moe/manga/U0sz",
+  "title": "Your Ryan",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/U0sz",
+  "muId": 30578409448,
+  "mbId": 366690
+ },
+ {
+  "id": "km:https://atsu.moe/manga/wTze",
+  "title": "In Bed With the Male Lead",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/wTze",
+  "muId": 29946236605,
+  "mbId": 596826
+ },
+ {
+  "id": "km:https://atsu.moe/manga/RJw3",
+  "title": "Secondhand Sisters",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/RJw3",
+  "muId": 50014718641,
+  "mbId": 59687
+ },
+ {
+  "id": "km:https://atsu.moe/manga/nxwM",
+  "title": "My Boyfriend’s Wedding",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/nxwM",
+  "muId": 54548924542,
+  "mbId": 605347
+ },
+ {
+  "id": "km:https://mangadex.org/title/6f1f3a84-f2e3-4512-93bf-009fd12cfce6",
+  "title": "Political Marriage With a Friendly Enemy",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/6f1f3a84-f2e3-4512-93bf-009fd12cfce6",
+  "mdId": "6f1f3a84-f2e3-4512-93bf-009fd12cfce6",
+  "muId": 59804884903,
+  "mbId": 5778
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/for-the-queendom",
+  "title": "For the Queendom",
+  "site": "Comix",
+  "muId": 56001821732,
+  "mbId": 66648
+ },
+ {
+  "id": "km:https://mangaplus.shueisha.co.jp/titles/100179",
+  "title": "Kuchi ga Saketemo Kimi Ni Wa",
+  "site": "Manga Plus",
+  "url": "https://mangaplus.shueisha.co.jp/titles/100179"
+ },
+ {
+  "id": "km:https://atsu.moe/manga/xOSI",
+  "title": "Oshiete Shitsuji-Kun",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/xOSI",
+  "muId": 52738325638,
+  "mbId": 189036
+ },
+ {
+  "id": "km:https://www.webtoons.com/en/romance/marriage-under-wraps/list?title_no=10338",
+  "title": "Marriage Under Wraps",
+  "site": "Comix",
+  "muId": 40873545863,
+  "mbId": 584605
+ },
+ {
+  "id": "km:https://mangadex.org/title/583f60eb-afe3-4252-9a60-09196bfd823d",
+  "title": "Ripe for the Picking",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/583f60eb-afe3-4252-9a60-09196bfd823d",
+  "mdId": "583f60eb-afe3-4252-9a60-09196bfd823d",
+  "muId": 58218843825,
+  "mbId": 68081
+ },
+ {
+  "id": "km:https://mangadex.org/title/fcf89732-e954-4483-99fe-b362f3280372",
+  "title": "Tarou no Manimani",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/fcf89732-e954-4483-99fe-b362f3280372",
+  "mdId": "fcf89732-e954-4483-99fe-b362f3280372",
+  "muId": 68269164549,
+  "mbId": 465102
+ },
+ {
+  "id": "km:https://atsu.moe/manga/apPqj",
+  "title": "Takane to Hana",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/apPqj",
+  "muId": 62589137654,
+  "mbId": 7231
+ },
+ {
+  "id": "km:https://atsu.moe/manga/wjEEW",
+  "title": "The Problematic Prince",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/wjEEW",
+  "muId": 40022725046,
+  "mbId": 56182
+ },
+ {
+  "id": "km:https://atsu.moe/manga/s2fXU",
+  "title": "A Demon's Wish",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/s2fXU",
+  "muId": 71980521551,
+  "mbId": 814
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/i-only-need-the-dukes-child/",
+  "title": "I Only Need the Duke's Child",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/i-only-need-the-dukes-child/",
+  "muId": 36791401657,
+  "mbId": 581542
+ },
+ {
+  "id": "km:https://mangadex.org/title/dc30bdcc-422c-4dd0-934e-7166d0c489b1",
+  "title": "Seiken-chan wa Kojirasete Iru",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/dc30bdcc-422c-4dd0-934e-7166d0c489b1",
+  "mdId": "dc30bdcc-422c-4dd0-934e-7166d0c489b1",
+  "muId": 15874916218,
+  "mbId": 590346
+ },
+ {
   "id": "al190148",
   "title": "PASSION : RAGA",
   "site": "",
   "altTitle": "Passion: Raga",
   "muId": 58181907321,
   "mbId": 187263
+ },
+ {
+  "id": "km:https://mangadex.org/title/88054906-9046-4d1f-a658-56172dd1a704",
+  "title": "College Student Empress",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/88054906-9046-4d1f-a658-56172dd1a704",
+  "mdId": "88054906-9046-4d1f-a658-56172dd1a704"
+ },
+ {
+  "id": "km:https://mangadex.org/title/eacbb6f6-6eb0-46b3-bdb8-d4029aa9cbff",
+  "title": "I Don’t Want to Be Loved",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/eacbb6f6-6eb0-46b3-bdb8-d4029aa9cbff",
+  "mdId": "eacbb6f6-6eb0-46b3-bdb8-d4029aa9cbff",
+  "muId": 64873347159,
+  "mbId": 83785
+ },
+ {
+  "id": "km:https://mangadex.org/title/dca7dfa7-12f9-4c2e-a2d0-73624cddea2c",
+  "title": "Joso Danshi to Danso Joshi wa Oniai Kappuru",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/dca7dfa7-12f9-4c2e-a2d0-73624cddea2c",
+  "mdId": "dca7dfa7-12f9-4c2e-a2d0-73624cddea2c"
+ },
+ {
+  "id": "km:https://atsu.moe/manga/22Yb",
+  "title": "Your Eternal Lies",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/22Yb",
+  "muId": 38098226732,
+  "mbId": 4204
+ },
+ {
+  "id": "km:https://en-thunderscans.com/comics/the-forgotten-field/",
+  "title": "The Forgotten Field",
+  "site": "Thunder Scans",
+  "url": "https://en-thunderscans.com/comics/the-forgotten-field/",
+  "muId": 40767329551,
+  "mbId": 586650
+ },
+ {
+  "id": "km:https://atsu.moe/manga/QQVm",
+  "title": "I Became the Youngest Sister-in-law of the Ruined Reverse Harem’s Male Leads",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/QQVm",
+  "muId": 66797360023,
+  "mbId": 1055
+ },
+ {
+  "id": "km:https://mangaplus.shueisha.co.jp/titles/100876",
+  "title": "Very Very Bibiri Bad Party Way Night",
+  "site": "Manga Plus",
+  "url": "https://mangaplus.shueisha.co.jp/titles/100876",
+  "muId": 36309631096,
+  "mbId": 612829
+ },
+ {
+  "id": "km:https://tapas.io/series/writing-my-male-leads-happily-ever-after/info",
+  "title": "Writing My Male Lead's Happily Ever After",
+  "site": "Comix",
+  "muId": 36110977489,
+  "mbId": 48017
+ },
+ {
+  "id": "km:https://www.omoi.com/series/one-night-i-threatened-my-stalker-and-made-him-my-boyfriend",
+  "title": "One Night I Threatened My Stalker and Made Him My Boyfriend",
+  "site": "Omoi",
+  "url": "https://www.omoi.com/series/one-night-i-threatened-my-stalker-and-made-him-my-boyfriend",
+  "muId": 21804482731,
+  "mbId": 319442
+ },
+ {
+  "id": "km:https://atsu.moe/manga/uDWpn",
+  "title": "When the Count's Illegitimate Daughter Gets Married",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/uDWpn",
+  "muId": 69972789004,
+  "mbId": 51769
+ },
+ {
+  "id": "km:https://atsu.moe/manga/2492E",
+  "title": "Isso Anata ga Todome wo Sashite",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/2492E",
+  "muId": 45982993848,
+  "mbId": 7807
+ },
+ {
+  "id": "km:https://violetmanga.com/comics/im-a-phantom-thief-but-i-faked-a-marriage-with-an-investigator/",
+  "title": "I’m a Phantom Thief But I Faked a Marriage With an Investigator",
+  "site": "Violet Scans",
+  "url": "https://violetmanga.com/comics/im-a-phantom-thief-but-i-faked-a-marriage-with-an-investigator/",
+  "mbId": 506777
+ },
+ {
+  "id": "km:https://mangadex.org/title/b891b872-ee9c-4daf-a187-62fe7c777445",
+  "title": "Colette wa Shinu Koto ni Shita",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/b891b872-ee9c-4daf-a187-62fe7c777445",
+  "mdId": "b891b872-ee9c-4daf-a187-62fe7c777445",
+  "muId": 20912806184,
+  "mbId": 20730
+ },
+ {
+  "id": "km:https://mangadex.org/title/e9058357-b9e4-48df-b2b4-6343f049273c",
+  "title": "Dear Future You",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/e9058357-b9e4-48df-b2b4-6343f049273c",
+  "mdId": "e9058357-b9e4-48df-b2b4-6343f049273c"
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/how-a-mage-welcomes-death",
+  "title": "The Way the Mage Faces Death",
+  "site": "Comix",
+  "muId": 1141896734,
+  "mbId": 51587
+ },
+ {
+  "id": "km:https://atsu.moe/manga/yxNf",
+  "title": "Sweet Romance, Spicy Roommates",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/yxNf",
+  "muId": 52965186285,
+  "mbId": 565516
+ },
+ {
+  "id": "km:https://www.tappytoon.com/en/book/to-my-husbands-new-wife",
+  "title": "To My Husband's New Wife",
+  "site": "Comix",
+  "muId": 54172221389,
+  "mbId": 587983
+ },
+ {
+  "id": "km:https://atsu.moe/manga/igRe",
+  "title": "A Butterfly Through the Mist",
+  "site": "Atsumaru",
+  "url": "https://atsu.moe/manga/igRe",
+  "muId": 67922815850,
+  "mbId": 567955
+ },
+ {
+  "id": "km:https://mangadex.org/title/83fba711-34f6-4e17-80b9-9dfb911c3b3e",
+  "title": "Watashi to Otto to Otto no Kareshi",
+  "site": "MangaDex",
+  "url": "https://mangadex.org/title/83fba711-34f6-4e17-80b9-9dfb911c3b3e",
+  "mdId": "83fba711-34f6-4e17-80b9-9dfb911c3b3e"
+ },
+ {
+  "id": "km:https://mangaplus.shueisha.co.jp/titles/100874",
+  "title": "The Kill-the-Cheater Alliance",
+  "site": "Manga Plus",
+  "url": "https://mangaplus.shueisha.co.jp/titles/100874",
+  "muId": 73767894124,
+  "mbId": 612161
  }
 ]
