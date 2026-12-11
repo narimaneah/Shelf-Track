@@ -50,7 +50,16 @@ function keep(nums, v) {
 
 // Pull chapter numbers out of a page's HTML. Works for most reader themes:
 // data-num attributes, chapter links, "Chapter 123" labels, and data embedded as JSON.
-function fromHtml(html, { mangago = false } = {}) {
+function fromHtml(html, { mangago = false, url = "" } = {}) {
+  // Keep only the part of the page about this title when its chapter links can be told apart:
+  // their address contains this title's own address (e.g. /title/207r5-ouroboros/…).
+  let path = ""; try { path = new URL(url).pathname.replace(/\/+$/, ""); } catch {}
+  if (path && path.split("/").filter(Boolean).length >= 2) {
+    const own = [...html.matchAll(/href=["']([^"']+)["']/gi)].map(m => m[1]).filter(h => h.includes(path + "/"));
+    const ownNums = [];
+    for (const h of own) { const m = h.match(/(?:chapter|chapitre|ch|episode|ep)[-_/]?(\d+(?:\.\d+)?)(?=$|[/?#-])/i); if (m) keep(ownNums, m[1]); }
+    if (ownNums.length >= 1) return Math.max(...ownNums);
+  }
   const nums = [];
   for (const m of html.matchAll(/data-num=["']([\d.]+)["']/gi)) keep(nums, m[1]);
   for (const m of html.matchAll(/href=["'][^"']*?\/(?:chapter|chapitre|ch|episode|ep)[-_/]?(\d+(?:\.\d+)?)(?=[/"'?#-])/gi)) keep(nums, m[1]);
@@ -83,10 +92,12 @@ function fromJson(data) {
 async function mangadex(item) {
   let id = item.mdId || item.url?.match(/mangadex\.org\/title\/([0-9a-f-]{36})/)?.[1];
   if (!id) {
-    const found = await get(`https://api.mangadex.org/manga?limit=10&title=${encodeURIComponent(item.title)}`, { json: true, ua: BOT_UA });
+    const found = await get(`https://api.mangadex.org/manga?limit=10&title=${encodeURIComponent(item.title)}&contentRating[]=safe&contentRating[]=suggestive&contentRating[]=erotica&contentRating[]=pornographic`, { json: true, ua: BOT_UA });
     const want = norm(item.title);
+    const LANG = { manhwa: ["ko"], manga: ["ja"], manhua: ["zh", "zh-hk"] }[item.cat];
     const hit = (found.data || []).find(m => {
       const a = m.attributes || {};
+      if (LANG && a.originalLanguage && !LANG.includes(a.originalLanguage)) return false;
       const names = [...Object.values(a.title || {}), ...(a.altTitles || []).flatMap(t => Object.values(t))];
       return names.some(n => norm(n) === want);
     });
@@ -122,7 +133,7 @@ function meta(html, prop) {
 }
 async function page(item, opts = {}) {
   const html = await get(item.url);
-  const n = fromHtml(html, opts);
+  const n = fromHtml(html, { ...opts, url: item.url });
   if (n == null) throw new Error("page loaded but no chapter numbers found");
   // The page's picture and name, for titles added with just a link
   const cover = meta(html, "og:image");
@@ -168,10 +179,19 @@ async function mangaupdates(item) {
       if (want !== "novel" && novel) return null;
       if (want === "novel" && !novel) return null;
       const sim = Math.max(similar(name, r.hit_title), similar(name, rec.title));
-      return { r: rec, sim: sim + (want && type === want ? 0.05 : 0), exact: !want || type === want };
-    }).filter(x => x && x.exact && x.sim >= 0.75 && Number(x.r.latest_chapter) > 0)
-      .sort((a, b) => (b.exact - a.exact) || (b.sim - a.sim))[0];
-    if (best) return { latest: Number(best.r.latest_chapter), via: "MangaUpdates", muId: best.r.series_id };
+      return { r: rec, sim, exact: !want || type === want };
+    }).filter(x => x && x.exact && x.sim >= 0.8)
+      .sort((a, b) => b.sim - a.sim)[0];
+    if (best) {
+      let n = Number(best.r.latest_chapter);
+      if (!(n > 0) && best.r.series_id) {
+        // search results don't always carry the chapter count: read it from the series itself
+        await sleep(500);
+        const full = await get(`https://api.mangaupdates.com/v1/series/${best.r.series_id}`, { json: true, ua: BOT_UA });
+        n = Number(full.latest_chapter);
+      }
+      if (n > 0) return { latest: n, via: "MangaUpdates", muId: best.r.series_id };
+    }
     await sleep(800);
   }
   throw new Error("not found on MangaUpdates");
