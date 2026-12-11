@@ -1,11 +1,5 @@
 [
  {
-  "id": "link:1kqxce7",
-  "title": "Olgami",
-  "site": "Comix",
-  "url": "https://comix.li/title/5n07-olgami"
- },
- {
   "id": "km:https://mangadex.org/title/f9bb3ec0-4eb1-4307-b5c8-7a5a0c41b982",
   "title": "Satori Reijou no Misukasenai Kanjou",
   "site": "MangaDex",
@@ -370,7 +364,9 @@
   "id": "km:https://www.omoi.com/series/my-fiance-lost-his-memory-he-should-have-forgotten-about-me-but-he-still-showers-me-with-love",
   "title": "My Fiance Lost His Memory: He Should Have Forgotten About Me, But He Still Showers Me With Love",
   "site": "Omoi",
-  "url": "https://www.omoi.com/series/my-fiance-lost-his-memory-he-should-have-forgotten-about-me-but-he-still-showers-me-with-love"
+  "url": "https://www.omoi.com/series/my-fiance-lost-his-memory-he-should-have-forgotten-about-me-but-he-still-showers-me-with-love",
+  "muId": 4988831630,
+  "mbId": 330969
  },
  {
   "id": "km:https://violetmanga.com/comics/mothers-contract-marriage/",
@@ -653,6 +649,13 @@
   "site": "MangaDex",
   "url": "https://mangadex.org/title/1665a35c-8284-4fc8-8a28-0edd12e28c92",
   "mdId": "1665a35c-8284-4fc8-8a28-0edd12e28c92"
+ },
+ {
+  "id": "link:1kqxce7",
+  "title": "Trapped",
+  "site": "Comix",
+  "altTitle": "Olgami",
+  "url": "https://comix.li/title/5n07-olgami"
  },
  {
   "id": "km:https://atsu.moe/manga/uNdt",
