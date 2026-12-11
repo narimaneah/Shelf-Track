@@ -1894,7 +1894,7 @@ function card(it){
       </div>
       ${tot ? `<div class="bar"><i style="width:${pct}%;background:${CATS[it.cat].color}"></i></div>
         <div class="a chstate">${caughtUp(it) ? `<span class="caught">✓ Caught up</span>${hideCaught ? "" : ` <button class="link" data-act="hidecaught">Hide caught-up titles</button>`}`
-          : (it.progress || 0) < tot ? `${fmtNum(tot - (it.progress || 0))} chapter${tot - (it.progress || 0) === 1 ? "" : "s"} left to read` : ""}${it.latestSrc ? ` · count from ${it.latestSrc === "MangaBaka" && it.mbId ? `<a href="https://mangabaka.org/${encodeURIComponent(it.mbId)}" target="_blank" rel="noopener">MangaBaka</a>` : esc(it.latestSrc)} <button class="link" type="button" data-act="fixmatch" data-id="${esc(it.id)}" title="Pick the right series, or paste its MangaUpdates page">wrong?</button>` : ""}</div>`
+          : (it.progress || 0) < tot ? `${fmtNum(tot - (it.progress || 0))} chapter${tot - (it.progress || 0) === 1 ? "" : "s"} left to read` : ""}${it.latestSrc ? ` · count from ${it.latestSrc === "MangaBaka" && it.mbId ? `<a href="https://mangabaka.org/${encodeURIComponent(it.mbId)}" target="_blank" rel="noopener">MangaBaka</a>` : esc(it.latestSrc)}` : ""} <button class="link" type="button" data-act="badcount" data-id="${esc(it.id)}" title="Clears this count and lets you pick the right series (or paste its MangaUpdates page)">Wrong count?</button></div>`
         : `<div class="a chstate">${mode !== "live" ? "Type the chapter you're on." : it.muId ? "Linked to MangaUpdates. The update checker fills in the count on its next run." : chRun && !it.chTried ? "Looking up the chapter count…" : it.chTried ? ("Not found on MangaDex or MangaBaka. The update checker gets it from MangaUpdates. To be sure it finds the right one, paste the MangaUpdates link under Wrong series?") : "Chapter count not found yet."}</div>`}`}
       <div class="prog">
         <select id="st-${d}" data-act="setstatus" data-id="${esc(it.id)}" aria-label="Status">${Object.entries(STATUSES).map(([k,l])=>`<option value="${k}" ${k===it.status?"selected":""}>${l}</option>`).join("")}</select>
@@ -1920,7 +1920,7 @@ function fixPanel(it, d){
       <select id="fc-${d}" aria-label="Type"><option value="">Any type</option><option value="KR" ${it.cat === "manhwa" ? "selected" : ""}>Manhwa</option><option value="JP" ${it.cat === "manga" ? "selected" : ""}>Manga</option><option value="CN" ${it.cat === "manhua" ? "selected" : ""}>Manhua</option></select>
       <button class="btn small" type="button" data-act="fixsearch" data-id="${esc(it.id)}">Search</button></div>
     <div class="results" id="fr-${d}">${fixCands.length ? fixCands.map((cnd,i) => candRow(cnd, "fixpick", i, it.id)).join("") : `<p class="label" style="margin:0">${mode === "live" ? "Searching…" : "Searching works on your GitHub site."}</p>`}</div>
-    <div class="label">Or paste a link: where you read it (Comix, Atsumaru, Violet Scans…) or its MangaUpdates page for the chapter count</div>
+    <div class="label">Or paste a link: where you read it (Comix, Atsumaru, Violet Scans…), or its <b>MangaUpdates</b> page to pin the chapter count to the right entry (pick the one marked Manhwa, not Novel). <a href="https://www.mangaupdates.com/series?search=${encodeURIComponent(it.altTitle || it.title)}" target="_blank" rel="noopener">Search MangaUpdates</a></div>
     <div class="row"><input id="fl-${d}" type="url" placeholder="https://comix.to/title/…" value="${it.url && !needsSource(it) ? esc(it.url) : ""}" aria-label="Link where you read ${esc(it.title)}"><button class="btn small" type="button" data-act="fixlink" data-id="${esc(it.id)}">Save link</button></div>
   </div>`;
 }
@@ -2549,10 +2549,10 @@ $("refresh").addEventListener("click", async () => {
     btn.textContent = "Sorting categories…";
     fixed = await fixCategories();
     // 2. MangaDex for titles linked there, and a lookup for titles still missing a chapter count
-    const todo = library.filter(it => it.status==="reading" && it.mdId && ["manga","manhwa","manhua"].includes(it.cat));
+    const todo = library.filter(it => TRACK_STATUSES.has(it.status) && !it.owned && it.mdId && ["manga","manhwa","manhua"].includes(it.cat));
     let n = 0;
     for (const it of todo){
-      btn.textContent = `Checking ${++n} of ${todo.length}…`;
+      btn.textContent = `MangaDex: ${++n} of ${todo.length}…`;
       try{
         const ch = await latestChapter(it);
         if (ch && ch > (it.latest||0)){ it.latest = ch; if (ch > (it.progress||0)) found++; }
@@ -2565,7 +2565,15 @@ $("refresh").addEventListener("click", async () => {
   } finally { btn.disabled = false; btn.textContent = "Check for updates"; }
   store.save(); render();
   setTimeout(() => runChapters(true), 500);
-  toast([found ? `${found} title${found===1?"":"s"} with new chapters` : "No new chapters since your last check", fixed ? `${fixed} categories corrected` : ""].filter(Boolean).join(" · "));
+  // what was covered, and how
+  const tracked = library.filter(it => TRACK_STATUSES.has(it.status) && !it.owned && !isBook(it));
+  const live = new Set(library.filter(it => TRACK_STATUSES.has(it.status) && !it.owned && it.mdId && ["manga","manhwa","manhua"].includes(it.cat)).map(x => x.id));
+  const fromChecker = tracked.filter(it => !live.has(it.id) && checker?.results?.[it.id]?.ok).length;
+  const none = tracked.length - live.size - fromChecker;
+  const ran = checker?.updatedAt ? ago(checker.updatedAt) : null;
+  toast([found ? `${found} title${found===1?"":"s"} with new chapters` : "No new chapters since your last check",
+    `${tracked.length.toLocaleString()} titles: ${live.size.toLocaleString()} checked live on MangaDex, ${fromChecker.toLocaleString()} from the update checker${ran ? ` (ran ${ran})` : " (hasn't run yet)"}${none > 0 ? `, ${none.toLocaleString()} not found yet` : ""}`,
+    fixed ? `${fixed} categories corrected` : ""].filter(Boolean).join(" · "), {ok:true});
 });
 
 let toastTimer;
