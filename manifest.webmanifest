@@ -1,0 +1,20 @@
+{
+  "name": "Nari's Shelf",
+  "short_name": "Nari's Shelf",
+  "description": "My shelf, my physical library and new chapters in one place.",
+  "start_url": "./#reading",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF7FB",
+  "theme_color": "#7B45C8",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "params": {"title": "title", "text": "text", "url": "url"}
+  }
+}
