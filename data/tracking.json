@@ -1,11 +1,5 @@
 [
  {
-  "id": "link:tzey5g",
-  "title": "Yowaki Max Reijou Nanoni Ratsuwan Konyakusha Sama No Kake Ni Notte Shimatta",
-  "site": "myanimelist.net",
-  "url": "https://myanimelist.net/manga/143374/Yowaki_Max_Reijou_nanoni_Ratsuwan_Konyakusha-sama_no_Kake_ni_Notte_Shimatta"
- },
- {
   "id": "km:https://mangadex.org/title/f9bb3ec0-4eb1-4307-b5c8-7a5a0c41b982",
   "title": "Satori Reijou no Misukasenai Kanjou",
   "site": "MangaDex",
@@ -182,8 +176,9 @@
  },
  {
   "id": "km:https://violetmanga.com/comics/endless-yearning/",
-  "title": "Always Missing You",
+  "title": "Omaebulmang",
   "site": "Violet Scans",
+  "altTitle": "Always Missing You",
   "url": "https://violetmanga.com/comics/endless-yearning/"
  },
  {
@@ -723,6 +718,14 @@
   "url": "https://mangadex.org/title/03a7e459-3b16-465e-b563-97040dc59347",
   "mdId": "03a7e459-3b16-465e-b563-97040dc59347",
   "mbId": 3166
+ },
+ {
+  "id": "link:tzey5g",
+  "title": "Yowaki Max Reijou Nanoni Ratsuwan Konyakusha Sama No Kake Ni Notte Shimatta",
+  "site": "Comix",
+  "url": "https://comix.li/title/83m8",
+  "muId": 52321668242,
+  "mbId": 47591
  },
  {
   "id": "km:https://mangadex.org/title/98017a70-5580-40fb-9d69-69e377325484",
