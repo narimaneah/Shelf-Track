@@ -49,8 +49,9 @@
  },
  {
   "id": "km:https://violetmanga.com/comics/it-was-just-a-contract-marriage/",
-  "title": "It Was Just a Contract Marriage",
+  "title": "It Was Just a Contractual Marriage",
   "site": "Violet Scans",
+  "altTitle": "It Was Just a Contract Marriage",
   "url": "https://violetmanga.com/comics/it-was-just-a-contract-marriage/",
   "muId": 71867453876,
   "mbId": 3074
@@ -108,8 +109,9 @@
  },
  {
   "id": "km:https://mangadex.org/title/67610344-3511-4f5c-b13e-d4a6db395439",
-  "title": "The Careful Empress",
+  "title": "The Dragon's Proposal",
   "site": "MangaDex",
+  "altTitle": "The Careful Empress",
   "url": "https://mangadex.org/title/67610344-3511-4f5c-b13e-d4a6db395439",
   "mdId": "67610344-3511-4f5c-b13e-d4a6db395439",
   "muId": 73121495738,
@@ -402,15 +404,17 @@
  },
  {
   "id": "km:https://tapas.io/series/his-majestys-secret-heroine/info",
-  "title": "Yeon Lok Heun",
+  "title": "His Majesty's Secret Heroine",
   "site": "Comix",
+  "altTitle": "Yeon Lok Heun",
   "muId": 26228426185,
   "mbId": 2165
  },
  {
   "id": "km:https://tapas.io/series/i-dont-want-to-play-matchmaker/info",
-  "title": "I Don't Want to Be a Magpie Bridge",
+  "title": "I Don't Want To Play Matchmaker!",
   "site": "Comix",
+  "altTitle": "I Don't Want to Be a Magpie Bridge",
   "muId": 57260375498,
   "mbId": 7061
  },
@@ -838,8 +842,9 @@
  },
  {
   "id": "km:https://tapas.io/series/its-not-your-baby/info",
-  "title": "The Baby Isn't Yours",
+  "title": "It's Not Your Baby!",
   "site": "Comix",
+  "altTitle": "The Baby Isn't Yours",
   "mbId": 374672
  },
  {
@@ -945,7 +950,9 @@
   "id": "km:https://atsu.moe/manga/6NNea",
   "title": "Secret Lady",
   "site": "Atsumaru",
-  "url": "https://atsu.moe/manga/6NNea"
+  "url": "https://atsu.moe/manga/6NNea",
+  "muId": 74543684171,
+  "mbId": 446
  },
  {
   "id": "km:https://mangaplus.shueisha.co.jp/titles/100761",
@@ -974,12 +981,15 @@
  {
   "id": "km:https://tapas.io/series/the-villainess-is-a-marionette/info",
   "title": "The Villainess Is a Marionette",
-  "site": "Comix"
+  "site": "Comix",
+  "muId": 26864561470,
+  "mbId": 1659
  },
  {
   "id": "km:https://tapas.io/series/hate-mate/info",
-  "title": "How to Hate Mate",
+  "title": "Hate Mate",
   "site": "Comix",
+  "altTitle": "How to Hate Mate",
   "muId": 33410854740,
   "mbId": 32455
  },
@@ -992,8 +1002,9 @@
  },
  {
   "id": "km:https://violetmanga.com/comics/i-was-supposed-to-be-a-stalker-lady-but-somehow-im-being-adored-instead/",
-  "title": "The Lady Is a Stalker",
+  "title": "Stalker Gongnyeo",
   "site": "Violet Scans",
+  "altTitle": "The Lady Is a Stalker",
   "url": "https://violetmanga.com/comics/i-was-supposed-to-be-a-stalker-lady-but-somehow-im-being-adored-instead/",
   "mbId": 397283
  },
@@ -1017,7 +1028,9 @@
   "id": "km:https://atsu.moe/manga/ts9k6",
   "title": "I Stan the Prince",
   "site": "Atsumaru",
-  "url": "https://atsu.moe/manga/ts9k6"
+  "url": "https://atsu.moe/manga/ts9k6",
+  "muId": 67465395981,
+  "mbId": 8213
  },
  {
   "id": "km:https://atsu.moe/manga/gLQIp",
@@ -1038,12 +1051,15 @@
  {
   "id": "km:https://tapas.io/series/roxana/info",
   "title": "Roxana",
-  "site": "Comix"
+  "site": "Comix",
+  "muId": 6724418801,
+  "mbId": 85009
  },
  {
   "id": "km:https://tapas.io/series/my-numbered-days-of-happiness/info",
-  "title": "I Was Just Having Fun With the Time Limit",
+  "title": "My Numbered Days of Happiness",
   "site": "Comix",
+  "altTitle": "I Was Just Having Fun With the Time Limit",
   "muId": 54277107913,
   "mbId": 5711
  },
@@ -1106,7 +1122,9 @@
   "title": "Chicchai Toki Kara Suki Dakedo",
   "site": "MangaDex",
   "url": "https://mangadex.org/title/bcdd4ddf-4d93-4a13-8c80-f6f8e0ea09ca",
-  "mdId": "bcdd4ddf-4d93-4a13-8c80-f6f8e0ea09ca"
+  "mdId": "bcdd4ddf-4d93-4a13-8c80-f6f8e0ea09ca",
+  "muId": 28768341890,
+  "mbId": 27403
  },
  {
   "id": "km:https://mangadex.org/title/4c05ce80-01de-4b87-b0ac-d4e5a866def2",
@@ -1253,15 +1271,16 @@
  },
  {
   "id": "km:https://violetmanga.com/comics/after-i-died-my-little-groom-changed/",
-  "title": "After I Died, My Childhood Husband",
+  "title": "My Little Groom, Even After I'm Gone",
   "site": "Violet Scans",
+  "altTitle": "After I Died, My Childhood Husband",
   "url": "https://violetmanga.com/comics/after-i-died-my-little-groom-changed/",
   "muId": 52122440641,
   "mbId": 567488
  },
  {
   "id": "km:https://www.tappytoon.com/en/book/how-i-remarried-that-monster-m",
-  "title": "How I Remarried That Monster",
+  "title": "How I Remarried that Monster",
   "site": "Comix",
   "muId": 78173691524,
   "mbId": 370132
@@ -1544,8 +1563,9 @@
  },
  {
   "id": "km:https://tapas.io/series/i-wish-i-could-have-two-beds/info",
-  "title": "My Wish Is Two Separate Beds",
+  "title": "I Wish I Could Have Two Beds",
   "site": "Comix",
+  "altTitle": "My Wish Is Two Separate Beds",
   "muId": 16163569150,
   "mbId": 4438
  },
@@ -1566,8 +1586,9 @@
  },
  {
   "id": "km:https://atsu.moe/manga/YU5cS",
-  "title": "Please Save My Husband",
+  "title": "The Newlywed Game: How to Save My Husband",
   "site": "Atsumaru",
+  "altTitle": "Please Save My Husband",
   "url": "https://atsu.moe/manga/YU5cS",
   "muId": 74104619702,
   "mbId": 43970
@@ -1606,8 +1627,9 @@
  },
  {
   "id": "km:https://tapas.io/series/house-garnets-archvillain/info",
-  "title": "Devious Daughter of the Duchy",
+  "title": "House Garnet's Archvillain",
   "site": "Comix",
+  "altTitle": "Devious Daughter of the Duchy",
   "muId": 28566925992,
   "mbId": 57011
  },
@@ -1709,7 +1731,7 @@
  },
  {
   "id": "km:https://violetmanga.com/comics/ill-be-the-matriarch-in-this-life/",
-  "title": "I Shall Master This Family",
+  "title": "I Shall Master this Family!",
   "site": "Violet Scans",
   "url": "https://violetmanga.com/comics/ill-be-the-matriarch-in-this-life/",
   "muId": 59678448845,
@@ -2087,8 +2109,9 @@
  },
  {
   "id": "km:https://violetmanga.com/comics/101st-confession/",
-  "title": "The 101st Confession",
+  "title": "101st Confession",
   "site": "Violet Scans",
+  "altTitle": "The 101st Confession",
   "url": "https://violetmanga.com/comics/101st-confession/",
   "muId": 65810060505,
   "mbId": 366202
@@ -2214,8 +2237,9 @@
  },
  {
   "id": "km:https://violetmanga.com/comics/i-only-need-the-dukes-child/",
-  "title": "I Only Need the Duke's Child",
+  "title": "I Only Need Our Child, Your Grace",
   "site": "Violet Scans",
+  "altTitle": "I Only Need the Duke's Child",
   "url": "https://violetmanga.com/comics/i-only-need-the-dukes-child/",
   "muId": 36791401657,
   "mbId": 581542
@@ -2309,8 +2333,9 @@
  },
  {
   "id": "km:https://atsu.moe/manga/uDWpn",
-  "title": "When the Count's Illegitimate Daughter Gets Married",
+  "title": "My Unexpected Marriage",
   "site": "Atsumaru",
+  "altTitle": "When the Count's Illegitimate Daughter Gets Married",
   "url": "https://atsu.moe/manga/uDWpn",
   "muId": 69972789004,
   "mbId": 51769
@@ -2350,6 +2375,7 @@
   "id": "km:https://www.tappytoon.com/en/book/how-a-mage-welcomes-death",
   "title": "The Way the Mage Faces Death",
   "site": "Comix",
+  "url": "https://comix.li/title/xy3m-how-a-mage-welcomes-death",
   "muId": 1141896734,
   "mbId": 51587
  },
