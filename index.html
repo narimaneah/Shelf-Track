@@ -1500,6 +1500,7 @@ document.addEventListener("visibilitychange", async () => {
 function b64(str){ const bytes = new TextEncoder().encode(str); let bin = ""; for (const b of bytes) bin += String.fromCharCode(b); return btoa(bin); }
 let autoSendTimer;
 function autoSendSoon(){
+  if (store.kind === "cloud") return;   // logged in: the checker reads your list from your account
   let cfg; try{ cfg = JSON.parse(localStorage.getItem(GH_KEY) || "null"); }catch(e){}
   if (!cfg?.token || mode !== "live") return;
   clearTimeout(autoSendTimer);
@@ -4136,6 +4137,8 @@ render(); showView();
   if (mode==="live" && sync.cfg()) await sync.pull(true);
   if (store.kind === "cloud") setTimeout(() => autoBackup(false).catch(() => {}), 20000);
   if (store.kind === "cloud" && !isExample) store.syncTracker().catch(() => {});
+  // logged in: the old GitHub token isn't needed anymore, so it's removed from this browser
+  if (store.kind === "cloud"){ try{ const g = JSON.parse(localStorage.getItem(GH_KEY) || "null"); if (g?.token){ delete g.token; delete g.sync; localStorage.setItem(GH_KEY, JSON.stringify(g)); } }catch(e){} }
   try{ if (!localStorage.getItem("shelfwatch.fixNovelCounts")){ let n = 0; for (const it of library) if (it.latestSrc === "MangaBaka"){ delete it.latest; delete it.chTried; n++; } localStorage.setItem("shelfwatch.fixNovelCounts", "1"); if (n) store.save(); } }catch(e){}
   if (mode==="live") setTimeout(() => runChapters(false), 1500);
   const bm = $("bmLink"); if (bm) bm.setAttribute("href", bookmarkletHref());
